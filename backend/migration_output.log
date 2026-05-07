@@ -1,0 +1,20 @@
+Se cambiÛ el contexto de la base de datos a 'Simpleresto'.
+‚ö†Ô∏è Tabla SUCURSALES ya existe
+‚ö†Ô∏è Tabla USUARIOS_X_EMPRESA_SUCURSAL ya existe
+Msg 547, Level 16, State 1, Server WIN-V5GT5KLO1F4, Line 8
+InstrucciÛn INSERT en conflicto con la restricciÛn FOREIGN KEY 'FK_UsuariosEmpSuc_Sucursal'. El conflicto ha aparecido en la base de datos 'Simpleresto', tabla 'dbo.SUCURSALES', column 'ID'.
+Se terminÛ la instrucciÛn.
+‚úÖ Relaciones migradas desde tabla USUARIOS: 0 registros
+Msg 547, Level 16, State 1, Server WIN-V5GT5KLO1F4, Line 14
+InstrucciÛn INSERT en conflicto con la restricciÛn FOREIGN KEY 'FK_UsuariosEmpSuc_Sucursal'. El conflicto ha aparecido en la base de datos 'Simpleresto', tabla 'dbo.SUCURSALES', column 'ID'.
+Se terminÛ la instrucciÛn.
+Msg 547, Level 16, State 1, Server WIN-V5GT5KLO1F4, Line 20
+InstrucciÛn INSERT en conflicto con la restricciÛn FOREIGN KEY 'FK_UsuariosEmpSuc_Sucursal'. El conflicto ha aparecido en la base de datos 'Simpleresto', tabla 'dbo.SUCURSALES', column 'ID'.
+Se terminÛ la instrucciÛn.
+‚úÖ Usuario admin asignado a m√∫ltiples sucursales
+üìä Reporte de asignaciones:
+USUARIO                                            NombreCompleto                                                                                        CantidadAsignaciones Asignaciones                                                                                                                                                                                                                                                    
+-------------------------------------------------- ----------------------------------------------------------------------------------------------------- -------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+(0 rows affected)
+‚úÖ Migraci√≥n completada exitosamente!

@@ -1,0 +1,24 @@
+﻿USE [simpleresto2]
+GO
+/****** Object:  UserDefinedFunction [dbo].[MediosDePagos]    Script Date: 23/10/2020 17:31 ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+ALTER FUNCTION [dbo].[MediosDePagos] (@ID_PLAN_PAGO INT)
+RETURNS varchar(300) AS 
+BEGIN 
+declare @retvalue varchar(300)
+set @retvalue = ''
+
+	select @retvalue = @retvalue + ltrim(rtrim(isnull(nombre,' '))) + ','
+	from (select --(mp.NOMBRE)
+	       ((mp.NOMBRE) + '->' + cast(p.MONTO as varchar)) as nombre
+		from PAGOS_X_FACTURA p
+		join TB_MEDIOS_PAGO mp on
+		p.ID_PLAN_PAGO=mp.id
+		where id_factura=@ID_PLAN_PAGO) as tmpMediosDePago
+
+return substring(@retvalue,1,len(@retvalue)-1)
+
+END

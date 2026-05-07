@@ -1,0 +1,591 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|d:\\copilot\\simplerestox\\backend\\simpleresto.api\\services\\ventasservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|solutionrelative:services\\ventasservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|d:\\copilot\\simplerestox\\backend\\simpleresto.api\\dal\\comandasdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|solutionrelative:dal\\comandasdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|d:\\copilot\\simplerestox\\backend\\simpleresto.api\\dal\\mesasdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|solutionrelative:dal\\mesasdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|d:\\copilot\\simplerestox\\backend\\simpleresto.api\\dal\\ventasdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|solutionrelative:dal\\ventasdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|d:\\copilot\\simplerestox\\backend\\simpleresto.api\\controllers\\comandascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|solutionrelative:controllers\\comandascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|d:\\copilot\\simplerestox\\backend\\simpleresto.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|d:\\copilot\\simplerestox\\backend\\simpleresto.api\\controllers\\seguridadcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|solutionrelative:controllers\\seguridadcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|d:\\copilot\\simplerestox\\backend\\simpleresto.api\\dal\\seguridaddal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|solutionrelative:dal\\seguridaddal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|d:\\copilot\\simplerestox\\backend\\simpleresto.api\\middleware\\tenantmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|solutionrelative:middleware\\tenantmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|d:\\copilot\\simplerestox\\backend\\simpleresto.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|d:\\copilot\\simplerestox\\backend\\simpleresto.api\\dal\\usuariosdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|solutionrelative:dal\\usuariosdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|d:\\copilot\\simplerestox\\backend\\simpleresto.api\\controllers\\ventascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|solutionrelative:controllers\\ventascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|d:\\copilot\\simplerestox\\backend\\simpleresto.api\\dtos\\dtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|solutionrelative:dtos\\dtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|d:\\copilot\\simplerestox\\backend\\simpleresto.api\\controllers\\mesascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|solutionrelative:controllers\\mesascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|d:\\copilot\\simplerestox\\backend\\simpleresto.api\\services\\mesasproductosservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|solutionrelative:services\\mesasproductosservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|d:\\copilot\\simplerestox\\backend\\simpleresto.api\\services\\imprimir.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|solutionrelative:services\\imprimir.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|d:\\copilot\\simplerestox\\backend\\simpleresto.api\\dal\\database_schema_notes.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|solutionrelative:dal\\database_schema_notes.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|d:\\copilot\\simplerestox\\backend\\simpleresto.api\\entities\\mesa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|solutionrelative:entities\\mesa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|d:\\copilot\\simplerestox\\backend\\simpleresto.api\\entities\\ventasentities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|solutionrelative:entities\\ventasentities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|d:\\copilot\\simplerestox\\backend\\simpleresto.api\\dal\\productosdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|solutionrelative:dal\\productosdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|d:\\copilot\\simplerestox\\backend\\simpleresto.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|d:\\copilot\\simplerestox\\backend\\simpleresto.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|d:\\copilot\\simplerestox\\backend\\simpleresto.api\\controllers\\mesasconfigcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|solutionrelative:controllers\\mesasconfigcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|d:\\copilot\\simplerestox\\backend\\simpleresto.api\\services\\comandasservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|solutionrelative:services\\comandasservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|d:\\copilot\\simplerestox\\backend\\simpleresto.api\\entities\\comanda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|solutionrelative:entities\\comanda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|d:\\copilot\\simplerestox\\backend\\simpleresto.api\\controllers\\productoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|solutionrelative:controllers\\productoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|d:\\copilot\\simplerestox\\backend\\simpleresto.api\\dal\\mesasconfigdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|solutionrelative:dal\\mesasconfigdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|d:\\copilot\\simplerestox\\backend\\simpleresto.api\\dal\\usuariosempresasucursaldal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|solutionrelative:dal\\usuariosempresasucursaldal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|d:\\copilot\\simplerestox\\backend\\simpleresto.api\\dal\\catalogosdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|solutionrelative:dal\\catalogosdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|d:\\copilot\\simplerestox\\backend\\simpleresto.api\\dal\\categoriasdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9B16C8E-FB63-DBAB-D8BC-03A14F9DF1D7}|SimpleResto.API.csproj|solutionrelative:dal\\categoriasdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 23,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:141:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:149:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:150:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:140:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:142:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:143:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAPUUAAAAAAAAAAAUwBEVAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-03-02T01:19:16.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SeguridadDAL.cs",
+              "DocumentMoniker": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\DAL\\SeguridadDAL.cs",
+              "RelativeDocumentMoniker": "DAL\\SeguridadDAL.cs",
+              "ToolTip": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\DAL\\SeguridadDAL.cs",
+              "RelativeToolTip": "DAL\\SeguridadDAL.cs",
+              "ViewState": "AgIAADQBAAAAAAAAAAAcwE4BAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T22:21:38.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UsuariosDAL.cs",
+              "DocumentMoniker": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\DAL\\UsuariosDAL.cs",
+              "RelativeDocumentMoniker": "DAL\\UsuariosDAL.cs",
+              "ToolTip": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\DAL\\UsuariosDAL.cs",
+              "RelativeToolTip": "DAL\\UsuariosDAL.cs",
+              "ViewState": "AgIAALwAAAAAAAAAAAAuwOQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T18:29:06.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAcwCAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T18:23:29.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SeguridadController.cs",
+              "DocumentMoniker": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\Controllers\\SeguridadController.cs",
+              "RelativeDocumentMoniker": "Controllers\\SeguridadController.cs",
+              "ToolTip": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\Controllers\\SeguridadController.cs",
+              "RelativeToolTip": "Controllers\\SeguridadController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAwwBkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T17:35:32.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VentasService.cs",
+              "DocumentMoniker": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\Services\\VentasService.cs",
+              "RelativeDocumentMoniker": "Services\\VentasService.cs",
+              "ToolTip": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\Services\\VentasService.cs",
+              "RelativeToolTip": "Services\\VentasService.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowDUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T14:55:25.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ComandasController.cs",
+              "DocumentMoniker": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\Controllers\\ComandasController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ComandasController.cs",
+              "ToolTip": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\Controllers\\ComandasController.cs",
+              "RelativeToolTip": "Controllers\\ComandasController.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAowFgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T14:07:33.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Imprimir.cs",
+              "DocumentMoniker": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\Services\\Imprimir.cs",
+              "RelativeDocumentMoniker": "Services\\Imprimir.cs",
+              "ToolTip": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\Services\\Imprimir.cs",
+              "RelativeToolTip": "Services\\Imprimir.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T12:48:03.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DATABASE_SCHEMA_NOTES.txt",
+              "DocumentMoniker": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\DAL\\DATABASE_SCHEMA_NOTES.txt",
+              "RelativeDocumentMoniker": "DAL\\DATABASE_SCHEMA_NOTES.txt",
+              "ToolTip": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\DAL\\DATABASE_SCHEMA_NOTES.txt",
+              "RelativeToolTip": "DAL\\DATABASE_SCHEMA_NOTES.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-02-26T03:19:49.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Mesa.cs",
+              "DocumentMoniker": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\Entities\\Mesa.cs",
+              "RelativeDocumentMoniker": "Entities\\Mesa.cs",
+              "ToolTip": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\Entities\\Mesa.cs",
+              "RelativeToolTip": "Entities\\Mesa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T16:08:00.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DTOs.cs",
+              "DocumentMoniker": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\DTOs\\DTOs.cs",
+              "RelativeDocumentMoniker": "DTOs\\DTOs.cs",
+              "ToolTip": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\DTOs\\DTOs.cs",
+              "RelativeToolTip": "DTOs\\DTOs.cs",
+              "ViewState": "AgIAAKYAAAAAAAAAAIAywMcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T23:08:45.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TenantMiddleware.cs",
+              "DocumentMoniker": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\Middleware\\TenantMiddleware.cs",
+              "RelativeDocumentMoniker": "Middleware\\TenantMiddleware.cs",
+              "ToolTip": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\Middleware\\TenantMiddleware.cs",
+              "RelativeToolTip": "Middleware\\TenantMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T22:25:20.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MesasDAL.cs",
+              "DocumentMoniker": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\DAL\\MesasDAL.cs",
+              "RelativeDocumentMoniker": "DAL\\MesasDAL.cs",
+              "ToolTip": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\DAL\\MesasDAL.cs",
+              "RelativeToolTip": "DAL\\MesasDAL.cs",
+              "ViewState": "AgIAAP4AAAAAAAAAAAAMwBABAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T21:03:40.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ComandasDAL.cs",
+              "DocumentMoniker": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\DAL\\ComandasDAL.cs",
+              "RelativeDocumentMoniker": "DAL\\ComandasDAL.cs",
+              "ToolTip": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\DAL\\ComandasDAL.cs",
+              "RelativeToolTip": "DAL\\ComandasDAL.cs",
+              "ViewState": "AgIAAOMAAAAAAAAAAIAwwPUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T23:47:49.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MesasProductosService.cs",
+              "DocumentMoniker": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\Services\\MesasProductosService.cs",
+              "RelativeDocumentMoniker": "Services\\MesasProductosService.cs",
+              "ToolTip": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\Services\\MesasProductosService.cs",
+              "RelativeToolTip": "Services\\MesasProductosService.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAawGoAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T15:21:24.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "VentasEntities.cs",
+              "DocumentMoniker": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\Entities\\VentasEntities.cs",
+              "RelativeDocumentMoniker": "Entities\\VentasEntities.cs",
+              "ToolTip": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\Entities\\VentasEntities.cs",
+              "RelativeToolTip": "Entities\\VentasEntities.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAwwCwAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T16:56:52.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "VentasDAL.cs",
+              "DocumentMoniker": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\DAL\\VentasDAL.cs",
+              "RelativeDocumentMoniker": "DAL\\VentasDAL.cs",
+              "ToolTip": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\DAL\\VentasDAL.cs*",
+              "RelativeToolTip": "DAL\\VentasDAL.cs*",
+              "ViewState": "AgIAAPAAAAAAAAAAAAAowAQBAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T00:33:25.834Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-04T00:15:27.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "VentasController.cs",
+              "DocumentMoniker": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\Controllers\\VentasController.cs",
+              "RelativeDocumentMoniker": "Controllers\\VentasController.cs",
+              "ToolTip": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\Controllers\\VentasController.cs",
+              "RelativeToolTip": "Controllers\\VentasController.cs",
+              "ViewState": "AgIAACIBAAAAAAAAAAAlwEMBAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T22:20:48.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ProductosDAL.cs",
+              "DocumentMoniker": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\DAL\\ProductosDAL.cs",
+              "RelativeDocumentMoniker": "DAL\\ProductosDAL.cs",
+              "ToolTip": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\DAL\\ProductosDAL.cs",
+              "RelativeToolTip": "DAL\\ProductosDAL.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAIwDUAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T02:54:42.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-20T16:31:44.648Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MesasController.cs",
+              "DocumentMoniker": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\Controllers\\MesasController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MesasController.cs",
+              "ToolTip": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\Controllers\\MesasController.cs",
+              "RelativeToolTip": "Controllers\\MesasController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG0AAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T03:05:15.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAMIAAAAAAAAAAAAowNYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T23:58:00.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "MesasConfigController.cs",
+              "DocumentMoniker": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\Controllers\\MesasConfigController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MesasConfigController.cs",
+              "ToolTip": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\Controllers\\MesasConfigController.cs",
+              "RelativeToolTip": "Controllers\\MesasConfigController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T03:04:10.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ComandasService.cs",
+              "DocumentMoniker": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\Services\\ComandasService.cs",
+              "RelativeDocumentMoniker": "Services\\ComandasService.cs",
+              "ToolTip": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\Services\\ComandasService.cs",
+              "RelativeToolTip": "Services\\ComandasService.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAAAOAAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T14:15:27.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ProductosController.cs",
+              "DocumentMoniker": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\Controllers\\ProductosController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductosController.cs",
+              "ToolTip": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\Controllers\\ProductosController.cs",
+              "RelativeToolTip": "Controllers\\ProductosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T15:21:14.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Comanda.cs",
+              "DocumentMoniker": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\Entities\\Comanda.cs",
+              "RelativeDocumentMoniker": "Entities\\Comanda.cs",
+              "ToolTip": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\Entities\\Comanda.cs",
+              "RelativeToolTip": "Entities\\Comanda.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA8wDAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T15:38:41.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "MesasConfigDAL.cs",
+              "DocumentMoniker": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\DAL\\MesasConfigDAL.cs",
+              "RelativeDocumentMoniker": "DAL\\MesasConfigDAL.cs",
+              "ToolTip": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\DAL\\MesasConfigDAL.cs",
+              "RelativeToolTip": "DAL\\MesasConfigDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T02:07:49.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "UsuariosEmpresaSucursalDAL.cs",
+              "DocumentMoniker": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\DAL\\UsuariosEmpresaSucursalDAL.cs",
+              "RelativeDocumentMoniker": "DAL\\UsuariosEmpresaSucursalDAL.cs",
+              "ToolTip": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\DAL\\UsuariosEmpresaSucursalDAL.cs",
+              "RelativeToolTip": "DAL\\UsuariosEmpresaSucursalDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T02:58:03.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CategoriasDAL.cs",
+              "DocumentMoniker": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\DAL\\CategoriasDAL.cs",
+              "RelativeDocumentMoniker": "DAL\\CategoriasDAL.cs",
+              "ToolTip": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\DAL\\CategoriasDAL.cs",
+              "RelativeToolTip": "DAL\\CategoriasDAL.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T00:30:21.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CatalogosDAL.cs",
+              "DocumentMoniker": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\DAL\\CatalogosDAL.cs",
+              "RelativeDocumentMoniker": "DAL\\CatalogosDAL.cs",
+              "ToolTip": "D:\\Copilot\\simpleRestoX\\backend\\SimpleResto.API\\DAL\\CatalogosDAL.cs",
+              "RelativeToolTip": "DAL\\CatalogosDAL.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAA7wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T02:09:28.315Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

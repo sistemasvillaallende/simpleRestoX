@@ -1,0 +1,10 @@
+﻿--18/11/2020
+ALTER TABLE VENTAS
+ADD [TIENE_DESCUENTO] [smallint] NULL,
+	[MONTO_DESCUENTO] [decimal](16, 2) NULL
+ ALTER TABLE [dbo].[VENTAS] ADD  CONSTRAINT [DF_VENTAS_DESCUENTO]  DEFAULT ((0)) FOR [TIENE_DESCUENTO]
+ ALTER TABLE [dbo].[VENTAS] ADD  CONSTRAINT [DF_VENTAS_MONTO_DESCUENTO]  DEFAULT ((0)) FOR [MONTO_DESCUENTO]
+ /*********************************************************************************************************/
+ /**********************************************************************************************************/
+ALTER TABLE DESCUENTOS
+ADD [id_venta] [int] NULL

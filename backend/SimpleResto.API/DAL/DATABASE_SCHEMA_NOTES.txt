@@ -1,0 +1,45 @@
+/* 
+ * CRITICAL DATABASE SCHEMA FINDINGS
+ * ==================================
+ * 
+ * The MESAS table ONLY contains configuration columns:
+ * - ID_MESA, NUMERO_MESA, CANT_SILLAS, FORMA, ID_SALON, POSICION, ESTADO (config state: 1=enabled, -1=disabled)
+ * - id_empresa, id_sucursal (tenant columns)
+ * - DESCRIPCION_MESA, CodigoMesa, CantSillas (legacy columns)
+ * 
+ * The MESAS table DOES NOT have operational columns like:
+ * - IdEstado, IdComanda, IdUsuario, CantidadPersonas, FechaApertura, Activo
+ * 
+ * OPERATIONAL DATA is stored in the COMANDA table:
+ * - COMANDA.ID (the command/order ID)
+ * - COMANDA.ID_MESA (foreign key to MESAS.ID_MESA)
+ * - COMANDA.ESTADO (0=new, 1=occupied, 2=awaiting bill, 3=closed)
+ * - COMANDA.CANT_PERSONAS (number of people at table)
+ * - COMANDA.USUARIO_APERTURA (user ID who opened the table)
+ * - COMANDA.FECHA_APERTURA (when the table was opened)
+ * - COMANDA.ID_EMPRESA, COMANDA.ID_SUCURSAL (tenant columns)
+ * 
+ * USUARIOS table columns:
+ * - USUARIOS.ID (the user ID)
+ * - USUARIOS.USUARIO, NOMBRE, APELLIDO
+ * - USUARIOS.id_empresa, id_sucursal (lowercase!)
+ * 
+ * TO FIX MesasDAL.cs:
+ * 1. SELECT only from MESAS what exists: ID_MESA, NUMERO_MESA, DESCRIPCION_MESA, ID_SALON, POSICION, ESTADO, id_empresa, id_sucursal
+ * 2. LEFT JOIN with COMANDA to get operational data: c.ID, c.ESTADO, c.CANT_PERSONAS, c.USUARIO_APERTURA, c.FECHA_APERTURA
+ * 3. LEFT JOIN with USUARIOS on c.USUARIO_APERTURA = u.ID to get user name
+ * 4. Map COMANDA.ESTADO to Mesa.IdEstado
+ * 5. Map COMANDA.ID to Mesa.IdComanda
+ * 6. Map COMANDA.USUARIO_APERTURA to Mesa.IdUsuario
+ * 7. Map COMANDA.CANT_PERSONAS to Mesa.CantidadPersonas
+ * 8. Map COMANDA.FECHA_APERTURA to Mesa.FechaApertura
+ * 9. Map MESAS.ESTADO to Mesa.Activo (1=active, -1=disabled)
+ * 
+ * For GetLibres: Filter tables WITHOUT active COMANDA records (ESTADO IN (1,2))
+ * For GetOcupadas: INNER JOIN with COMANDA WHERE c.ESTADO = 1
+ * For GetEsperaFacturacion: INNER JOIN with COMANDA WHERE c.ESTADO = 2
+ * 
+ * For Update/UpdateEstado/CambioMesa: These should UPDATE the COMANDA table, NOT the MESAS table!
+ */
+
+// This file documents the correct database schema after investigation

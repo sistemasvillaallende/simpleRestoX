@@ -1,0 +1,44 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.28010.2041
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UIWeb", "UIWeb\UIWeb.csproj", "{8B6B3FCB-8D7D-431B-AAC2-E6B8A0BFECAE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Entity", "Entity\Entity.csproj", "{6E3FAD3E-3B8A-46F7-85B6-857C800B85EC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DAL", "DAL\DAL.csproj", "{EABDA71E-9D64-4AD7-B78F-418CF4B755D9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BLL", "BLL\BLL.csproj", "{733D06DA-3A26-4BB5-814D-16B10766C6CA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8B6B3FCB-8D7D-431B-AAC2-E6B8A0BFECAE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8B6B3FCB-8D7D-431B-AAC2-E6B8A0BFECAE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8B6B3FCB-8D7D-431B-AAC2-E6B8A0BFECAE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8B6B3FCB-8D7D-431B-AAC2-E6B8A0BFECAE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6E3FAD3E-3B8A-46F7-85B6-857C800B85EC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6E3FAD3E-3B8A-46F7-85B6-857C800B85EC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6E3FAD3E-3B8A-46F7-85B6-857C800B85EC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6E3FAD3E-3B8A-46F7-85B6-857C800B85EC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EABDA71E-9D64-4AD7-B78F-418CF4B755D9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EABDA71E-9D64-4AD7-B78F-418CF4B755D9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EABDA71E-9D64-4AD7-B78F-418CF4B755D9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EABDA71E-9D64-4AD7-B78F-418CF4B755D9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{733D06DA-3A26-4BB5-814D-16B10766C6CA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{733D06DA-3A26-4BB5-814D-16B10766C6CA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{733D06DA-3A26-4BB5-814D-16B10766C6CA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{733D06DA-3A26-4BB5-814D-16B10766C6CA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		VisualSVNWorkingCopyRoot = .
+		SolutionGuid = {0C3740DF-ABA1-46B7-B847-D45453EED403}
+	EndGlobalSection
+EndGlobal

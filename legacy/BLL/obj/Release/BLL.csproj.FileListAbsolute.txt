@@ -1,0 +1,11 @@
+D:\Dev\NET2018\simpleResto2\BLL\bin\Release\BLL.dll
+D:\Dev\NET2018\simpleResto2\BLL\bin\Release\BLL.pdb
+D:\Dev\NET2018\simpleResto2\BLL\bin\Release\DAL.dll
+D:\Dev\NET2018\simpleResto2\BLL\bin\Release\Entity.dll
+D:\Dev\NET2018\simpleResto2\BLL\bin\Release\DAL.pdb
+D:\Dev\NET2018\simpleResto2\BLL\bin\Release\Entity.pdb
+D:\Dev\NET2018\simpleResto2\BLL\obj\Release\BLL.csprojAssemblyReference.cache
+D:\Dev\NET2018\simpleResto2\BLL\obj\Release\BLL.csproj.CoreCompileInputs.cache
+D:\Dev\NET2018\simpleResto2\BLL\obj\Release\BLL.csproj.CopyComplete
+D:\Dev\NET2018\simpleResto2\BLL\obj\Release\BLL.dll
+D:\Dev\NET2018\simpleResto2\BLL\obj\Release\BLL.pdb

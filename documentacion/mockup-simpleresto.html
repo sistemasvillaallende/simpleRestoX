@@ -1,0 +1,1501 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SimpleResto - Mockup UX/UI Moderna</title>
+    <style>
+        /* ========== RESET Y BASE ========== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            /* Paleta de colores moderna */
+            --primary: #182D49;
+            --primary-dark: #0f1f35;
+            --primary-light: #2a4a6f;
+            --secondary: #10b981;
+            --danger: #ef4444;
+            --warning: #f59e0b;
+            --dark: #1f2937;
+            --gray: #6b7280;
+            --light-gray: #f3f4f6;
+            --border: #e5e7eb;
+            --white: #ffffff;
+            --shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+            --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+            --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: var(--light-gray);
+            color: var(--dark);
+            line-height: 1.6;
+        }
+
+        /* ========== LAYOUT ========== */
+        .app-container {
+            display: flex;
+            min-height: 100vh;
+        }
+
+        /* SIDEBAR */
+        .sidebar {
+            width: 260px;
+            background: var(--primary);
+            border-right: 1px solid rgba(255, 255, 255, 0.1);
+            display: flex;
+            flex-direction: column;
+            position: fixed;
+            height: 100vh;
+            overflow-y: auto;
+            z-index: 100;
+            transition: transform 0.3s ease;
+        }
+
+        .sidebar-header {
+            padding: 1.5rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .logo {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, var(--secondary), #059669);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            font-size: 1.2rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+        }
+
+        .brand-name {
+            font-size: 1.25rem;
+            font-weight: white);
+        }
+
+        .nav-menu {
+            list-style: none;
+            padding: 1rem 0;
+            flex: 1;
+        }
+
+        .nav-item {
+            margin: 0.25rem 0.75rem;
+        }
+
+        .nav-link {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 0.75rem 1rem;
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            border-radius: 8px;
+            transition: all 0.2s;
+            cursor: pointer;
+        }
+
+        .nav-link:hover {
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--white);
+        }
+
+        .nav-link.active {
+            background: var(--secondary);
+            color: white;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2)var(--primary);
+            color: white;
+        }
+
+        .nav-icon {
+            width: 20px;
+            height: 20px;
+            flex-shrink: 0;
+        }
+
+        /* MAIN CONTENT */
+        .main-content {
+            flex: 1;
+            margin-left: 260px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* HEADER */primary);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15)ticky;
+            top: 0;
+            z-index: 50;
+        }
+
+        .header-left {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .page-title {
+            font-size: 1.white);
+        }
+
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .badge {
+            background: var(--secondary);
+            color: white;
+            padding: 0.25rem 0.75rem;
+            border-radius: 12px;
+            font-size: 0.875rem;
+            font-weight: 500;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .badge.warning {
+            background: var(--warning);
+        }
+
+        .user-info {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 0.5rem 1rem;
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 8px;
+            color: var(--white);
+            backdrop-filter: blur(10px)em;
+            background: var(--light-gray);
+            border-radius: 8px;
+        }
+secondary);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2)--primary);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+        }
+
+        /* CONTENT */
+        .content {
+            padding: 2rem;
+            flex: 1;
+        }
+
+        /* CARDS */
+        .card {
+            background: var(--white);
+            border-radius: 12px;
+            box-shadow: var(--shadow);
+            overflow: hidden;
+            margin-bottom: 1.5rem;
+        }
+
+        .card-header {
+            padding: 1.5rem;
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .card-title {
+            font-size: 1.125rem;
+            font-weight: 600;
+            color: var(--dark);
+        }
+
+        .card-body {
+            padding: 1.5rem;
+        }
+
+        /* GRID DE MESAS */
+        .mesas-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .mesa-card {
+            background: white;
+            border: 2px solid var(--border);
+            border-radius: 12px;
+            padding: 1.5rem;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.2s;
+            position: relative;
+        }
+
+        .mesa-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .mesa-card.libre {
+            border-color: var(--secondary);
+            background: linear-gradient(135deg, #f0fdf4, white);
+        }
+
+        .mesa-card.ocupada {
+            border-color: var(--warning);
+            background: linear-gradient(135deg, #fef3c7, white);
+        }
+
+        .mesa-card.esperando {
+            border-color: var(--danger);
+            background: linear-gradient(135deg, #fee2e2, white);
+        }
+
+        .mesa-numero {
+            font-size: 2rem;
+            font-weight: bold;
+            color: var(--dark);
+            margin-bottom: 0.5rem;
+        }
+
+        .mesa-estado {
+            display: inline-block;
+            padding: 0.25rem 0.75rem;
+            border-radius: 12px;
+            font-size: 0.875rem;
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+        }
+
+        .mesa-estado.libre {
+            background: var(--secondary);
+            color: white;
+        }
+
+        .mesa-estado.ocupada {
+            background: var(--warning);
+            color: white;
+        }
+
+        .mesa-estado.esperando {
+            background: var(--danger);
+            color: white;
+        }
+
+        .mesa-info {
+            font-size: 0.875rem;
+            color: var(--gray);
+            margin-top: 0.5rem;
+        }
+
+        .
+        
+        .stat-icon.primary {
+            background: rgba(24, 45, 73, 0.1);
+            color: var(--primary);
+        }mesa-total {
+            font-size: 1.125rem;
+            font-weight: 600;
+            color: var(--primary);
+            margin-top: 0.5rem;
+        }
+
+        /* BUTTONS */
+        .btn {
+            padding: 0.75rem 1.5rem;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 500;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: var(--primary-dark);
+            transform: translateY(-1px);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15
+            background: var(--primary);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: var(--primary-dark);
+        }
+
+        .btn-success {
+            background: var(--secondary);
+            color: white;
+        }
+
+        .btn-danger {
+            background: var(--danger);
+            color: white;
+        }
+
+        .btn-secondary {
+            background: var(--light-gray);
+            color: var(--dark);
+        }
+
+        .btn-sm {
+            padding: 0.5rem 1rem;
+            font-size: 0.875rem;
+        }
+
+        /* MODAL */
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.5);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            z-index: 1000;
+            padding: 1rem;
+        }
+
+        .modal-overlay.active {
+            display: flex;
+        }
+
+        .modal {
+            background: white;
+            border-radius: 12px;
+            box-shadow: var(--shadow-lg);
+            max-width: 600px;
+            width: 100%;
+            max-height: 90vh;
+            overflow-y: auto;
+        }
+
+        .modal-header {
+            padding: 1.5rem;
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .modal-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+        }
+
+        .modal-close {
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--gray);
+            width: 32px;
+            height: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 4px;
+        }
+
+        .modal-close:hover {
+            background: var(--light-gray);
+        }
+
+        .modal-body {
+            padding: 1.5rem;
+        }
+
+        .modal-footer {
+            padding: 1.5rem;
+            border-top: 1px solid var(--border);
+            display: flex;
+            justify-content: flex-end;
+            gap: 0.75rem;
+        }
+
+        /* FORMS */
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+            color: var(--dark);
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 0.75rem;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: border-color 0.2s;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+        }
+
+        /* TABLE */
+        .table-container {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        thead {
+            background: var(--light-gray);
+        }
+
+        th {
+            padding: 1rem;
+            text-align: left;
+            font-weight: 600;
+            color: var(--dark);
+            border-bottom: 2px solid var(--border);
+        }
+
+        td {
+            padding: 1rem;
+            border-bottom: 1px solid var(--border);
+        }
+
+        tr:hover {
+            background: var(--light-gray);
+        }
+
+        /* STATS CARDS */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .stat-card {
+            background: white;
+            border-radius: 12px;
+            padding: 1.5rem;
+            box-shadow: var(--shadow);
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .stat-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+        }
+
+        .stat-icon.primary {
+            background: rgba(37, 99, 235, 0.1);
+            color: var(--primary);
+        }
+
+        .stat-icon.success {
+            background: rgba(16, 185, 129, 0.1);
+            color: var(--secondary);
+        }
+
+        .stat-icon.warning {
+            background: rgba(245, 158, 11, 0.1);
+            color: var(--warning);
+        }
+
+        .stat-icon.danger {
+            background: rgba(239, 68, 68, 0.1);
+            color: var(--danger);
+        }
+
+        .stat-content {
+            flex: 1;
+        }
+
+        .stat-label {
+            font-size: 0.875rem;
+            color: var(--gray);
+            margin-bottom: 0.25rem;
+        }
+
+        .stat-value {
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: var(--dark);
+        }
+
+        /* PRODUCTOS GRID */
+        .productos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .producto-card {
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 1rem;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .producto-card:hover {
+            border-color: var(--primary);
+            box-shadow: var(--shadow-md);
+        }
+
+        .producto-nombre {
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: var(--dark);
+        }
+
+        .producto-precio {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .sidebar {
+                transform: translateX(-100%);
+            }
+
+            .sidebar.mobile-open {
+                transform: translateX(0);
+            }
+
+            .main-content {
+                margin-left: 0;
+            }
+
+            .header {
+                padding: 1rem;
+            }
+
+            .content {
+                padding: 1rem;
+            }
+
+            .mesas-grid {
+                grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+                gap: 1rem;
+            }
+
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* PANTALLA ESPECÍFICA */
+        .page {
+            display: none;
+        }
+
+        .page.active {
+            display: block;
+        }primary-light), var(--
+
+        /* LOGIN PAGE */
+        .login-container {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            padding: 1rem;
+        }
+
+        .login-card {
+            background: white;
+            border-radius: 16px;
+            padding: 3rem;
+            max-width: 400px;
+            width: 100%;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+
+        .login-header {
+            text-align: center;primary-light));
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 2rem;
+            font-weight: bold;
+            box-shadow: 0 8px 16px rgba(24, 45, 73, 0.3)em;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 2rem;
+            font-weight: bold;
+        }
+
+        .login-title {
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: var(--dark);
+            margin-bottom: 0.5rem;
+        }
+
+        .login-subtitle {
+            color: var(--gray);
+        }
+    </style>
+</head>
+<body>
+    <!-- ========================================
+         PANTALLA DE LOGIN
+         ======================================== -->
+    <div id="page-login" class="page active">
+        <div class="login-container">
+            <div class="login-card">
+                <div class="login-header">
+                    <div class="login-logo">SR</div>
+                    <h1 class="login-title">SimpleResto</h1>
+                    <p class="login-subtitle">Sistema de Gestión Gastronómica</p>
+                </div>
+                <form onsubmit="login(event)">
+                    <div class="form-group">
+                        <label class="form-label">Seleccione su Empresa</label>
+                        <select class="form-control" id="selectEmpresa" required onchange="empresaSeleccionada()">
+                            <option value="">-- Seleccione un establecimiento --</option>
+                            <option value="1">🍕 Pizzería La Esquina</option>
+                            <option value="2">🍔 Burger House</option>
+                            <option value="3">🍝 Trattoria Roma</option>
+                            <option value="4">🥘 Bodegón El Viejo</option>
+                            <option value="5">☕ Café Central</option>
+                            <option value="6">🍣 Sushi Bar Tokio</option>
+                        </select>
+                        <small style="color: var(--gray); font-size: 0.875rem; margin-top: 0.5rem; display: block;">
+                            Si no encuentra su establecimiento, contacte al administrador
+                        </small>
+                    </div>
+                    <div class="form-group" id="credencialesGroup" style="display: none;">
+                        <label class="form-label">Usuario</label>
+                        <input type="text" class="form-control" id="inputUsuario" placeholder="Ingrese su usuario">
+                    </div>
+                    <div class="form-group" id="passwordGroup" style="display: none;">
+                        <label class="form-label">Contraseña</label>
+                        <input type="password" class="form-control" id="inputPassword" placeholder="Ingrese su contraseña">
+                    </div>
+                    <button type="submit" class="btn btn-primary" id="btnLogin" style="width: 100%; justify-content: center;" disabled>
+                        Iniciar Sesión
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================
+         APLICACIÓN PRINCIPAL
+         ======================================== -->
+    <div id="page-main" class="page">
+        <div class="app-container">
+            <!-- SIDEBAR -->
+            <aside class="sidebar" id="sidebar">
+                <div class="sidebar-header">
+                    <div class="logo">SR</div>
+                    <span class="brand-name">SimpleResto</span>
+                </div>
+                <nav>
+                    <ul class="nav-menu">
+                        <li class="nav-item">
+                            <a class="nav-link active" onclick="showPage('mesas')">
+                                <svg class="nav-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                                </svg>
+                                Mesas
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" onclick="showPage('ventas')">
+                                <svg class="nav-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                                </svg>
+                                Ventas
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" onclick="showPage('caja')">
+                                <svg class="nav-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                                Caja
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" onclick="showPage('productos')">
+                                <svg class="nav-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/>
+                                </svg>
+                                Productos
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" onclick="showPage('informes')">
+                                <svg class="nav-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                                </svg>
+                                Informes
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" onclick="showPage('admin')">
+                                <svg class="nav-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                </svg>
+                                Administración
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </aside>
+
+            <!-- MAIN CONTENT -->
+            <main class="main-content">
+                <!-- HEADER -->
+                <header class="header">
+                    <div class="header-left">
+                        <h1 class="page-title" id="pageTitle">Mesas</h1>
+                    </div>
+                    <div class="header-right">
+                        <span class="badge">Caja Abierta</span>
+                        <span class="badge warning">Turno: Tarde</span>
+                        <div class="user-info">
+                            <div class="avatar">JD</div>
+                            <span>Juan Pérez</span>
+                        </div>
+                    </div>
+                </header>
+
+                <!-- CONTENT AREA -->
+                <div class="content">
+                    <!-- PÁGINA: MESAS -->
+                    <div id="content-mesas" class="content-page active">
+                        <div class="stats-grid">
+                            <div class="stat-card">
+                                <div class="stat-icon success">
+                                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="24" height="24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                    </svg>
+                                </div>
+                                <div class="stat-content">
+                                    <div class="stat-label">Mesas Libres</div>
+                                    <div class="stat-value">8</div>
+                                </div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-icon warning">
+                                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="24" height="24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                    </svg>
+                                </div>
+                                <div class="stat-content">
+                                    <div class="stat-label">Mesas Ocupadas</div>
+                                    <div class="stat-value">5</div>
+                                </div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-icon danger">
+                                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="24" height="24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                    </svg>
+                                </div>
+                                <div class="stat-content">
+                                    <div class="stat-label">Esperando Factura</div>
+                                    <div class="stat-value">2</div>
+                                </div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-icon primary">
+                                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="24" height="24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z"/>
+                                    </svg>
+                                </div>
+                                <div class="stat-content">
+                                    <div class="stat-label">Total en Mesas</div>
+                                    <div class="stat-value">$12,450</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="card">
+                            <div class="card-header">
+                                <h2 class="card-title">Salón Principal</h2>
+                                <button class="btn btn-primary btn-sm" onclick="abrirModal('modalAbrirMesa')">
+                                    Nueva Comanda
+                                </button>
+                            </div>
+                            <div class="card-body">
+                                <div class="mesas-grid">
+                                    <div class="mesa-card libre" onclick="abrirModal('modalAbrirMesa')">
+                                        <div class="mesa-numero">1</div>
+                                        <span class="mesa-estado libre">Libre</span>
+                                        <div class="mesa-info">4 personas</div>
+                                    </div>
+                                    <div class="mesa-card ocupada" onclick="abrirModal('modalComanda')">
+                                        <div class="mesa-numero">2</div>
+                                        <span class="mesa-estado ocupada">Ocupada</span>
+                                        <div class="mesa-info">Mozo: Carlos</div>
+                                        <div class="mesa-total">$2,850</div>
+                                    </div>
+                                    <div class="mesa-card libre">
+                                        <div class="mesa-numero">3</div>
+                                        <span class="mesa-estado libre">Libre</span>
+                                        <div class="mesa-info">2 personas</div>
+                                    </div>
+                                    <div class="mesa-card ocupada" onclick="abrirModal('modalComanda')">
+                                        <div class="mesa-numero">4</div>
+                                        <span class="mesa-estado ocupada">Ocupada</span>
+                                        <div class="mesa-info">Mozo: María</div>
+                                        <div class="mesa-total">$4,120</div>
+                                    </div>
+                                    <div class="mesa-card esperando" onclick="abrirModal('modalFacturar')">
+                                        <div class="mesa-numero">5</div>
+                                        <span class="mesa-estado esperando">Esperando</span>
+                                        <div class="mesa-info">Para facturar</div>
+                                        <div class="mesa-total">$5,600</div>
+                                    </div>
+                                    <div class="mesa-card libre">
+                                        <div class="mesa-numero">6</div>
+                                        <span class="mesa-estado libre">Libre</span>
+                                        <div class="mesa-info">6 personas</div>
+                                    </div>
+                                    <div class="mesa-card ocupada">
+                                        <div class="mesa-numero">7</div>
+                                        <span class="mesa-estado ocupada">Ocupada</span>
+                                        <div class="mesa-info">Mozo: Juan</div>
+                                        <div class="mesa-total">$1,890</div>
+                                    </div>
+                                    <div class="mesa-card libre">
+                                        <div class="mesa-numero">8</div>
+                                        <span class="mesa-estado libre">Libre</span>
+                                        <div class="mesa-info">4 personas</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- PÁGINA: VENTAS -->
+                    <div id="content-ventas" class="content-page">
+                        <div class="card">
+                            <div class="card-header">
+                                <h2 class="card-title">Ventas del Día</h2>
+                                <button class="btn btn-primary btn-sm">Exportar</button>
+                            </div>
+                            <div class="card-body">
+                                <div class="table-container">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>#</th>
+                                                <th>Fecha/Hora</th>
+                                                <th>Mesa</th>
+                                                <th>Mozo</th>
+                                                <th>Tipo Comp.</th>
+                                                <th>Total</th>
+                                                <th>Estado</th>
+                                                <th>Acciones</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>001</td>
+                                                <td>01/02/2026 12:30</td>
+                                                <td>Mesa 5</td>
+                                                <td>Carlos</td>
+                                                <td>Factura B</td>
+                                                <td>$5,600</td>
+                                                <td><span class="badge">Pagada</span></td>
+                                                <td>
+                                                    <button class="btn btn-secondary btn-sm">Ver</button>
+                                                    <button class="btn btn-secondary btn-sm">Imprimir</button>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>002</td>
+                                                <td>01/02/2026 13:15</td>
+                                                <td>Mesa 2</td>
+                                                <td>María</td>
+                                                <td>Ticket</td>
+                                                <td>$2,850</td>
+                                                <td><span class="badge">Pagada</span></td>
+                                                <td>
+                                                    <button class="btn btn-secondary btn-sm">Ver</button>
+                                                    <button class="btn btn-secondary btn-sm">Imprimir</button>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>003</td>
+                                                <td>01/02/2026 14:00</td>
+                                                <td>Mesa 7</td>
+                                                <td>Juan</td>
+                                                <td>Factura A</td>
+                                                <td>$8,920</td>
+                                                <td><span class="badge">Pagada</span></td>
+                                                <td>
+                                                    <button class="btn btn-secondary btn-sm">Ver</button>
+                                                    <button class="btn btn-secondary btn-sm">Imprimir</button>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- PÁGINA: CAJA -->
+                    <div id="content-caja" class="content-page">
+                        <div class="stats-grid">
+                            <div class="stat-card">
+                                <div class="stat-icon success">💵</div>
+                                <div class="stat-content">
+                                    <div class="stat-label">Efectivo</div>
+                                    <div class="stat-value">$25,600</div>
+                                </div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-icon primary">💳</div>
+                                <div class="stat-content">
+                                    <div class="stat-label">Tarjetas</div>
+                                    <div class="stat-value">$42,300</div>
+                                </div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-icon warning">🏦</div>
+                                <div class="stat-content">
+                                    <div class="stat-label">Transferencias</div>
+                                    <div class="stat-value">$18,450</div>
+                                </div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-icon success">💰</div>
+                                <div class="stat-content">
+                                    <div class="stat-label">Total Recaudado</div>
+                                    <div class="stat-value">$86,350</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="card">
+                            <div class="card-header">
+                                <h2 class="card-title">Planilla de Caja - Turno Tarde</h2>
+                                <button class="btn btn-danger btn-sm">Cerrar Caja</button>
+                            </div>
+                            <div class="card-body">
+                                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
+                                    <div>
+                                        <h3 style="margin-bottom: 1rem; font-size: 1.125rem;">Información</h3>
+                                        <p><strong>Usuario:</strong> Juan Pérez</p>
+                                        <p><strong>Apertura:</strong> 01/02/2026 14:00</p>
+                                        <p><strong>Monto Inicial:</strong> $5,000</p>
+                                    </div>
+                                    <div>
+                                        <h3 style="margin-bottom: 1rem; font-size: 1.125rem;">Resumen</h3>
+                                        <p><strong>Ventas:</strong> 28</p>
+                                        <p><strong>Ticket Promedio:</strong> $3,084</p>
+                                        <p><strong>Tiempo Abierta:</strong> 6h 30m</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- PÁGINA: PRODUCTOS -->
+                    <div id="content-productos" class="content-page">
+                        <div class="card">
+                            <div class="card-header">
+                                <h2 class="card-title">Productos</h2>
+                                <button class="btn btn-primary btn-sm">Nuevo Producto</button>
+                            </div>
+                            <div class="card-body">
+                                <div style="margin-bottom: 1rem;">
+                                    <input type="text" class="form-control" placeholder="Buscar producto..." style="max-width: 400px;">
+                                </div>
+                                <div class="table-container">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Código</th>
+                                                <th>Nombre</th>
+                                                <th>Categoría</th>
+                                                <th>Precio</th>
+                                                <th>Estado</th>
+                                                <th>Acciones</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>001</td>
+                                                <td>Milanesa Napolitana</td>
+                                                <td>Platos Principales</td>
+                                                <td>$2,500</td>
+                                                <td><span class="badge">Activo</span></td>
+                                                <td>
+                                                    <button class="btn btn-secondary btn-sm">Editar</button>
+                                                    <button class="btn btn-danger btn-sm">Eliminar</button>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>002</td>
+                                                <td>Pizza Muzzarella</td>
+                                                <td>Pizzas</td>
+                                                <td>$1,800</td>
+                                                <td><span class="badge">Activo</span></td>
+                                                <td>
+                                                    <button class="btn btn-secondary btn-sm">Editar</button>
+                                                    <button class="btn btn-danger btn-sm">Eliminar</button>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>003</td>
+                                                <td>Coca Cola 500ml</td>
+                                                <td>Bebidas</td>
+                                                <td>$450</td>
+                                                <td><span class="badge">Activo</span></td>
+                                                <td>
+                                                    <button class="btn btn-secondary btn-sm">Editar</button>
+                                                    <button class="btn btn-danger btn-sm">Eliminar</button>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- PÁGINA: INFORMES -->
+                    <div id="content-informes" class="content-page">
+                        <div class="card">
+                            <div class="card-header">
+                                <h2 class="card-title">Informes y Reportes</h2>
+                            </div>
+                            <div class="card-body">
+                                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem;">
+                                    <div class="stat-card" style="cursor: pointer;">
+                                        <div class="stat-icon primary">📊</div>
+                                        <div class="stat-content">
+                                            <div class="stat-label">Informe de Ventas</div>
+                                            <p style="font-size: 0.875rem; color: var(--gray); margin-top: 0.5rem;">Ventas por período, turno, mozo</p>
+                                        </div>
+                                    </div>
+                                    <div class="stat-card" style="cursor: pointer;">
+                                        <div class="stat-icon success">📦</div>
+                                        <div class="stat-content">
+                                            <div class="stat-label">Productos Vendidos</div>
+                                            <p style="font-size: 0.875rem; color: var(--gray); margin-top: 0.5rem;">Ranking y estadísticas</p>
+                                        </div>
+                                    </div>
+                                    <div class="stat-card" style="cursor: pointer;">
+                                        <div class="stat-icon warning">📋</div>
+                                        <div class="stat-content">
+                                            <div class="stat-label">Libro IVA Ventas</div>
+                                            <p style="font-size: 0.875rem; color: var(--gray); margin-top: 0.5rem;">Comprobantes fiscales</p>
+                                        </div>
+                                    </div>
+                                    <div class="stat-card" style="cursor: pointer;">
+                                        <div class="stat-icon danger">💰</div>
+                                        <div class="stat-content">
+                                            <div class="stat-label">Resumen de Caja</div>
+                                            <p style="font-size: 0.875rem; color: var(--gray); margin-top: 0.5rem;">Arqueos y cierres</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- PÁGINA: ADMINISTRACIÓN -->
+                    <div id="content-admin" class="content-page">
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem;">
+                            <div class="card">
+                                <div class="card-header">
+                                    <h3 class="card-title">Empresa</h3>
+                                </div>
+                                <div class="card-body">
+                                    <p style="color: var(--gray); margin-bottom: 1rem;">Configuración de datos fiscales y comerciales</p>
+                                    <button class="btn btn-primary btn-sm">Configurar</button>
+                                </div>
+                            </div>
+                            <div class="card">
+                                <div class="card-header">
+                                    <h3 class="card-title">Usuarios</h3>
+                                </div>
+                                <div class="card-body">
+                                    <p style="color: var(--gray); margin-bottom: 1rem;">Gestión de usuarios y permisos</p>
+                                    <button class="btn btn-primary btn-sm">Gestionar</button>
+                                </div>
+                            </div>
+                            <div class="card">
+                                <div class="card-header">
+                                    <h3 class="card-title">Mesas/Salones</h3>
+                                </div>
+                                <div class="card-body">
+                                    <p style="color: var(--gray); margin-bottom: 1rem;">Configuración de distribución</p>
+                                    <button class="btn btn-primary btn-sm">Configurar</button>
+                                </div>
+                            </div>
+                            <div class="card">
+                                <div class="card-header">
+                                    <h3 class="card-title">Medios de Pago</h3>
+                                </div>
+                                <div class="card-body">
+                                    <p style="color: var(--gray); margin-bottom: 1rem;">Configuración de formas de pago</p>
+                                    <button class="btn btn-primary btn-sm">Configurar</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <!-- ========================================
+         MODALES
+         ======================================== -->
+    
+    <!-- MODAL: Abrir Mesa -->
+    <div id="modalAbrirMesa" class="modal-overlay">
+        <div class="modal">
+            <div class="modal-header">
+                <h3 class="modal-title">Abrir Mesa 1</h3>
+                <button class="modal-close" onclick="cerrarModal('modalAbrirMesa')">×</button>
+            </div>
+            <div class="modal-body">
+                <div class="form-group">
+                    <label class="form-label">Cantidad de Personas</label>
+                    <input type="number" class="form-control" value="2" min="1">
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Mozo Asignado</label>
+                    <select class="form-control">
+                        <option>Carlos</option>
+                        <option>María</option>
+                        <option>Juan</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Observaciones (opcional)</label>
+                    <textarea class="form-control" rows="3"></textarea>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" onclick="cerrarModal('modalAbrirMesa')">Cancelar</button>
+                <button class="btn btn-success" onclick="cerrarModal('modalAbrirMesa')">Abrir Mesa</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL: Comanda (Mesa Ocupada) -->
+    <div id="modalComanda" class="modal-overlay">
+        <div class="modal">
+            <div class="modal-header">
+                <h3 class="modal-title">Mesa 2 - Comanda</h3>
+                <button class="modal-close" onclick="cerrarModal('modalComanda')">×</button>
+            </div>
+            <div class="modal-body">
+                <div style="margin-bottom: 1.5rem;">
+                    <p><strong>Mozo:</strong> Carlos</p>
+                    <p><strong>Personas:</strong> 4</p>
+                    <p><strong>Hora Apertura:</strong> 12:30</p>
+                </div>
+                
+                <h4 style="margin-bottom: 1rem; font-size: 1rem; font-weight: 600;">Productos en la Comanda</h4>
+                <div class="table-container" style="margin-bottom: 1.5rem;">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Producto</th>
+                                <th>Cant.</th>
+                                <th>Precio</th>
+                                <th>Total</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Milanesa Napolitana</td>
+                                <td>2</td>
+                                <td>$2,500</td>
+                                <td>$5,000</td>
+                            </tr>
+                            <tr>
+                                <td>Pizza Muzza</td>
+                                <td>1</td>
+                                <td>$1,800</td>
+                                <td>$1,800</td>
+                            </tr>
+                            <tr>
+                                <td>Coca Cola 500ml</td>
+                                <td>3</td>
+                                <td>$450</td>
+                                <td>$1,350</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div style="text-align: right; padding: 1rem; background: var(--light-gray); border-radius: 8px;">
+                    <p style="font-size: 1.5rem; font-weight: bold; color: var(--primary);">Total: $8,150</p>
+                </div>
+
+                <h4 style="margin: 1.5rem 0 1rem; font-size: 1rem; font-weight: 600;">Agregar Productos</h4>
+                <div class="productos-grid">
+                    <div class="producto-card">
+                        <div class="producto-nombre">Milanesa</div>
+                        <div class="producto-precio">$2,500</div>
+                    </div>
+                    <div class="producto-card">
+                        <div class="producto-nombre">Pizza</div>
+                        <div class="producto-precio">$1,800</div>
+                    </div>
+                    <div class="producto-card">
+                        <div class="producto-nombre">Ensalada</div>
+                        <div class="producto-precio">$1,200</div>
+                    </div>
+                    <div class="producto-card">
+                        <div class="producto-nombre">Coca Cola</div>
+                        <div class="producto-precio">$450</div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" onclick="cerrarModal('modalComanda')">Cerrar</button>
+                <button class="btn btn-primary" onclick="cerrarModal('modalComanda'); abrirModal('modalFacturar')">Facturar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL: Facturar -->
+    <div id="modalFacturar" class="modal-overlay">
+        <div class="modal">
+            <div class="modal-header">
+                <h3 class="modal-title">Facturar Mesa 5</h3>
+                <button class="modal-close" onclick="cerrarModal('modalFacturar')">×</button>
+            </div>
+            <div class="modal-body">
+                <div style="background: var(--light-gray); padding: 1rem; border-radius: 8px; margin-bottom: 1.5rem;">
+                    <h4 style="font-size: 1.125rem; margin-bottom: 0.5rem;">Resumen</h4>
+                    <p><strong>Subtotal:</strong> $4,628</p>
+                    <p><strong>IVA (21%):</strong> $972</p>
+                    <p style="font-size: 1.5rem; font-weight: bold; color: var(--primary); margin-top: 0.5rem;">
+                        Total: $5,600
+                    </p>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">Tipo de Comprobante</label>
+                    <select class="form-control">
+                        <option>Factura B</option>
+                        <option>Factura A</option>
+                        <option>Factura C</option>
+                        <option>Ticket</option>
+                    </select>
+                </div>
+
+                <h4 style="margin: 1.5rem 0 1rem; font-size: 1rem; font-weight: 600;">Medios de Pago</h4>
+                
+                <div class="form-group">
+                    <label class="form-label">Efectivo</label>
+                    <input type="number" class="form-control" placeholder="$0.00">
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">Tarjeta de Débito</label>
+                    <input type="number" class="form-control" placeholder="$0.00">
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">Tarjeta de Crédito</label>
+                    <input type="number" class="form-control" placeholder="$0.00">
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">Transferencia</label>
+                    <input type="number" class="form-control" placeholder="$0.00">
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" onclick="cerrarModal('modalFacturar')">Cancelar</button>
+                <button class="btn btn-success" onclick="cerrarModal('modalFacturar')">Confirmar y Facturar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================
+         JAVASCRIPT
+         ======================================== -->
+    <script>
+        // ===== LOGIN MULTIEMPRESA =====
+        function empresaSeleccionada() {
+            const select = document.getElementById('selectEmpresa');
+            const credencialesGroup = document.getElementById('credencialesGroup');
+            const passwordGroup = document.getElementById('passwordGroup');
+            const btnLogin = document.getElementById('btnLogin');
+            const inputUsuario = document.getElementById('inputUsuario');
+            const inputPassword = document.getElementById('inputPassword');
+            
+            if (select.value) {
+                // Mostrar campos de credenciales con animación
+                credencialesGroup.style.display = 'block';
+                passwordGroup.style.display = 'block';
+                btnLogin.disabled = false;
+                
+                // Hacer required los campos
+                inputUsuario.required = true;
+                inputPassword.required = true;
+                
+                // Actualizar el logo con la inicial de la empresa seleccionada
+                const empresaNombre = select.options[select.selectedIndex].text;
+                // Opcional: podrías cambiar el título para mostrar la empresa
+            } else {
+                credencialesGroup.style.display = 'none';
+                passwordGroup.style.display = 'none';
+                btnLogin.disabled = true;
+                inputUsuario.required = false;
+                inputPassword.required = false;
+            }
+        }
+        
+        // ===== NAVEGACIÓN =====
+        function login(e) {
+            e.preventDefault();
+            const empresa = document.getElementById('selectEmpresa').value;
+            const usuario = document.getElementById('inputUsuario').value;
+            
+            // Simular selección de empresa
+            if (empresa && usuario) {
+                const empresaNombre = document.getElementById('selectEmpresa').options[document.getElementById('selectEmpresa').selectedIndex].text;
+                // Guardar en sessionStorage para mostrar en el header
+                sessionStorage.setItem('empresaNombre', empresaNombre);
+                sessionStorage.setItem('usuario', usuario);
+                
+                document.getElementById('page-login').classList.remove('active');
+                document.getElementById('page-main').classList.add('active');
+                
+                // Actualizar header con info de empresa
+                actualizarInfoEmpresa();
+            }
+        }
+        
+        function actualizarInfoEmpresa() {
+            // Opcional: actualizar el header con el nombre de la empresa
+            const empresaNombre = sessionStorage.getItem('empresaNombre') || 'Empresa';
+            // Podrías agregar esto al header si quieres mostrar la empresa actual
+        }
+
+        function showPage(page) {
+            // Actualizar título
+            const titles = {
+                'mesas': 'Mesas',
+                'ventas': 'Ventas',
+                'caja': 'Caja',
+                'productos': 'Productos',
+                'informes': 'Informes',
+                'admin': 'Administración'
+            };
+            document.getElementById('pageTitle').textContent = titles[page];
+
+            // Actualizar navegación activa
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.classList.remove('active');
+            });
+            event.currentTarget.classList.add('active');
+
+            // Mostrar contenido correspondiente
+            document.querySelectorAll('.content-page').forEach(content => {
+                content.classList.remove('active');
+                content.style.display = 'none';
+            });
+            const targetContent = document.getElementById('content-' + page);
+            if (targetContent) {
+                targetContent.style.display = 'block';
+                setTimeout(() => targetContent.classList.add('active'), 10);
+            }
+        }
+
+        // ===== MODALES =====
+        function abrirModal(modalId) {
+            document.getElementById(modalId).classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function cerrarModal(modalId) {
+            document.getElementById(modalId).classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Cerrar modal al hacer clic fuera
+        document.querySelectorAll('.modal-overlay').forEach(overlay => {
+            overlay.addEventListener('click', function(e) {
+                if (e.target === this) {
+                    this.classList.remove('active');
+                    document.body.style.overflow = 'auto';
+                }
+            });
+        });
+
+        // ===== RESPONSIVE =====
+        function toggleSidebar() {
+            document.getElementById('sidebar').classList.toggle('mobile-open');
+        }
+
+        // ===== INICIALIZACIÓN =====
+        document.addEventListener('DOMContentLoaded', function() {
+            // Mostrar página de mesas por defecto
+            showPage('mesas');
+        });
+    </script>
+</body>
+</html>

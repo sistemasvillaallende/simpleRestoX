@@ -1,0 +1,238 @@
+﻿using SimpleResto.API.Entities;
+using System.Data.SqlClient;
+
+namespace SimpleResto.API.DAL;
+
+public interface IUsuariosDAL
+{
+    Task<Usuario?> GetByUsuarioYEmpresa(string nombreUsuario, int idEmpresa);
+    Task<Usuario?> GetByPk(int idUsuario, int idEmpresa, int idSucursal);
+    
+    // NUEVOS métodos para login en 2 pasos
+    Task<Usuario?> GetByUsuario(string nombreUsuario);
+    Task<Usuario?> GetByUsuarioConEmpresaSucursal(int idUsuario, int idEmpresa, int idSucursal);
+}
+
+public class UsuariosDAL : IUsuariosDAL
+{
+    //private readonly IConfiguration _configuration;
+    private readonly ILogger<UsuariosDAL> _logger;
+
+    // Agrega un campo privado para DALBase
+    private readonly DALBase _dal;
+    ////public UsuariosDAL(DALBase dal)
+    ////{
+    ////    _dal = dal;
+    ////}
+
+    public UsuariosDAL( ILogger<UsuariosDAL> logger, DALBase dal)
+    {
+        //_configuration = configuration;
+        _logger = logger;
+        _dal = dal;
+    }
+
+    //private string GetConnectionString() =>
+    //    _configuration.GetConnectionString("DefaultConnection")!;
+
+    public async Task<Usuario?> GetByUsuarioYEmpresa(string nombreUsuario, int idEmpresa)
+    {
+        using var connection = _dal.GetConnection();
+        await connection.OpenAsync();
+
+        // MULTI-TENANT: Filtro por ID_EMPRESA
+        var query = @"
+            SELECT u.ID, u.ID_EMPRESA, u.ID_SUCURSAL, u.USUARIO, u.PASS, 
+                   u.APELLIDO + ' ' + u.NOMBRE as NombreCompleto, u.MAIL, u.ROL, u.ACTIVO, u.FECHA_ALTA,
+                   e.NOMBRE_FANTASIA as NombreEmpresa,
+                   s.NOMBRE as NombreSucursal
+            FROM USUARIOS u
+            INNER JOIN EMPRESA e ON u.ID_EMPRESA = e.ID
+            INNER JOIN SUCURSALES s ON u.ID_SUCURSAL = s.ID AND u.ID_EMPRESA = s.id_empresa
+            WHERE u.USUARIO = @NombreUsuario 
+              AND u.ID_EMPRESA = @IdEmpresa
+              AND u.ACTIVO = 1";
+
+        using var command = new SqlCommand(query, connection);
+        command.Parameters.AddWithValue("@NombreUsuario", nombreUsuario);
+        command.Parameters.AddWithValue("@IdEmpresa", idEmpresa);
+
+        using var reader = await command.ExecuteReaderAsync();
+
+        if (await reader.ReadAsync())
+        {
+            return new Usuario
+            {
+                IdUsuario = reader.GetInt32(0),
+                IdEmpresa = reader.GetInt32(1),
+                IdSucursal = reader.GetInt32(2),
+                NombreUsuario = reader.GetString(3),
+                Password = reader.GetString(4),
+                NombreCompleto = reader.GetString(5),
+                Email = reader.IsDBNull(6) ? null : reader.GetString(6),
+                Rol = reader.GetInt32(7),
+                Activo = reader.GetBoolean(8),
+                FechaAlta = reader.IsDBNull(9) ? DateTime.Now : reader.GetDateTime(9),
+                NombreEmpresa = reader.GetString(10),
+                NombreSucursal = reader.GetString(11)
+            };
+        }
+
+        return null;
+    }
+
+    public async Task<Usuario?> GetByPk(int idUsuario, int idEmpresa, int idSucursal)
+    {
+        using var connection = _dal.GetConnection();
+        await connection.OpenAsync();
+
+        // MULTI-TENANT: Filtro por ID_EMPRESA e ID_SUCURSAL
+        var query = @"
+            SELECT u.ID, u.ID_EMPRESA, u.ID_SUCURSAL, u.USUARIO, u.PASS, 
+                   u.APELLIDO + ' ' + u.NOMBRE as NombreCompleto, u.MAIL, u.ROL, u.ACTIVO, u.FECHA_ALTA,
+                   e.NOMBRE_FANTASIA as NombreEmpresa,
+                   s.NOMBRE as NombreSucursal
+            FROM USUARIOS u
+            INNER JOIN EMPRESA e ON u.ID_EMPRESA = e.ID
+            INNER JOIN SUCURSALES s ON u.ID_SUCURSAL = s.ID AND u.ID_EMPRESA = s.id_empresa
+            WHERE u.ID = @IdUsuario 
+              AND u.ID_EMPRESA = @IdEmpresa 
+              AND u.ID_SUCURSAL = @IdSucursal";
+
+        using var command = new SqlCommand(query, connection);
+        command.Parameters.AddWithValue("@IdUsuario", idUsuario);
+        command.Parameters.AddWithValue("@IdEmpresa", idEmpresa);
+        command.Parameters.AddWithValue("@IdSucursal", idSucursal);
+
+        using var reader = await command.ExecuteReaderAsync();
+
+        if (await reader.ReadAsync())
+        {
+            return new Usuario
+            {
+                IdUsuario = reader.GetInt32(0),
+                IdEmpresa = reader.GetInt32(1),
+                IdSucursal = reader.GetInt32(2),
+                NombreUsuario = reader.GetString(3),
+                Password = reader.GetString(4),
+                NombreCompleto = reader.GetString(5),
+                Email = reader.IsDBNull(6) ? null : reader.GetString(6),
+                Rol = reader.GetInt32(7),
+                Activo = reader.GetBoolean(8),
+                FechaAlta = reader.IsDBNull(9) ? DateTime.Now : reader.GetDateTime(9),
+                NombreEmpresa = reader.GetString(10),
+                NombreSucursal = reader.GetString(11)
+            };
+        }
+
+        return null;
+    }
+
+    // ============================================
+    // NUEVOS MÉTODOS - LOGIN EN 2 PASOS
+    // ============================================
+
+    public async Task<Usuario?> GetByUsuario(string nombreUsuario)
+    {
+        using var connection = _dal.GetConnection();
+        await connection.OpenAsync();
+
+        // Buscar usuario SIN filtrar por empresa (para validar credenciales globalmente)
+        var sql = @"
+            SELECT TOP 1
+                u.ID,
+                u.ID_EMPRESA,
+                u.ID_SUCURSAL,
+                u.USUARIO,
+                u.PASS,
+                u.APELLIDO + ' ' + u.NOMBRE as NombreCompleto,
+                u.MAIL,
+                u.ROL,
+                u.ACTIVO,
+                u.FECHA_ALTA,
+                e.NOMBRE_FANTASIA as NombreEmpresa,
+                s.NOMBRE as NombreSucursal
+            FROM USUARIOS u
+            LEFT JOIN EMPRESA e ON u.ID_EMPRESA = e.ID
+            LEFT JOIN SUCURSALES s ON u.ID_SUCURSAL = s.ID
+            WHERE u.USUARIO = @NombreUsuario";
+
+        using var command = new SqlCommand(sql, connection);
+        command.Parameters.AddWithValue("@NombreUsuario", nombreUsuario);
+
+        using var reader = await command.ExecuteReaderAsync();
+        if (await reader.ReadAsync())
+        {
+            return new Usuario
+            {
+                IdUsuario = reader.GetInt32(0),
+                IdEmpresa = reader.IsDBNull(1) ? 0 : reader.GetInt32(1),
+                IdSucursal = reader.IsDBNull(2) ? 0 : reader.GetInt32(2),
+                NombreUsuario = reader.GetString(3),
+                Password = reader.GetString(4),
+                NombreCompleto = reader.GetString(5),
+                Email = reader.IsDBNull(6) ? null : reader.GetString(6),
+                Rol = reader.GetInt32(7),
+                Activo = reader.GetBoolean(8),
+                FechaAlta = reader.IsDBNull(9) ? DateTime.Now : reader.GetDateTime(9),
+                NombreEmpresa = reader.IsDBNull(10) ? null : reader.GetString(10),
+                NombreSucursal = reader.IsDBNull(11) ? null : reader.GetString(11)
+            };
+        }
+
+        return null;
+    }
+
+    public async Task<Usuario?> GetByUsuarioConEmpresaSucursal(int idUsuario, int idEmpresa, int idSucursal)
+    {
+        using var connection = _dal.GetConnection();
+        await connection.OpenAsync();
+
+        // Obtener usuario con la empresa/sucursal específica seleccionada
+        var sql = @"
+            SELECT 
+                u.ID,
+                @IdEmpresa as IdEmpresa,
+                @IdSucursal as IdSucursal,
+                u.USUARIO,
+                u.PASS,
+                u.APELLIDO + ' ' + u.NOMBRE as NombreCompleto,
+                u.MAIL,
+                u.ROL,
+                u.ACTIVO,
+                u.FECHA_ALTA,
+                e.NOMBRE_FANTASIA as NombreEmpresa,
+                s.NOMBRE as NombreSucursal
+            FROM USUARIOS u
+            INNER JOIN EMPRESA e ON e.ID = @IdEmpresa
+            INNER JOIN SUCURSALES s ON s.ID = @IdSucursal
+            WHERE u.ID = @IdUsuario";
+
+        using var command = new SqlCommand(sql, connection);
+        command.Parameters.AddWithValue("@IdUsuario", idUsuario);
+        command.Parameters.AddWithValue("@IdEmpresa", idEmpresa);
+        command.Parameters.AddWithValue("@IdSucursal", idSucursal);
+
+        using var reader = await command.ExecuteReaderAsync();
+        if (await reader.ReadAsync())
+        {
+            return new Usuario
+            {
+                IdUsuario = reader.GetInt32(0),
+                IdEmpresa = reader.GetInt32(1),
+                IdSucursal = reader.GetInt32(2),
+                NombreUsuario = reader.GetString(3),
+                Password = reader.GetString(4),
+                NombreCompleto = reader.GetString(5),
+                Email = reader.IsDBNull(6) ? null : reader.GetString(6),
+                Rol = reader.GetInt32(7),
+                Activo = reader.GetBoolean(8),
+                FechaAlta = reader.IsDBNull(9) ? DateTime.Now : reader.GetDateTime(9),
+                NombreEmpresa = reader.GetString(10),
+                NombreSucursal = reader.GetString(11)
+            };
+        }
+
+        return null;
+    }
+}

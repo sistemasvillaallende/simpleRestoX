@@ -1,0 +1,12 @@
+D:\Dev\NET2018\simpleResto2\Entity\bin\Debug\Entity.dll
+D:\Dev\NET2018\simpleResto2\Entity\bin\Debug\Entity.pdb
+D:\Dev\NET2018\simpleResto2\Entity\obj\Debug\Entity.csproj.CoreCompileInputs.cache
+D:\Dev\NET2018\simpleResto2\Entity\obj\Debug\Entity.dll
+D:\Dev\NET2018\simpleResto2\Entity\obj\Debug\Entity.pdb
+D:\Dev\NET2018\simpleResto2\Entity\obj\Debug\Entity.csproj.AssemblyReference.cache
+D:\Copilot\simpleRestoX\legacy\Entity\bin\Debug\Entity.dll
+D:\Copilot\simpleRestoX\legacy\Entity\bin\Debug\Entity.pdb
+D:\Copilot\simpleRestoX\legacy\Entity\obj\Debug\Entity.csprojAssemblyReference.cache
+D:\Copilot\simpleRestoX\legacy\Entity\obj\Debug\Entity.csproj.CoreCompileInputs.cache
+D:\Copilot\simpleRestoX\legacy\Entity\obj\Debug\Entity.dll
+D:\Copilot\simpleRestoX\legacy\Entity\obj\Debug\Entity.pdb

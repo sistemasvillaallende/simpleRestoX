@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="https://bodegonmendoza.com.ar/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" targetNamespace="https://bodegonmendoza.com.ar/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="https://bodegonmendoza.com.ar/">
+      <s:element name="print">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="lote" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="printResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="printResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="printFactura">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="lote" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="printFacturaResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="printFacturaResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="printSoapIn">
+    <wsdl:part name="parameters" element="tns:print" />
+  </wsdl:message>
+  <wsdl:message name="printSoapOut">
+    <wsdl:part name="parameters" element="tns:printResponse" />
+  </wsdl:message>
+  <wsdl:message name="printFacturaSoapIn">
+    <wsdl:part name="parameters" element="tns:printFactura" />
+  </wsdl:message>
+  <wsdl:message name="printFacturaSoapOut">
+    <wsdl:part name="parameters" element="tns:printFacturaResponse" />
+  </wsdl:message>
+  <wsdl:portType name="WSPrintResponseSoap">
+    <wsdl:operation name="print">
+      <wsdl:input message="tns:printSoapIn" />
+      <wsdl:output message="tns:printSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="printFactura">
+      <wsdl:input message="tns:printFacturaSoapIn" />
+      <wsdl:output message="tns:printFacturaSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="WSPrintResponseSoap" type="tns:WSPrintResponseSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="print">
+      <soap:operation soapAction="https://bodegonmendoza.com.ar/print" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="printFactura">
+      <soap:operation soapAction="https://bodegonmendoza.com.ar/printFactura" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="WSPrintResponseSoap12" type="tns:WSPrintResponseSoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="print">
+      <soap12:operation soapAction="https://bodegonmendoza.com.ar/print" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="printFactura">
+      <soap12:operation soapAction="https://bodegonmendoza.com.ar/printFactura" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="WSPrintResponse">
+    <wsdl:port name="WSPrintResponseSoap" binding="tns:WSPrintResponseSoap">
+      <soap:address location="http://bodegonmendoza.ddns.net/WSPrintResponse.asmx" />
+    </wsdl:port>
+    <wsdl:port name="WSPrintResponseSoap12" binding="tns:WSPrintResponseSoap12">
+      <soap12:address location="http://bodegonmendoza.ddns.net/WSPrintResponse.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

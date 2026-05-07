@@ -1,0 +1,1183 @@
+2026-02-28 01:08:14.440 -03:00 [INF] 🚀 SimpleResto API iniciada - Multi-Tenant System
+2026-02-28 01:08:14.487 -03:00 [INF] 📚 Swagger UI disponible en: http://localhost:5050
+2026-02-28 01:08:14.530 -03:00 [INF] User profile is available. Using 'C:\Users\mandres\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-02-28 01:08:14.729 -03:00 [INF] Now listening on: http://localhost:5050
+2026-02-28 01:08:14.761 -03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-28 01:08:14.762 -03:00 [INF] Hosting environment: Development
+2026-02-28 01:08:14.762 -03:00 [INF] Content root path: D:\Copilot\simpleRestoX\backend\SimpleResto.API
+2026-02-28 01:08:15.595 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/index.html - null null
+2026-02-28 01:08:15.766 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/index.html - 200 null text/html;charset=utf-8 174.8052ms
+2026-02-28 01:08:15.803 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/_framework/aspnetcore-browser-refresh.js - null null
+2026-02-28 01:08:15.804 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/_vs/browserLink - null null
+2026-02-28 01:08:15.806 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/_framework/aspnetcore-browser-refresh.js - 200 16515 application/javascript; charset=utf-8 3.3483ms
+2026-02-28 01:08:15.828 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/_vs/browserLink - 200 null text/javascript; charset=UTF-8 23.8856ms
+2026-02-28 01:08:15.852 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/swagger/v1/swagger.json - null null
+2026-02-28 01:08:15.867 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 14.2243ms
+2026-02-28 01:08:17.623 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:08:17.629 -03:00 [WRN] Failed to determine the https port for redirect.
+2026-02-28 01:08:17.630 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:08:17.632 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 3.9219 ms
+2026-02-28 01:08:17.633 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 10.1038ms
+2026-02-28 01:08:17.635 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:08:17.637 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:08:18.408 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:08:18.420 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:08:18.589 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:08:18.601 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 175.1326ms
+2026-02-28 01:08:18.602 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:08:18.603 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 965.6282 ms
+2026-02-28 01:08:18.604 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 969.1565ms
+2026-02-28 01:08:21.519 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:08:21.521 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:08:21.524 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:08:21.524 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:08:21.535 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:08:21.535 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 10.0319ms
+2026-02-28 01:08:21.536 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:08:21.537 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 15.7109 ms
+2026-02-28 01:08:21.537 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 18.1204ms
+2026-02-28 01:08:34.166 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/auth/login-initial - null null
+2026-02-28 01:08:34.169 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:08:34.169 -03:00 [INF] HTTP OPTIONS /api/auth/login-initial responded 204 in 0.8167 ms
+2026-02-28 01:08:34.171 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/auth/login-initial - 204 null null 4.853ms
+2026-02-28 01:08:34.173 -03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5050/api/auth/login-initial - application/json 65
+2026-02-28 01:08:34.174 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:08:34.176 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.AuthController.LoginInitial (SimpleResto.API)'
+2026-02-28 01:08:34.183 -03:00 [INF] Route matched with {action = "LoginInitial", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] LoginInitial(SimpleResto.API.DTOs.LoginInitialRequest) on controller SimpleResto.API.Controllers.AuthController (SimpleResto.API).
+2026-02-28 01:08:34.226 -03:00 [INF] Login inicial OK - Cuit usuario: 20225378232, Usuario: admin
+2026-02-28 01:08:34.228 -03:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`5[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[SimpleResto.API.Entities.EmpresaSucursalInfo, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-02-28 01:08:34.231 -03:00 [INF] Executed action SimpleResto.API.Controllers.AuthController.LoginInitial (SimpleResto.API) in 47.5593ms
+2026-02-28 01:08:34.232 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.AuthController.LoginInitial (SimpleResto.API)'
+2026-02-28 01:08:34.233 -03:00 [INF] HTTP POST /api/auth/login-initial responded 200 in 58.4092 ms
+2026-02-28 01:08:34.233 -03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5050/api/auth/login-initial - 200 null application/json; charset=utf-8 60.6789ms
+2026-02-28 01:08:38.661 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/auth/login-complete - null null
+2026-02-28 01:08:38.663 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:08:38.663 -03:00 [INF] HTTP OPTIONS /api/auth/login-complete responded 204 in 0.3436 ms
+2026-02-28 01:08:38.664 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/auth/login-complete - 204 null null 2.731ms
+2026-02-28 01:08:38.665 -03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5050/api/auth/login-complete - application/json 44
+2026-02-28 01:08:38.666 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:08:38.666 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.AuthController.LoginComplete (SimpleResto.API)'
+2026-02-28 01:08:38.669 -03:00 [INF] Route matched with {action = "LoginComplete", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] LoginComplete(SimpleResto.API.DTOs.LoginCompleteRequest) on controller SimpleResto.API.Controllers.AuthController (SimpleResto.API).
+2026-02-28 01:08:38.702 -03:00 [INF] Executing OkObjectResult, writing value of type 'SimpleResto.API.DTOs.LoginResponse'.
+2026-02-28 01:08:38.704 -03:00 [INF] Executed action SimpleResto.API.Controllers.AuthController.LoginComplete (SimpleResto.API) in 34.61ms
+2026-02-28 01:08:38.705 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.AuthController.LoginComplete (SimpleResto.API)'
+2026-02-28 01:08:38.706 -03:00 [INF] HTTP POST /api/auth/login-complete responded 200 in 39.8388 ms
+2026-02-28 01:08:38.706 -03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5050/api/auth/login-complete - 200 null application/json; charset=utf-8 41.3566ms
+2026-02-28 01:08:38.720 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:08:38.721 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:08:38.722 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:08:38.723 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:08:38.723 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 1.6069 ms
+2026-02-28 01:08:38.723 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.6524 ms
+2026-02-28 01:08:38.724 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 4.2467ms
+2026-02-28 01:08:38.725 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 4.2331ms
+2026-02-28 01:08:38.727 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:08:38.729 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:08:38.731 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:08:38.731 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:08:38.739 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:08:38.740 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 8.0545ms
+2026-02-28 01:08:38.741 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:08:38.741 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:08:38.742 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:08:38.742 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 13.0482 ms
+2026-02-28 01:08:38.743 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:08:38.743 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 16.7451ms
+2026-02-28 01:08:38.744 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:08:38.750 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:08:38.752 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 5.8417ms
+2026-02-28 01:08:38.752 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:08:38.753 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 11.0294 ms
+2026-02-28 01:08:38.754 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 13.0657ms
+2026-02-28 01:08:40.901 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:08:40.902 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:08:40.903 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:08:40.904 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:08:40.911 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:08:40.912 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 7.3586ms
+2026-02-28 01:08:40.913 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:08:40.913 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:08:40.914 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 11.5220 ms
+2026-02-28 01:08:40.915 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:08:40.915 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 14.7833ms
+2026-02-28 01:08:40.916 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:08:40.917 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:08:40.923 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:08:40.924 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 5.5068ms
+2026-02-28 01:08:40.924 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:08:40.925 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 10.1960 ms
+2026-02-28 01:08:40.926 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 12.4919ms
+2026-02-28 01:08:46.206 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/empresas?incluirInactivas=false - null null
+2026-02-28 01:08:46.208 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/empresas?incluirInactivas=false - null null
+2026-02-28 01:08:46.207 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/roles?incluirInactivos=false - null null
+2026-02-28 01:08:46.207 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/sucursales?incluirInactivas=false - null null
+2026-02-28 01:08:46.216 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/sucursales?incluirInactivas=false - null null
+2026-02-28 01:08:46.219 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/roles?incluirInactivos=false - null null
+2026-02-28 01:08:46.222 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:08:46.224 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:08:46.224 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:08:46.225 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:08:46.227 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:08:46.228 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:08:46.228 -03:00 [INF] HTTP OPTIONS /api/seguridad/empresas responded 204 in 6.1043 ms
+2026-02-28 01:08:46.229 -03:00 [INF] HTTP OPTIONS /api/seguridad/empresas responded 204 in 4.8835 ms
+2026-02-28 01:08:46.229 -03:00 [INF] HTTP OPTIONS /api/seguridad/roles responded 204 in 4.9445 ms
+2026-02-28 01:08:46.231 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/empresas?incluirInactivas=false - 204 null null 24.7997ms
+2026-02-28 01:08:46.232 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/empresas?incluirInactivas=false - 204 null null 23.3108ms
+2026-02-28 01:08:46.229 -03:00 [INF] HTTP OPTIONS /api/seguridad/sucursales responded 204 in 4.3360 ms
+2026-02-28 01:08:46.237 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/seguridad/empresas?incluirInactivas=false - null null
+2026-02-28 01:08:46.236 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/roles?incluirInactivos=false - 204 null null 28.4711ms
+2026-02-28 01:08:46.230 -03:00 [INF] HTTP OPTIONS /api/seguridad/sucursales responded 204 in 3.2619 ms
+2026-02-28 01:08:46.230 -03:00 [INF] HTTP OPTIONS /api/seguridad/roles responded 204 in 1.9404 ms
+2026-02-28 01:08:46.239 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/sucursales?incluirInactivas=false - 204 null null 31.6303ms
+2026-02-28 01:08:46.240 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:08:46.241 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/seguridad/roles?incluirInactivos=false - null null
+2026-02-28 01:08:46.241 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/sucursales?incluirInactivas=false - 204 null null 25.7221ms
+2026-02-28 01:08:46.242 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/roles?incluirInactivos=false - 204 null null 23.3021ms
+2026-02-28 01:08:46.246 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.SeguridadController.GetEmpresas (SimpleResto.API)'
+2026-02-28 01:08:46.246 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:08:46.244 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/seguridad/sucursales?incluirInactivas=false - null null
+2026-02-28 01:08:46.249 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.SeguridadController.GetRoles (SimpleResto.API)'
+2026-02-28 01:08:46.250 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:08:46.251 -03:00 [INF] Route matched with {action = "GetEmpresas", controller = "Seguridad"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetEmpresas() on controller SimpleResto.API.Controllers.SeguridadController (SimpleResto.API).
+2026-02-28 01:08:46.251 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.SeguridadController.GetSucursales (SimpleResto.API)'
+2026-02-28 01:08:49.464 -03:00 [INF] Route matched with {action = "GetRoles", controller = "Seguridad"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetRoles(Boolean) on controller SimpleResto.API.Controllers.SeguridadController (SimpleResto.API).
+2026-02-28 01:08:51.425 -03:00 [INF] Route matched with {action = "GetSucursales", controller = "Seguridad"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetSucursales() on controller SimpleResto.API.Controllers.SeguridadController (SimpleResto.API).
+2026-02-28 01:08:53.382 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.EmpresaGestionDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:08:53.384 -03:00 [INF] Executed action SimpleResto.API.Controllers.SeguridadController.GetEmpresas (SimpleResto.API) in 7132.8353ms
+2026-02-28 01:08:53.385 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.SeguridadController.GetEmpresas (SimpleResto.API)'
+2026-02-28 01:08:53.385 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/seguridad/empresas?incluirInactivas=false - null null
+2026-02-28 01:08:53.387 -03:00 [INF] HTTP GET /api/seguridad/empresas responded 200 in 7147.4979 ms
+2026-02-28 01:08:53.389 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:08:53.389 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/seguridad/empresas?incluirInactivas=false - 200 null application/json; charset=utf-8 7152.2219ms
+2026-02-28 01:08:53.390 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.SeguridadController.GetEmpresas (SimpleResto.API)'
+2026-02-28 01:08:53.391 -03:00 [INF] Route matched with {action = "GetEmpresas", controller = "Seguridad"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetEmpresas() on controller SimpleResto.API.Controllers.SeguridadController (SimpleResto.API).
+2026-02-28 01:08:54.801 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.RolSistemaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:08:54.801 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.SucursalGestionDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:08:55.486 -03:00 [INF] Executed action SimpleResto.API.Controllers.SeguridadController.GetRoles (SimpleResto.API) in 4061.8615ms
+2026-02-28 01:08:55.486 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.EmpresaGestionDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:08:55.487 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.SeguridadController.GetRoles (SimpleResto.API)'
+2026-02-28 01:08:55.487 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/seguridad/roles?incluirInactivos=false - null null
+2026-02-28 01:08:55.487 -03:00 [INF] Executed action SimpleResto.API.Controllers.SeguridadController.GetSucursales (SimpleResto.API) in 2958.7671ms
+2026-02-28 01:08:55.488 -03:00 [INF] Executed action SimpleResto.API.Controllers.SeguridadController.GetEmpresas (SimpleResto.API) in 2095.6994ms
+2026-02-28 01:08:55.488 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/seguridad/sucursales?incluirInactivas=false - null null
+2026-02-28 01:08:55.488 -03:00 [INF] HTTP GET /api/seguridad/roles responded 200 in 9242.3573 ms
+2026-02-28 01:08:55.489 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:08:55.490 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.SeguridadController.GetSucursales (SimpleResto.API)'
+2026-02-28 01:08:55.490 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.SeguridadController.GetEmpresas (SimpleResto.API)'
+2026-02-28 01:08:55.491 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:08:55.492 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/seguridad/roles?incluirInactivos=false - 200 null application/json; charset=utf-8 9250.947ms
+2026-02-28 01:08:55.493 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.SeguridadController.GetRoles (SimpleResto.API)'
+2026-02-28 01:08:55.493 -03:00 [INF] HTTP GET /api/seguridad/sucursales responded 200 in 9242.9132 ms
+2026-02-28 01:08:55.494 -03:00 [INF] HTTP GET /api/seguridad/empresas responded 200 in 2105.2566 ms
+2026-02-28 01:08:55.495 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.SeguridadController.GetSucursales (SimpleResto.API)'
+2026-02-28 01:08:55.496 -03:00 [INF] Route matched with {action = "GetRoles", controller = "Seguridad"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetRoles(Boolean) on controller SimpleResto.API.Controllers.SeguridadController (SimpleResto.API).
+2026-02-28 01:08:55.497 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/seguridad/sucursales?incluirInactivas=false - 200 null application/json; charset=utf-8 9253.2817ms
+2026-02-28 01:08:55.498 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/seguridad/empresas?incluirInactivas=false - 200 null application/json; charset=utf-8 2112.7184ms
+2026-02-28 01:08:55.498 -03:00 [INF] Route matched with {action = "GetSucursales", controller = "Seguridad"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetSucursales() on controller SimpleResto.API.Controllers.SeguridadController (SimpleResto.API).
+2026-02-28 01:08:55.501 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.RolSistemaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:08:56.461 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.SucursalGestionDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:08:56.462 -03:00 [INF] Executed action SimpleResto.API.Controllers.SeguridadController.GetRoles (SimpleResto.API) in 963.0104ms
+2026-02-28 01:08:56.464 -03:00 [INF] Executed action SimpleResto.API.Controllers.SeguridadController.GetSucursales (SimpleResto.API) in 960.4573ms
+2026-02-28 01:08:56.464 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.SeguridadController.GetRoles (SimpleResto.API)'
+2026-02-28 01:08:56.465 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.SeguridadController.GetSucursales (SimpleResto.API)'
+2026-02-28 01:08:56.465 -03:00 [INF] HTTP GET /api/seguridad/roles responded 200 in 976.2711 ms
+2026-02-28 01:08:56.466 -03:00 [INF] HTTP GET /api/seguridad/sucursales responded 200 in 974.6409 ms
+2026-02-28 01:08:56.466 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/seguridad/roles?incluirInactivos=false - 200 null application/json; charset=utf-8 979.5628ms
+2026-02-28 01:08:56.467 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/seguridad/sucursales?incluirInactivas=false - 200 null application/json; charset=utf-8 979.21ms
+2026-02-28 01:09:08.726 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:09:08.729 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:09:08.730 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.7862 ms
+2026-02-28 01:09:08.731 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 5.1418ms
+2026-02-28 01:09:08.733 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:09:08.734 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:09:08.735 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:09:08.735 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:09:08.743 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:09:08.744 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 6.8111ms
+2026-02-28 01:09:08.745 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:09:08.745 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 10.7367 ms
+2026-02-28 01:09:08.746 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 13.019ms
+2026-02-28 01:09:16.802 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/usuarios?idSucursal=1&incluirInactivos=false - null null
+2026-02-28 01:09:16.802 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/roles?incluirInactivos=false - null null
+2026-02-28 01:09:16.802 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/usuarios?idSucursal=1&incluirInactivos=false - null null
+2026-02-28 01:09:16.802 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/roles?incluirInactivos=false - null null
+2026-02-28 01:09:16.805 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:09:16.806 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:09:16.807 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:09:16.808 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:09:16.809 -03:00 [INF] HTTP OPTIONS /api/seguridad/usuarios responded 204 in 3.2740 ms
+2026-02-28 01:09:16.809 -03:00 [INF] HTTP OPTIONS /api/seguridad/roles responded 204 in 2.6096 ms
+2026-02-28 01:09:16.809 -03:00 [INF] HTTP OPTIONS /api/seguridad/usuarios responded 204 in 2.0950 ms
+2026-02-28 01:09:16.810 -03:00 [INF] HTTP OPTIONS /api/seguridad/roles responded 204 in 1.6280 ms
+2026-02-28 01:09:16.811 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/usuarios?idSucursal=1&incluirInactivos=false - 204 null null 9.5634ms
+2026-02-28 01:09:16.812 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/roles?incluirInactivos=false - 204 null null 10.5235ms
+2026-02-28 01:09:16.813 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/usuarios?idSucursal=1&incluirInactivos=false - 204 null null 11.5694ms
+2026-02-28 01:09:16.814 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/roles?incluirInactivos=false - 204 null null 12.1499ms
+2026-02-28 01:09:16.816 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/seguridad/usuarios?idSucursal=1&incluirInactivos=false - null null
+2026-02-28 01:09:16.817 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/seguridad/roles?incluirInactivos=false - null null
+2026-02-28 01:09:16.821 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:09:16.822 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:09:16.822 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.SeguridadController.GetUsuarios (SimpleResto.API)'
+2026-02-28 01:09:16.822 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.SeguridadController.GetRoles (SimpleResto.API)'
+2026-02-28 01:09:16.823 -03:00 [INF] Route matched with {action = "GetRoles", controller = "Seguridad"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetRoles(Boolean) on controller SimpleResto.API.Controllers.SeguridadController (SimpleResto.API).
+2026-02-28 01:09:16.825 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.RolSistemaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:09:16.826 -03:00 [INF] Route matched with {action = "GetUsuarios", controller = "Seguridad"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetUsuarios(System.Nullable`1[System.Int32], Boolean) on controller SimpleResto.API.Controllers.SeguridadController (SimpleResto.API).
+2026-02-28 01:09:16.827 -03:00 [INF] Executed action SimpleResto.API.Controllers.SeguridadController.GetRoles (SimpleResto.API) in 2.9894ms
+2026-02-28 01:09:16.828 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/seguridad/roles?incluirInactivos=false - null null
+2026-02-28 01:09:16.829 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.SeguridadController.GetRoles (SimpleResto.API)'
+2026-02-28 01:09:19.070 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:09:19.073 -03:00 [INF] HTTP GET /api/seguridad/roles responded 200 in 2251.0766 ms
+2026-02-28 01:09:19.073 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.SeguridadController.GetRoles (SimpleResto.API)'
+2026-02-28 01:09:19.074 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/seguridad/roles?incluirInactivos=false - 200 null application/json; charset=utf-8 2256.7176ms
+2026-02-28 01:09:19.074 -03:00 [INF] Route matched with {action = "GetRoles", controller = "Seguridad"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetRoles(Boolean) on controller SimpleResto.API.Controllers.SeguridadController (SimpleResto.API).
+2026-02-28 01:09:19.080 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.RolSistemaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:09:19.081 -03:00 [INF] Executed action SimpleResto.API.Controllers.SeguridadController.GetRoles (SimpleResto.API) in 4.2786ms
+2026-02-28 01:09:19.082 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.SeguridadController.GetRoles (SimpleResto.API)'
+2026-02-28 01:09:19.082 -03:00 [INF] HTTP GET /api/seguridad/roles responded 200 in 12.1266 ms
+2026-02-28 01:09:19.083 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/seguridad/roles?incluirInactivos=false - 200 null application/json; charset=utf-8 2254.4903ms
+2026-02-28 01:09:19.093 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.UsuarioGestionDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:09:19.096 -03:00 [INF] Executed action SimpleResto.API.Controllers.SeguridadController.GetUsuarios (SimpleResto.API) in 2267.7447ms
+2026-02-28 01:09:19.096 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/seguridad/usuarios?idSucursal=1&incluirInactivos=false - null null
+2026-02-28 01:09:19.096 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.SeguridadController.GetUsuarios (SimpleResto.API)'
+2026-02-28 01:09:19.098 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:09:19.098 -03:00 [INF] HTTP GET /api/seguridad/usuarios responded 200 in 2276.9922 ms
+2026-02-28 01:09:19.098 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.SeguridadController.GetUsuarios (SimpleResto.API)'
+2026-02-28 01:09:19.099 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/seguridad/usuarios?idSucursal=1&incluirInactivos=false - 200 null application/json; charset=utf-8 2283.3786ms
+2026-02-28 01:09:19.099 -03:00 [INF] Route matched with {action = "GetUsuarios", controller = "Seguridad"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetUsuarios(System.Nullable`1[System.Int32], Boolean) on controller SimpleResto.API.Controllers.SeguridadController (SimpleResto.API).
+2026-02-28 01:09:19.308 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.UsuarioGestionDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:09:19.310 -03:00 [INF] Executed action SimpleResto.API.Controllers.SeguridadController.GetUsuarios (SimpleResto.API) in 208.5433ms
+2026-02-28 01:09:19.311 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.SeguridadController.GetUsuarios (SimpleResto.API)'
+2026-02-28 01:09:19.311 -03:00 [INF] HTTP GET /api/seguridad/usuarios responded 200 in 213.8104 ms
+2026-02-28 01:09:19.312 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/seguridad/usuarios?idSucursal=1&incluirInactivos=false - 200 null application/json; charset=utf-8 215.8323ms
+2026-02-28 01:09:39.622 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:09:39.625 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:09:39.626 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 1.4717 ms
+2026-02-28 01:09:39.627 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 5.1018ms
+2026-02-28 01:09:39.629 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:09:39.630 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:09:39.630 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:09:39.631 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:09:39.637 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:09:39.638 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 5.7252ms
+2026-02-28 01:09:39.638 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:09:39.639 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 9.1489 ms
+2026-02-28 01:09:39.639 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 10.7403ms
+2026-02-28 01:10:08.717 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:10:08.720 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:10:08.720 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.5517 ms
+2026-02-28 01:10:08.722 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 4.4848ms
+2026-02-28 01:10:08.728 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:10:08.729 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:10:08.729 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:10:08.730 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:10:08.736 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:10:08.737 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 6.0825ms
+2026-02-28 01:10:08.737 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:10:08.738 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 8.9416 ms
+2026-02-28 01:10:08.739 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 10.6541ms
+2026-02-28 01:10:25.613 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/usuarios?incluirInactivos=false - null null
+2026-02-28 01:10:25.613 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/roles?incluirInactivos=false - null null
+2026-02-28 01:10:25.618 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:10:25.619 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:10:25.619 -03:00 [INF] HTTP OPTIONS /api/seguridad/usuarios responded 204 in 1.1648 ms
+2026-02-28 01:10:25.619 -03:00 [INF] HTTP OPTIONS /api/seguridad/roles responded 204 in 0.5662 ms
+2026-02-28 01:10:25.620 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/usuarios?incluirInactivos=false - 204 null null 7.7051ms
+2026-02-28 01:10:25.621 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/roles?incluirInactivos=false - 204 null null 8.2316ms
+2026-02-28 01:10:25.625 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/seguridad/usuarios?incluirInactivos=false - null null
+2026-02-28 01:10:25.627 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/seguridad/roles?incluirInactivos=false - null null
+2026-02-28 01:10:25.628 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:10:25.629 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:10:25.630 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.SeguridadController.GetUsuarios (SimpleResto.API)'
+2026-02-28 01:10:25.630 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.SeguridadController.GetRoles (SimpleResto.API)'
+2026-02-28 01:10:25.630 -03:00 [INF] Route matched with {action = "GetUsuarios", controller = "Seguridad"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetUsuarios(System.Nullable`1[System.Int32], Boolean) on controller SimpleResto.API.Controllers.SeguridadController (SimpleResto.API).
+2026-02-28 01:10:25.631 -03:00 [INF] Route matched with {action = "GetRoles", controller = "Seguridad"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetRoles(Boolean) on controller SimpleResto.API.Controllers.SeguridadController (SimpleResto.API).
+2026-02-28 01:10:28.325 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.RolSistemaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:10:28.326 -03:00 [INF] Executed action SimpleResto.API.Controllers.SeguridadController.GetRoles (SimpleResto.API) in 4.1558ms
+2026-02-28 01:10:28.326 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.SeguridadController.GetRoles (SimpleResto.API)'
+2026-02-28 01:10:28.327 -03:00 [INF] HTTP GET /api/seguridad/roles responded 200 in 2697.7771 ms
+2026-02-28 01:10:28.328 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/seguridad/roles?incluirInactivos=false - 200 null application/json; charset=utf-8 2700.7777ms
+2026-02-28 01:10:28.339 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.UsuarioGestionDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:10:28.340 -03:00 [INF] Executed action SimpleResto.API.Controllers.SeguridadController.GetUsuarios (SimpleResto.API) in 2708.741ms
+2026-02-28 01:10:28.341 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.SeguridadController.GetUsuarios (SimpleResto.API)'
+2026-02-28 01:10:28.342 -03:00 [INF] HTTP GET /api/seguridad/usuarios responded 200 in 2714.1012 ms
+2026-02-28 01:10:28.343 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/seguridad/usuarios?incluirInactivos=false - 200 null application/json; charset=utf-8 2717.382ms
+2026-02-28 01:10:33.618 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:10:33.619 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:10:33.620 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.4652 ms
+2026-02-28 01:10:33.621 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 2.3227ms
+2026-02-28 01:10:33.622 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:10:33.623 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:10:33.625 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:10:33.625 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:10:33.633 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:10:33.634 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 6.2384ms
+2026-02-28 01:10:33.634 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:10:33.635 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 11.2355 ms
+2026-02-28 01:10:33.635 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 13.2159ms
+2026-02-28 01:11:03.628 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:11:03.630 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:11:03.630 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.4140 ms
+2026-02-28 01:11:03.631 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 2.5779ms
+2026-02-28 01:11:03.634 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:11:03.636 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:11:03.636 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:11:03.637 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:11:03.643 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:11:03.643 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 5.7096ms
+2026-02-28 01:11:03.644 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:11:03.644 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 8.4357 ms
+2026-02-28 01:11:03.645 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 10.8806ms
+2026-02-28 01:11:33.622 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:11:33.624 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:11:33.625 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.6203 ms
+2026-02-28 01:11:33.626 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 3.9954ms
+2026-02-28 01:11:33.628 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:11:33.629 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:11:33.629 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:11:33.630 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:11:33.636 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:11:33.636 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 5.7926ms
+2026-02-28 01:11:33.637 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:11:33.637 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 8.7331 ms
+2026-02-28 01:11:33.638 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 10.2986ms
+2026-02-28 01:11:44.222 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:11:44.224 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:11:44.224 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.4104 ms
+2026-02-28 01:11:44.225 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 2.4347ms
+2026-02-28 01:11:44.226 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:11:44.227 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:11:44.228 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:11:44.228 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:11:44.235 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:11:44.235 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 6.2474ms
+2026-02-28 01:11:44.237 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:11:44.237 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 9.7817 ms
+2026-02-28 01:11:44.238 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 11.7385ms
+2026-02-28 01:11:53.841 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:11:53.843 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:11:53.844 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.8495 ms
+2026-02-28 01:11:53.845 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 3.619ms
+2026-02-28 01:11:53.846 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:11:53.848 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:11:53.849 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:11:53.849 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:11:53.855 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:11:53.856 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 5.9183ms
+2026-02-28 01:11:53.857 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:11:53.857 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 9.6737 ms
+2026-02-28 01:11:53.858 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 11.694ms
+2026-02-28 01:12:20.403 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/empresas?incluirInactivas=false - null null
+2026-02-28 01:12:20.404 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/sucursales?incluirInactivas=false - null null
+2026-02-28 01:12:20.413 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:12:20.422 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:12:20.408 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/roles?incluirInactivos=false - null null
+2026-02-28 01:12:20.413 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/empresas?incluirInactivas=false - null null
+2026-02-28 01:12:20.419 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/sucursales?incluirInactivas=false - null null
+2026-02-28 01:12:20.423 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/roles?incluirInactivos=false - null null
+2026-02-28 01:12:20.427 -03:00 [INF] HTTP OPTIONS /api/seguridad/empresas responded 204 in 14.4558 ms
+2026-02-28 01:12:20.428 -03:00 [INF] HTTP OPTIONS /api/seguridad/sucursales responded 204 in 5.3976 ms
+2026-02-28 01:12:20.432 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/empresas?incluirInactivas=false - 204 null null 29.8957ms
+2026-02-28 01:12:20.436 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/sucursales?incluirInactivas=false - 204 null null 32.99ms
+2026-02-28 01:12:20.429 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:12:20.430 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:12:20.431 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:12:20.432 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:12:20.441 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/seguridad/empresas?incluirInactivas=false - null null
+2026-02-28 01:12:20.442 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/seguridad/sucursales?incluirInactivas=false - null null
+2026-02-28 01:12:20.443 -03:00 [INF] HTTP OPTIONS /api/seguridad/roles responded 204 in 13.9141 ms
+2026-02-28 01:12:20.443 -03:00 [INF] HTTP OPTIONS /api/seguridad/empresas responded 204 in 13.3756 ms
+2026-02-28 01:12:20.443 -03:00 [INF] HTTP OPTIONS /api/seguridad/sucursales responded 204 in 12.7406 ms
+2026-02-28 01:12:20.444 -03:00 [INF] HTTP OPTIONS /api/seguridad/roles responded 204 in 11.9911 ms
+2026-02-28 01:12:20.445 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:12:20.446 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:12:20.446 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/roles?incluirInactivos=false - 204 null null 38.6551ms
+2026-02-28 01:12:20.447 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/empresas?incluirInactivas=false - 204 null null 34.3605ms
+2026-02-28 01:12:20.448 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/sucursales?incluirInactivas=false - 204 null null 29.9021ms
+2026-02-28 01:12:20.449 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/roles?incluirInactivos=false - 204 null null 26.0574ms
+2026-02-28 01:12:20.449 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.SeguridadController.GetEmpresas (SimpleResto.API)'
+2026-02-28 01:12:20.449 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.SeguridadController.GetSucursales (SimpleResto.API)'
+2026-02-28 01:12:20.451 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/seguridad/roles?incluirInactivos=false - null null
+2026-02-28 01:12:20.455 -03:00 [INF] Route matched with {action = "GetEmpresas", controller = "Seguridad"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetEmpresas() on controller SimpleResto.API.Controllers.SeguridadController (SimpleResto.API).
+2026-02-28 01:12:20.456 -03:00 [INF] Route matched with {action = "GetSucursales", controller = "Seguridad"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetSucursales() on controller SimpleResto.API.Controllers.SeguridadController (SimpleResto.API).
+2026-02-28 01:12:20.457 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:12:24.954 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:12:33.401 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.EmpresaGestionDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:12:33.402 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.SeguridadController.GetRoles (SimpleResto.API)'
+2026-02-28 01:12:33.402 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.SucursalGestionDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:12:33.403 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:12:33.404 -03:00 [INF] Executed action SimpleResto.API.Controllers.SeguridadController.GetEmpresas (SimpleResto.API) in 12946.7569ms
+2026-02-28 01:12:33.405 -03:00 [INF] Route matched with {action = "GetRoles", controller = "Seguridad"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetRoles(Boolean) on controller SimpleResto.API.Controllers.SeguridadController (SimpleResto.API).
+2026-02-28 01:12:33.405 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/seguridad/empresas?incluirInactivas=false - null null
+2026-02-28 01:12:33.406 -03:00 [INF] Executed action SimpleResto.API.Controllers.SeguridadController.GetSucursales (SimpleResto.API) in 3924.1103ms
+2026-02-28 01:12:33.406 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/seguridad/sucursales?incluirInactivas=false - null null
+2026-02-28 01:12:33.406 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 2.7542 ms
+2026-02-28 01:12:33.406 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.SeguridadController.GetEmpresas (SimpleResto.API)'
+2026-02-28 01:12:33.409 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.RolSistemaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:12:33.409 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:12:33.409 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.SeguridadController.GetSucursales (SimpleResto.API)'
+2026-02-28 01:12:33.411 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:12:33.411 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 8458.0788ms
+2026-02-28 01:12:33.412 -03:00 [INF] HTTP GET /api/seguridad/empresas responded 200 in 12966.9664 ms
+2026-02-28 01:12:33.412 -03:00 [INF] Executed action SimpleResto.API.Controllers.SeguridadController.GetRoles (SimpleResto.API) in 5.2222ms
+2026-02-28 01:12:33.413 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.SeguridadController.GetEmpresas (SimpleResto.API)'
+2026-02-28 01:12:33.413 -03:00 [INF] HTTP GET /api/seguridad/sucursales responded 200 in 12967.3570 ms
+2026-02-28 01:12:33.414 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.SeguridadController.GetSucursales (SimpleResto.API)'
+2026-02-28 01:12:33.415 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:12:33.415 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/seguridad/empresas?incluirInactivas=false - 200 null application/json; charset=utf-8 12974.644ms
+2026-02-28 01:12:33.416 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.SeguridadController.GetRoles (SimpleResto.API)'
+2026-02-28 01:12:33.416 -03:00 [INF] Route matched with {action = "GetEmpresas", controller = "Seguridad"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetEmpresas() on controller SimpleResto.API.Controllers.SeguridadController (SimpleResto.API).
+2026-02-28 01:12:33.417 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/seguridad/sucursales?incluirInactivas=false - 200 null application/json; charset=utf-8 12974.5491ms
+2026-02-28 01:12:33.417 -03:00 [INF] Route matched with {action = "GetSucursales", controller = "Seguridad"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetSucursales() on controller SimpleResto.API.Controllers.SeguridadController (SimpleResto.API).
+2026-02-28 01:12:33.420 -03:00 [INF] HTTP GET /api/seguridad/roles responded 200 in 12962.9158 ms
+2026-02-28 01:12:33.423 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.EmpresaGestionDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:12:33.418 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:12:33.419 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/seguridad/roles?incluirInactivos=false - null null
+2026-02-28 01:12:33.424 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.SucursalGestionDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:12:33.424 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/seguridad/roles?incluirInactivos=false - 200 null application/json; charset=utf-8 12973.0717ms
+2026-02-28 01:12:33.425 -03:00 [INF] Executed action SimpleResto.API.Controllers.SeguridadController.GetEmpresas (SimpleResto.API) in 4.1896ms
+2026-02-28 01:12:33.425 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:12:33.426 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:12:33.427 -03:00 [INF] Executed action SimpleResto.API.Controllers.SeguridadController.GetSucursales (SimpleResto.API) in 4.2056ms
+2026-02-28 01:12:33.429 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.SeguridadController.GetEmpresas (SimpleResto.API)'
+2026-02-28 01:12:33.429 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:12:33.430 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.SeguridadController.GetRoles (SimpleResto.API)'
+2026-02-28 01:12:33.430 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.SeguridadController.GetSucursales (SimpleResto.API)'
+2026-02-28 01:12:33.430 -03:00 [INF] HTTP GET /api/seguridad/empresas responded 200 in 21.5694 ms
+2026-02-28 01:12:33.432 -03:00 [INF] Route matched with {action = "GetRoles", controller = "Seguridad"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetRoles(Boolean) on controller SimpleResto.API.Controllers.SeguridadController (SimpleResto.API).
+2026-02-28 01:12:33.432 -03:00 [INF] HTTP GET /api/seguridad/sucursales responded 200 in 21.8597 ms
+2026-02-28 01:12:33.433 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/seguridad/empresas?incluirInactivas=false - 200 null application/json; charset=utf-8 28.1934ms
+2026-02-28 01:12:33.435 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/seguridad/sucursales?incluirInactivas=false - 200 null application/json; charset=utf-8 29.4293ms
+2026-02-28 01:12:33.436 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:12:33.436 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.RolSistemaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:12:33.438 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 7.1896ms
+2026-02-28 01:12:33.439 -03:00 [INF] Executed action SimpleResto.API.Controllers.SeguridadController.GetRoles (SimpleResto.API) in 4.6359ms
+2026-02-28 01:12:33.440 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:12:33.440 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.SeguridadController.GetRoles (SimpleResto.API)'
+2026-02-28 01:12:33.440 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 22.1996 ms
+2026-02-28 01:12:33.441 -03:00 [INF] HTTP GET /api/seguridad/roles responded 200 in 14.5961 ms
+2026-02-28 01:12:33.442 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 26.8885ms
+2026-02-28 01:12:33.442 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/seguridad/roles?incluirInactivos=false - 200 null application/json; charset=utf-8 23.0114ms
+2026-02-28 01:12:53.859 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:12:53.862 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:12:53.862 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.4562 ms
+2026-02-28 01:12:53.863 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 4.3854ms
+2026-02-28 01:12:53.864 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:12:53.865 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:12:53.866 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:12:53.866 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:12:53.872 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:12:53.873 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 5.854ms
+2026-02-28 01:12:53.874 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:12:53.874 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 8.9088 ms
+2026-02-28 01:12:53.875 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 10.3831ms
+2026-02-28 01:13:23.844 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:13:23.847 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:13:23.847 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.3146 ms
+2026-02-28 01:13:23.848 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 3.9416ms
+2026-02-28 01:13:23.853 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:13:23.853 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:13:23.854 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:13:23.854 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:13:23.861 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:13:23.862 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 7.0123ms
+2026-02-28 01:13:23.863 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:13:23.863 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 9.7013 ms
+2026-02-28 01:13:23.864 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 11.286ms
+2026-02-28 01:13:53.860 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:13:53.871 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:13:53.871 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.3138 ms
+2026-02-28 01:13:53.872 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 11.6924ms
+2026-02-28 01:13:53.875 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:13:53.877 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:13:53.877 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:13:53.878 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:13:53.884 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:13:53.885 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 6.0294ms
+2026-02-28 01:13:53.885 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:13:53.886 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 9.0154 ms
+2026-02-28 01:13:53.886 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 11.7953ms
+2026-02-28 01:14:23.847 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:14:23.848 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:14:23.849 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.3205 ms
+2026-02-28 01:14:23.849 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 2.5297ms
+2026-02-28 01:14:23.854 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:14:23.855 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:14:23.855 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:14:23.856 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:14:23.861 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:14:23.862 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 5.5893ms
+2026-02-28 01:14:23.863 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:14:23.863 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 8.2998 ms
+2026-02-28 01:14:23.864 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 9.8327ms
+2026-02-28 01:14:53.853 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:14:53.869 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:14:53.869 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.4546 ms
+2026-02-28 01:14:53.870 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 17.4166ms
+2026-02-28 01:14:53.875 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:14:53.875 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:14:53.876 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:14:53.876 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:14:53.882 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:14:53.883 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 5.568ms
+2026-02-28 01:14:53.883 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:14:53.884 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 8.1448 ms
+2026-02-28 01:14:53.884 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 9.7035ms
+2026-02-28 01:15:23.848 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:15:23.850 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:15:23.851 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.3451 ms
+2026-02-28 01:15:23.851 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 2.9621ms
+2026-02-28 01:15:23.856 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:15:23.857 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:15:23.857 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:15:23.858 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:15:23.862 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:15:23.863 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 4.2233ms
+2026-02-28 01:15:23.863 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:15:23.864 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 7.1528 ms
+2026-02-28 01:15:23.864 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 8.6567ms
+2026-02-28 01:15:53.847 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:15:53.852 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:15:53.852 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.3060 ms
+2026-02-28 01:15:53.853 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 5.6421ms
+2026-02-28 01:15:53.857 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:15:53.858 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:15:53.858 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:15:53.859 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:15:53.865 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:15:53.866 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 5.9992ms
+2026-02-28 01:15:53.867 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:15:53.867 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 9.1030 ms
+2026-02-28 01:15:53.868 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 10.7102ms
+2026-02-28 01:16:24.624 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:16:24.629 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:16:24.629 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.3177 ms
+2026-02-28 01:16:24.630 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 6.0274ms
+2026-02-28 01:16:24.635 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:16:24.636 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:16:24.636 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:16:24.637 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:16:24.642 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:16:24.643 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 5.4365ms
+2026-02-28 01:16:24.644 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:16:24.644 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 8.5127 ms
+2026-02-28 01:16:24.645 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 10.2708ms
+2026-02-28 01:16:54.618 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:16:54.625 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:16:54.625 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.4154 ms
+2026-02-28 01:16:54.626 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 7.4637ms
+2026-02-28 01:16:54.630 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:16:54.631 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:16:54.631 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:16:54.632 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:16:54.638 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:16:54.639 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 5.6236ms
+2026-02-28 01:16:54.639 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:16:54.640 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 8.8722 ms
+2026-02-28 01:16:54.640 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 10.4125ms
+2026-02-28 01:18:04.628 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:18:04.632 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:18:04.632 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.3470 ms
+2026-02-28 01:18:04.633 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 5.3617ms
+2026-02-28 01:18:04.634 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:18:04.635 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:18:04.636 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:18:04.636 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:18:04.642 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:18:04.643 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 5.7105ms
+2026-02-28 01:18:04.643 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:18:04.644 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 8.4670 ms
+2026-02-28 01:18:04.644 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 10.048ms
+2026-02-28 01:18:55.584 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:18:55.589 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:18:55.590 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.3769 ms
+2026-02-28 01:18:55.591 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 6.2684ms
+2026-02-28 01:18:55.598 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:18:55.599 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:18:55.600 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:18:55.600 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:18:55.606 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:18:55.607 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 5.8821ms
+2026-02-28 01:18:55.608 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:18:55.608 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 9.3664 ms
+2026-02-28 01:18:55.609 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 11.1347ms
+2026-02-28 01:19:23.857 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:19:23.863 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:19:23.863 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.3727 ms
+2026-02-28 01:19:23.864 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 6.139ms
+2026-02-28 01:19:23.865 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:19:23.866 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:19:23.866 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:19:23.867 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:19:23.872 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:19:23.873 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 5.3979ms
+2026-02-28 01:19:23.874 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:19:23.874 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 8.0256 ms
+2026-02-28 01:19:23.875 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 9.6128ms
+2026-02-28 01:19:53.849 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:19:53.850 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:19:53.850 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.3122 ms
+2026-02-28 01:19:53.851 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 1.9723ms
+2026-02-28 01:19:53.855 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:19:53.855 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:19:53.856 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:19:53.856 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:19:53.862 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:19:53.863 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 6.1275ms
+2026-02-28 01:19:53.864 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:19:53.864 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 8.9140 ms
+2026-02-28 01:19:53.865 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 10.4204ms
+2026-02-28 01:20:23.846 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:20:23.849 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:20:23.849 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.3699 ms
+2026-02-28 01:20:23.850 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 3.4087ms
+2026-02-28 01:20:23.854 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:20:23.855 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:20:23.856 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:20:23.856 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:20:23.862 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:20:23.863 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 5.7335ms
+2026-02-28 01:20:23.863 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:20:23.864 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 8.3689 ms
+2026-02-28 01:20:23.864 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 9.8461ms
+2026-02-28 01:20:53.846 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:20:53.849 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:20:53.850 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.3811 ms
+2026-02-28 01:20:53.850 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 4.6264ms
+2026-02-28 01:20:53.855 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:20:53.856 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:20:53.857 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:20:53.857 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:20:53.863 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:20:53.864 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 6.037ms
+2026-02-28 01:20:53.864 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:20:53.865 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 8.7107 ms
+2026-02-28 01:20:53.865 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 10.2015ms
+2026-02-28 01:21:23.855 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:21:23.862 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:21:23.863 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.6491 ms
+2026-02-28 01:21:23.864 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 9.2918ms
+2026-02-28 01:21:23.868 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:21:23.869 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:21:23.869 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:21:23.869 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:21:23.875 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:21:23.876 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 5.5246ms
+2026-02-28 01:21:23.876 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:21:23.877 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 8.1905 ms
+2026-02-28 01:21:23.878 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 9.7464ms
+2026-02-28 01:21:53.854 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:21:53.863 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:21:53.864 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.3693 ms
+2026-02-28 01:21:53.864 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 11.3288ms
+2026-02-28 01:21:53.869 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:21:53.870 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:21:53.870 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:21:53.870 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:21:53.876 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:21:53.877 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 5.5598ms
+2026-02-28 01:21:53.877 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:21:53.878 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 8.2150 ms
+2026-02-28 01:21:53.879 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 10.0387ms
+2026-02-28 01:22:23.860 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:22:23.874 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:22:23.874 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.3887 ms
+2026-02-28 01:22:23.875 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 15.2378ms
+2026-02-28 01:22:23.880 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:22:23.881 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:22:23.881 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:22:23.881 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:22:23.887 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:22:23.888 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 5.653ms
+2026-02-28 01:22:23.889 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:22:23.889 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 8.2877 ms
+2026-02-28 01:22:23.890 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 9.7906ms
+2026-02-28 01:22:53.853 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:22:53.862 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:22:53.863 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.6938 ms
+2026-02-28 01:22:53.864 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 10.6943ms
+2026-02-28 01:22:53.868 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:22:53.869 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:22:53.870 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:22:53.870 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:22:53.876 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:22:53.877 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 5.9228ms
+2026-02-28 01:22:53.877 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:22:53.878 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 8.6499 ms
+2026-02-28 01:22:53.879 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 12.0599ms
+2026-02-28 01:23:23.850 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:23:23.854 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:23:23.854 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.4037 ms
+2026-02-28 01:23:23.855 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 5.4597ms
+2026-02-28 01:23:23.862 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:23:23.863 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:23:23.863 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:23:23.864 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:23:23.869 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:23:23.870 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 5.6966ms
+2026-02-28 01:23:23.871 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:23:23.871 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 8.5409 ms
+2026-02-28 01:23:23.872 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 10.0865ms
+2026-02-28 01:23:53.847 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:23:53.850 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:23:53.850 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.3361 ms
+2026-02-28 01:23:53.851 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 4.2914ms
+2026-02-28 01:23:53.855 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:23:53.856 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:23:53.857 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:23:53.857 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:23:53.863 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:23:53.864 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 5.6951ms
+2026-02-28 01:23:53.865 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:23:53.865 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 8.6034 ms
+2026-02-28 01:23:53.866 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 10.1077ms
+2026-02-28 01:24:23.859 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:24:23.863 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:24:23.864 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.5090 ms
+2026-02-28 01:24:23.865 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 5.7525ms
+2026-02-28 01:24:23.870 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:24:23.871 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:24:23.871 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:24:23.872 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:24:23.877 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:24:23.878 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 5.4865ms
+2026-02-28 01:24:23.879 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:24:23.879 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 8.2464 ms
+2026-02-28 01:24:23.880 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 9.7903ms
+2026-02-28 01:24:53.856 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:24:53.867 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:24:53.867 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.5640 ms
+2026-02-28 01:24:53.868 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 11.8733ms
+2026-02-28 01:24:53.872 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:24:53.873 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:24:53.873 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:24:53.874 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:24:53.880 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:24:53.880 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 5.7984ms
+2026-02-28 01:24:53.881 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:24:53.881 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 8.4550 ms
+2026-02-28 01:24:53.882 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 9.948ms
+2026-02-28 01:25:23.861 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:25:23.875 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:25:23.875 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.5641 ms
+2026-02-28 01:25:23.876 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 15.2847ms
+2026-02-28 01:25:23.880 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:25:23.881 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:25:23.882 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:25:23.882 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:25:23.888 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:25:23.889 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 5.6853ms
+2026-02-28 01:25:23.889 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:25:23.890 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 8.2601 ms
+2026-02-28 01:25:23.890 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 9.7547ms
+2026-02-28 01:25:53.853 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:25:53.869 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:25:53.869 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.3372 ms
+2026-02-28 01:25:53.870 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 17.5961ms
+2026-02-28 01:25:53.874 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:25:53.876 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:25:53.876 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:25:53.876 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:25:53.882 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:25:53.883 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 5.9422ms
+2026-02-28 01:25:53.884 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:25:53.884 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 8.6714 ms
+2026-02-28 01:25:53.885 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 10.3822ms
+2026-02-28 01:26:23.852 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:26:23.857 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:26:23.857 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.3366 ms
+2026-02-28 01:26:23.858 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 6.3673ms
+2026-02-28 01:26:23.860 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:26:23.864 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:26:23.864 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:26:23.865 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:26:23.871 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:26:23.871 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 5.8123ms
+2026-02-28 01:26:23.872 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:26:23.872 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 8.8081 ms
+2026-02-28 01:26:23.873 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 13.2639ms
+2026-02-28 01:26:34.668 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/empresas?incluirInactivas=false - null null
+2026-02-28 01:26:34.669 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/sucursales?incluirInactivas=false - null null
+2026-02-28 01:26:34.679 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/empresas?incluirInactivas=false - null null
+2026-02-28 01:26:34.673 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:26:34.669 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/roles?incluirInactivos=false - null null
+2026-02-28 01:26:34.673 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:26:34.679 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/sucursales?incluirInactivas=false - null null
+2026-02-28 01:26:34.684 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:26:34.685 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:26:34.685 -03:00 [INF] HTTP OPTIONS /api/seguridad/empresas responded 204 in 11.8130 ms
+2026-02-28 01:26:34.686 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:26:34.688 -03:00 [INF] HTTP OPTIONS /api/seguridad/sucursales responded 204 in 3.9653 ms
+2026-02-28 01:26:34.688 -03:00 [INF] HTTP OPTIONS /api/seguridad/empresas responded 204 in 3.2808 ms
+2026-02-28 01:26:34.694 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/sucursales?incluirInactivas=false - 204 null null 25.2198ms
+2026-02-28 01:26:34.695 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/empresas?incluirInactivas=false - 204 null null 15.9633ms
+2026-02-28 01:26:34.689 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/empresas?incluirInactivas=false - 204 null null 20.5591ms
+2026-02-28 01:26:34.689 -03:00 [INF] HTTP OPTIONS /api/seguridad/roles responded 204 in 3.5016 ms
+2026-02-28 01:26:34.687 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:26:34.687 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:26:34.700 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:26:34.701 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/seguridad/empresas?incluirInactivas=false - null null
+2026-02-28 01:26:34.702 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/roles?incluirInactivos=false - null null
+2026-02-28 01:26:34.703 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/roles?incluirInactivos=false - 204 null null 33.3254ms
+2026-02-28 01:26:34.703 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 16.2211 ms
+2026-02-28 01:26:34.703 -03:00 [INF] HTTP OPTIONS /api/seguridad/sucursales responded 204 in 15.7612 ms
+2026-02-28 01:26:34.704 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:26:34.705 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:26:34.706 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:26:34.707 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/seguridad/sucursales?incluirInactivas=false - null null
+2026-02-28 01:26:34.708 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 34.7741ms
+2026-02-28 01:26:34.709 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/sucursales?incluirInactivas=false - 204 null null 29.5827ms
+2026-02-28 01:26:34.709 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 5.2865 ms
+2026-02-28 01:26:34.710 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.SeguridadController.GetEmpresas (SimpleResto.API)'
+2026-02-28 01:26:34.710 -03:00 [INF] HTTP OPTIONS /api/seguridad/roles responded 204 in 3.8755 ms
+2026-02-28 01:26:34.711 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:26:34.712 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/seguridad/roles?incluirInactivos=false - null null
+2026-02-28 01:26:34.714 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:26:34.714 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 14.5473ms
+2026-02-28 01:26:34.715 -03:00 [INF] Route matched with {action = "GetEmpresas", controller = "Seguridad"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetEmpresas() on controller SimpleResto.API.Controllers.SeguridadController (SimpleResto.API).
+2026-02-28 01:26:34.715 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/roles?incluirInactivos=false - 204 null null 13.3881ms
+2026-02-28 01:26:34.716 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.SeguridadController.GetSucursales (SimpleResto.API)'
+2026-02-28 01:26:34.717 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:26:34.717 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:26:34.722 -03:00 [INF] Route matched with {action = "GetSucursales", controller = "Seguridad"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetSucursales() on controller SimpleResto.API.Controllers.SeguridadController (SimpleResto.API).
+2026-02-28 01:26:34.722 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.EmpresaGestionDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:26:34.722 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.SeguridadController.GetRoles (SimpleResto.API)'
+2026-02-28 01:26:34.722 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:26:34.724 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.SucursalGestionDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:26:34.724 -03:00 [INF] Executed action SimpleResto.API.Controllers.SeguridadController.GetEmpresas (SimpleResto.API) in 4.868ms
+2026-02-28 01:26:34.725 -03:00 [INF] Route matched with {action = "GetRoles", controller = "Seguridad"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetRoles(Boolean) on controller SimpleResto.API.Controllers.SeguridadController (SimpleResto.API).
+2026-02-28 01:26:34.725 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/seguridad/empresas?incluirInactivas=false - null null
+2026-02-28 01:26:34.727 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.SeguridadController.GetEmpresas (SimpleResto.API)'
+2026-02-28 01:26:34.726 -03:00 [INF] Executed action SimpleResto.API.Controllers.SeguridadController.GetSucursales (SimpleResto.API) in 3.2926ms
+2026-02-28 01:26:34.725 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:26:34.727 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/seguridad/sucursales?incluirInactivas=false - null null
+2026-02-28 01:26:34.729 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.RolSistemaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:26:34.730 -03:00 [INF] HTTP GET /api/seguridad/empresas responded 200 in 24.8305 ms
+2026-02-28 01:26:34.730 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.SeguridadController.GetSucursales (SimpleResto.API)'
+2026-02-28 01:26:34.730 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:26:34.732 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:26:34.733 -03:00 [INF] Executed action SimpleResto.API.Controllers.SeguridadController.GetRoles (SimpleResto.API) in 5.1035ms
+2026-02-28 01:26:34.734 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/seguridad/empresas?incluirInactivas=false - 200 null application/json; charset=utf-8 32.7538ms
+2026-02-28 01:26:34.734 -03:00 [INF] HTTP GET /api/seguridad/sucursales responded 200 in 22.8644 ms
+2026-02-28 01:26:34.735 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.SeguridadController.GetEmpresas (SimpleResto.API)'
+2026-02-28 01:26:34.735 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.SeguridadController.GetSucursales (SimpleResto.API)'
+2026-02-28 01:26:34.735 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.SeguridadController.GetRoles (SimpleResto.API)'
+2026-02-28 01:26:34.736 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:26:34.736 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/seguridad/roles?incluirInactivos=false - null null
+2026-02-28 01:26:34.737 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/seguridad/sucursales?incluirInactivas=false - 200 null application/json; charset=utf-8 29.9969ms
+2026-02-28 01:26:34.738 -03:00 [INF] Route matched with {action = "GetEmpresas", controller = "Seguridad"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetEmpresas() on controller SimpleResto.API.Controllers.SeguridadController (SimpleResto.API).
+2026-02-28 01:26:34.738 -03:00 [INF] Route matched with {action = "GetSucursales", controller = "Seguridad"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetSucursales() on controller SimpleResto.API.Controllers.SeguridadController (SimpleResto.API).
+2026-02-28 01:26:34.739 -03:00 [INF] HTTP GET /api/seguridad/roles responded 200 in 22.0618 ms
+2026-02-28 01:26:34.740 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:26:34.742 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:26:34.739 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 8.2665ms
+2026-02-28 01:26:34.747 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/seguridad/roles?incluirInactivos=false - 200 null application/json; charset=utf-8 34.9582ms
+2026-02-28 01:26:34.748 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.SeguridadController.GetRoles (SimpleResto.API)'
+2026-02-28 01:26:34.748 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.EmpresaGestionDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:26:34.751 -03:00 [INF] Route matched with {action = "GetRoles", controller = "Seguridad"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetRoles(Boolean) on controller SimpleResto.API.Controllers.SeguridadController (SimpleResto.API).
+2026-02-28 01:26:34.754 -03:00 [INF] Executed action SimpleResto.API.Controllers.SeguridadController.GetEmpresas (SimpleResto.API) in 11.3264ms
+2026-02-28 01:26:34.749 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:26:34.750 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:26:34.754 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.SucursalGestionDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:26:34.756 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.RolSistemaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:26:34.756 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.SeguridadController.GetEmpresas (SimpleResto.API)'
+2026-02-28 01:26:34.757 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:26:34.757 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 39.4658 ms
+2026-02-28 01:26:34.757 -03:00 [INF] Executed action SimpleResto.API.Controllers.SeguridadController.GetSucursales (SimpleResto.API) in 13.2708ms
+2026-02-28 01:26:34.758 -03:00 [INF] Executed action SimpleResto.API.Controllers.SeguridadController.GetRoles (SimpleResto.API) in 3.3789ms
+2026-02-28 01:26:34.759 -03:00 [INF] HTTP GET /api/seguridad/empresas responded 200 in 29.5601 ms
+2026-02-28 01:26:34.760 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:26:34.761 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 46.9251ms
+2026-02-28 01:26:34.763 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/seguridad/empresas?incluirInactivas=false - 200 null application/json; charset=utf-8 37.7312ms
+2026-02-28 01:26:34.762 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.SeguridadController.GetRoles (SimpleResto.API)'
+2026-02-28 01:26:34.761 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.SeguridadController.GetSucursales (SimpleResto.API)'
+2026-02-28 01:26:34.768 -03:00 [INF] HTTP GET /api/seguridad/roles responded 200 in 27.2012 ms
+2026-02-28 01:26:34.768 -03:00 [INF] HTTP GET /api/seguridad/sucursales responded 200 in 35.5066 ms
+2026-02-28 01:26:34.768 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:26:34.769 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/seguridad/roles?incluirInactivos=false - 200 null application/json; charset=utf-8 32.2367ms
+2026-02-28 01:26:34.769 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/seguridad/sucursales?incluirInactivas=false - 200 null application/json; charset=utf-8 42.3984ms
+2026-02-28 01:26:34.770 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 6.5527ms
+2026-02-28 01:26:34.773 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:26:34.773 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 24.1341 ms
+2026-02-28 01:26:34.774 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 32.3639ms
+2026-02-28 01:27:04.684 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:27:04.690 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:27:04.691 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.3278 ms
+2026-02-28 01:27:04.692 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 7.8627ms
+2026-02-28 01:27:04.698 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:27:04.700 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:27:04.700 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:27:04.701 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:27:04.707 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:27:04.707 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 5.6171ms
+2026-02-28 01:27:04.708 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:27:04.709 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 9.0194 ms
+2026-02-28 01:27:04.709 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 11.0122ms
+2026-02-28 01:27:21.153 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/empresas?incluirInactivas=false - null null
+2026-02-28 01:27:21.154 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/roles?incluirInactivos=false - null null
+2026-02-28 01:27:21.154 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/sucursales?incluirInactivas=false - null null
+2026-02-28 01:27:21.162 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:27:21.163 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:27:21.166 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:27:21.167 -03:00 [INF] HTTP OPTIONS /api/seguridad/empresas responded 204 in 4.7656 ms
+2026-02-28 01:27:21.167 -03:00 [INF] HTTP OPTIONS /api/seguridad/roles responded 204 in 3.7615 ms
+2026-02-28 01:27:21.167 -03:00 [INF] HTTP OPTIONS /api/seguridad/sucursales responded 204 in 1.1373 ms
+2026-02-28 01:27:21.169 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/empresas?incluirInactivas=false - 204 null null 15.6783ms
+2026-02-28 01:27:21.170 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/roles?incluirInactivos=false - 204 null null 16.1904ms
+2026-02-28 01:27:21.174 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/sucursales?incluirInactivas=false - 204 null null 20.2867ms
+2026-02-28 01:27:21.176 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/seguridad/empresas?incluirInactivas=false - null null
+2026-02-28 01:27:21.178 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/seguridad/roles?incluirInactivos=false - null null
+2026-02-28 01:27:21.179 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/seguridad/sucursales?incluirInactivas=false - null null
+2026-02-28 01:27:21.180 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:27:21.182 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:27:21.183 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:27:21.183 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.SeguridadController.GetEmpresas (SimpleResto.API)'
+2026-02-28 01:27:21.183 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.SeguridadController.GetRoles (SimpleResto.API)'
+2026-02-28 01:27:21.183 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.SeguridadController.GetSucursales (SimpleResto.API)'
+2026-02-28 01:27:21.184 -03:00 [INF] Route matched with {action = "GetEmpresas", controller = "Seguridad"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetEmpresas() on controller SimpleResto.API.Controllers.SeguridadController (SimpleResto.API).
+2026-02-28 01:27:21.184 -03:00 [INF] Route matched with {action = "GetRoles", controller = "Seguridad"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetRoles(Boolean) on controller SimpleResto.API.Controllers.SeguridadController (SimpleResto.API).
+2026-02-28 01:27:21.185 -03:00 [INF] Route matched with {action = "GetSucursales", controller = "Seguridad"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetSucursales() on controller SimpleResto.API.Controllers.SeguridadController (SimpleResto.API).
+2026-02-28 01:27:21.188 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.RolSistemaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:27:21.189 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.EmpresaGestionDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:27:21.189 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.SucursalGestionDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:27:21.189 -03:00 [INF] Executed action SimpleResto.API.Controllers.SeguridadController.GetRoles (SimpleResto.API) in 2.4937ms
+2026-02-28 01:27:21.190 -03:00 [INF] Executed action SimpleResto.API.Controllers.SeguridadController.GetEmpresas (SimpleResto.API) in 4.4649ms
+2026-02-28 01:27:21.191 -03:00 [INF] Executed action SimpleResto.API.Controllers.SeguridadController.GetSucursales (SimpleResto.API) in 2.5354ms
+2026-02-28 01:27:21.191 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.SeguridadController.GetRoles (SimpleResto.API)'
+2026-02-28 01:27:21.192 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.SeguridadController.GetEmpresas (SimpleResto.API)'
+2026-02-28 01:27:21.193 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.SeguridadController.GetSucursales (SimpleResto.API)'
+2026-02-28 01:27:21.193 -03:00 [INF] HTTP GET /api/seguridad/roles responded 200 in 11.7093 ms
+2026-02-28 01:27:21.194 -03:00 [INF] HTTP GET /api/seguridad/empresas responded 200 in 13.2427 ms
+2026-02-28 01:27:21.194 -03:00 [INF] HTTP GET /api/seguridad/sucursales responded 200 in 11.6377 ms
+2026-02-28 01:27:21.195 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/seguridad/roles?incluirInactivos=false - 200 null application/json; charset=utf-8 17.4086ms
+2026-02-28 01:27:21.196 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/seguridad/empresas?incluirInactivas=false - 200 null application/json; charset=utf-8 20.0756ms
+2026-02-28 01:27:21.197 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/seguridad/sucursales?incluirInactivas=false - 200 null application/json; charset=utf-8 17.9392ms
+2026-02-28 01:27:34.681 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:27:34.688 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:27:34.688 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.3394 ms
+2026-02-28 01:27:34.689 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 8.656ms
+2026-02-28 01:27:34.691 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:27:34.692 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:27:34.693 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:27:34.693 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:27:34.699 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:27:34.700 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 5.4892ms
+2026-02-28 01:27:34.700 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:27:34.701 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 8.9795 ms
+2026-02-28 01:27:34.702 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 10.8691ms
+2026-02-28 01:27:36.418 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/empresas?incluirInactivas=false - null null
+2026-02-28 01:27:36.418 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/roles?incluirInactivos=false - null null
+2026-02-28 01:27:36.418 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/sucursales?incluirInactivas=false - null null
+2026-02-28 01:27:36.419 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:27:36.421 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:27:36.422 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:27:36.422 -03:00 [INF] HTTP OPTIONS /api/seguridad/empresas responded 204 in 2.9594 ms
+2026-02-28 01:27:36.423 -03:00 [INF] HTTP OPTIONS /api/seguridad/roles responded 204 in 1.9272 ms
+2026-02-28 01:27:36.423 -03:00 [INF] HTTP OPTIONS /api/seguridad/sucursales responded 204 in 0.9648 ms
+2026-02-28 01:27:36.424 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/empresas?incluirInactivas=false - 204 null null 5.7879ms
+2026-02-28 01:27:36.425 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/roles?incluirInactivos=false - 204 null null 6.4069ms
+2026-02-28 01:27:36.426 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/seguridad/sucursales?incluirInactivas=false - 204 null null 7.4365ms
+2026-02-28 01:27:36.428 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/seguridad/empresas?incluirInactivas=false - null null
+2026-02-28 01:27:36.430 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/seguridad/roles?incluirInactivos=false - null null
+2026-02-28 01:27:36.432 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/seguridad/sucursales?incluirInactivas=false - null null
+2026-02-28 01:27:36.433 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:27:36.434 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:27:36.435 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:27:36.436 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.SeguridadController.GetEmpresas (SimpleResto.API)'
+2026-02-28 01:27:36.436 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.SeguridadController.GetRoles (SimpleResto.API)'
+2026-02-28 01:27:36.438 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.SeguridadController.GetSucursales (SimpleResto.API)'
+2026-02-28 01:27:36.438 -03:00 [INF] Route matched with {action = "GetEmpresas", controller = "Seguridad"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetEmpresas() on controller SimpleResto.API.Controllers.SeguridadController (SimpleResto.API).
+2026-02-28 01:27:36.440 -03:00 [INF] Route matched with {action = "GetRoles", controller = "Seguridad"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetRoles(Boolean) on controller SimpleResto.API.Controllers.SeguridadController (SimpleResto.API).
+2026-02-28 01:27:36.440 -03:00 [INF] Route matched with {action = "GetSucursales", controller = "Seguridad"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetSucursales() on controller SimpleResto.API.Controllers.SeguridadController (SimpleResto.API).
+2026-02-28 01:27:36.447 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.EmpresaGestionDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:27:36.452 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.SucursalGestionDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:27:36.453 -03:00 [INF] Executed action SimpleResto.API.Controllers.SeguridadController.GetEmpresas (SimpleResto.API) in 11.5779ms
+2026-02-28 01:27:36.454 -03:00 [INF] Executed action SimpleResto.API.Controllers.SeguridadController.GetSucursales (SimpleResto.API) in 7.1117ms
+2026-02-28 01:27:36.454 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.SeguridadController.GetEmpresas (SimpleResto.API)'
+2026-02-28 01:27:36.455 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.SeguridadController.GetSucursales (SimpleResto.API)'
+2026-02-28 01:27:36.455 -03:00 [INF] HTTP GET /api/seguridad/empresas responded 200 in 22.4857 ms
+2026-02-28 01:27:36.456 -03:00 [INF] HTTP GET /api/seguridad/sucursales responded 200 in 20.7312 ms
+2026-02-28 01:27:36.457 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/seguridad/empresas?incluirInactivas=false - 200 null application/json; charset=utf-8 28.7221ms
+2026-02-28 01:27:36.457 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/seguridad/sucursales?incluirInactivas=false - 200 null application/json; charset=utf-8 25.6032ms
+2026-02-28 01:27:36.458 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.RolSistemaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:27:36.463 -03:00 [INF] Executed action SimpleResto.API.Controllers.SeguridadController.GetRoles (SimpleResto.API) in 19.0117ms
+2026-02-28 01:27:36.464 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.SeguridadController.GetRoles (SimpleResto.API)'
+2026-02-28 01:27:36.464 -03:00 [INF] HTTP GET /api/seguridad/roles responded 200 in 30.4404 ms
+2026-02-28 01:27:36.465 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/seguridad/roles?incluirInactivos=false - 200 null application/json; charset=utf-8 35.3791ms
+2026-02-28 01:28:04.669 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:28:04.672 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:28:04.672 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.4540 ms
+2026-02-28 01:28:04.673 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 3.6303ms
+2026-02-28 01:28:04.679 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:28:04.680 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:28:04.681 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:28:04.681 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:28:04.687 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:28:04.688 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 5.8936ms
+2026-02-28 01:28:04.688 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:28:04.689 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 8.5816 ms
+2026-02-28 01:28:04.689 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 10.1942ms
+2026-02-28 01:28:34.676 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:28:34.688 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:28:34.688 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.3818 ms
+2026-02-28 01:28:34.689 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 12.6963ms
+2026-02-28 01:28:34.694 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:28:34.695 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:28:34.695 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:28:34.696 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:28:34.702 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:28:34.702 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 5.7726ms
+2026-02-28 01:28:34.703 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:28:34.703 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 8.3907 ms
+2026-02-28 01:28:34.704 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 9.9567ms
+2026-02-28 01:29:04.673 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:29:04.683 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:29:04.683 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.3520 ms
+2026-02-28 01:29:04.684 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 10.2395ms
+2026-02-28 01:29:04.688 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:29:04.689 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:29:04.689 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:29:04.689 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:29:04.695 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:29:04.696 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 5.7928ms
+2026-02-28 01:29:04.697 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:29:04.697 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 8.3128 ms
+2026-02-28 01:29:04.698 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 9.7909ms
+2026-02-28 01:29:34.683 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:29:34.688 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:29:34.689 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.3036 ms
+2026-02-28 01:29:34.689 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 6.6708ms
+2026-02-28 01:29:34.694 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:29:34.695 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:29:34.696 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:29:34.696 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:29:34.702 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:29:34.703 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 5.5974ms
+2026-02-28 01:29:34.704 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:29:34.704 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 8.9469 ms
+2026-02-28 01:29:34.705 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 10.8104ms
+2026-02-28 01:30:04.674 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:30:04.686 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:30:04.687 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.3702 ms
+2026-02-28 01:30:04.687 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 13.4506ms
+2026-02-28 01:30:04.692 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:30:04.693 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:30:04.693 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:30:04.693 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:30:04.699 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:30:04.700 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 5.6753ms
+2026-02-28 01:30:04.700 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:30:04.701 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 8.4875 ms
+2026-02-28 01:30:04.702 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 10.1571ms
+2026-02-28 01:30:34.681 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:30:34.688 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:30:34.688 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.5981 ms
+2026-02-28 01:30:34.690 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 8.6204ms
+2026-02-28 01:30:34.691 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:30:34.692 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:30:34.693 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:30:34.693 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:30:34.699 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:30:34.699 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 5.52ms
+2026-02-28 01:30:34.700 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:30:34.700 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 8.2581 ms
+2026-02-28 01:30:34.701 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 10.0647ms
+2026-02-28 01:31:04.669 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:31:04.671 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:31:04.671 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.3837 ms
+2026-02-28 01:31:04.672 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 3.2129ms
+2026-02-28 01:31:04.677 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:31:04.678 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:31:04.678 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:31:04.678 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:31:04.684 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:31:04.685 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 5.7019ms
+2026-02-28 01:31:04.685 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:31:04.686 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 8.1672 ms
+2026-02-28 01:31:04.687 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 9.6554ms
+2026-02-28 01:31:34.684 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:31:34.691 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:31:34.692 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.4029 ms
+2026-02-28 01:31:34.692 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 8.4163ms
+2026-02-28 01:31:34.697 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:31:34.698 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:31:34.698 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:31:34.698 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:31:34.704 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:31:34.705 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 5.5558ms
+2026-02-28 01:31:34.706 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:31:34.706 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 8.2421 ms
+2026-02-28 01:31:34.707 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 10.6987ms
+2026-02-28 01:32:04.683 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:32:04.693 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:32:04.693 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.3932 ms
+2026-02-28 01:32:04.694 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 11.2306ms
+2026-02-28 01:32:04.695 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:32:04.696 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:32:04.696 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:32:04.697 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:32:04.703 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:32:04.703 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 5.7231ms
+2026-02-28 01:32:04.704 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:32:04.704 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 8.2530 ms
+2026-02-28 01:32:04.705 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 9.7703ms
+2026-02-28 01:32:34.672 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:32:34.687 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:32:34.687 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.3331 ms
+2026-02-28 01:32:34.688 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 15.8758ms
+2026-02-28 01:32:34.692 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:32:34.693 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:32:34.693 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:32:34.694 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:32:34.700 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:32:34.701 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 5.9337ms
+2026-02-28 01:32:34.701 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:32:34.702 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 8.8787 ms
+2026-02-28 01:32:34.703 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 10.6527ms
+2026-02-28 01:33:04.683 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:33:04.689 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:33:04.689 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.3385 ms
+2026-02-28 01:33:04.690 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 7.5208ms
+2026-02-28 01:33:04.696 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:33:04.696 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:33:04.697 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:33:04.697 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:33:04.703 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:33:04.704 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 5.8913ms
+2026-02-28 01:33:04.704 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:33:04.705 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 8.4025 ms
+2026-02-28 01:33:04.705 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 9.9042ms
+2026-02-28 01:33:34.684 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:33:34.694 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:33:34.695 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 1.1276 ms
+2026-02-28 01:33:34.696 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 12.4702ms
+2026-02-28 01:33:34.701 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:33:34.702 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:33:34.702 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:33:34.703 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:33:34.708 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:33:34.709 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 5.4695ms
+2026-02-28 01:33:34.710 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:33:34.710 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 8.2700 ms
+2026-02-28 01:33:34.711 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 9.7768ms
+2026-02-28 01:33:43.420 -03:00 [INF] 🚀 SimpleResto API iniciada - Multi-Tenant System
+2026-02-28 01:33:43.446 -03:00 [INF] 📚 Swagger UI disponible en: http://localhost:5050
+2026-02-28 01:33:43.458 -03:00 [INF] User profile is available. Using 'C:\Users\mandres\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-02-28 01:33:43.504 -03:00 [INF] Now listening on: http://localhost:5050
+2026-02-28 01:33:43.530 -03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-28 01:33:43.530 -03:00 [INF] Hosting environment: Development
+2026-02-28 01:33:43.530 -03:00 [INF] Content root path: D:\Copilot\simpleRestoX\backend\SimpleResto.API
+2026-02-28 01:34:05.636 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:34:05.659 -03:00 [WRN] Failed to determine the https port for redirect.
+2026-02-28 01:34:05.659 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:34:05.661 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 2.8060 ms
+2026-02-28 01:34:05.664 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 28.4821ms
+2026-02-28 01:34:05.667 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-28 01:34:05.671 -03:00 [INF] CORS policy execution successful.
+2026-02-28 01:34:05.723 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:34:05.732 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-28 01:34:05.824 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[SimpleResto.API.Entities.Venta, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[SimpleResto.API.DTOs.VentaCobranzaResponse, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-28 01:34:05.846 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 112.4516ms
+2026-02-28 01:34:05.846 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-28 01:34:05.847 -03:00 [INF] HTTP GET /api/ventas/pendientes-pago responded 200 in 176.3054 ms
+2026-02-28 01:34:05.848 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 200 null application/json; charset=utf-8 180.9234ms

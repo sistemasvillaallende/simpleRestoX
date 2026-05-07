@@ -1,0 +1,1267 @@
+2026-02-25 21:06:51.908 -03:00 [INF] 🚀 SimpleResto API iniciada - Multi-Tenant System
+2026-02-25 21:06:51.939 -03:00 [INF] 📚 Swagger UI disponible en: http://localhost:5050
+2026-02-25 21:06:51.969 -03:00 [INF] User profile is available. Using 'C:\Users\mandres\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-02-25 21:06:52.210 -03:00 [INF] Now listening on: http://localhost:5050
+2026-02-25 21:06:52.242 -03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-25 21:06:52.244 -03:00 [INF] Hosting environment: Development
+2026-02-25 21:06:52.244 -03:00 [INF] Content root path: D:\Copilot\simpleRestoX\backend\SimpleResto.API
+2026-02-25 21:06:54.556 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/index.html - null null
+2026-02-25 21:06:54.718 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/index.html - 200 null text/html;charset=utf-8 164.6115ms
+2026-02-25 21:06:54.775 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/_framework/aspnetcore-browser-refresh.js - null null
+2026-02-25 21:06:54.776 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/_vs/browserLink - null null
+2026-02-25 21:06:54.779 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/_framework/aspnetcore-browser-refresh.js - 200 16515 application/javascript; charset=utf-8 4.1153ms
+2026-02-25 21:06:54.829 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/_vs/browserLink - 200 null text/javascript; charset=UTF-8 52.8837ms
+2026-02-25 21:06:54.915 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/swagger/v1/swagger.json - null null
+2026-02-25 21:06:54.925 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 10.5905ms
+2026-02-25 21:08:55.179 -03:00 [INF] 🚀 SimpleResto API iniciada - Multi-Tenant System
+2026-02-25 21:08:55.202 -03:00 [INF] 📚 Swagger UI disponible en: http://localhost:5050
+2026-02-25 21:08:55.214 -03:00 [INF] User profile is available. Using 'C:\Users\mandres\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-02-25 21:08:55.250 -03:00 [INF] Now listening on: http://localhost:5050
+2026-02-25 21:08:55.251 -03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-25 21:08:55.251 -03:00 [INF] Hosting environment: Development
+2026-02-25 21:08:55.251 -03:00 [INF] Content root path: D:\Copilot\simpleRestoX\backend\SimpleResto.API
+2026-02-25 21:09:05.994 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/swagger/v1/swagger.json - null null
+2026-02-25 21:09:06.064 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 70.6725ms
+2026-02-25 21:09:14.990 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/swagger/v1/swagger.json - null null
+2026-02-25 21:09:14.997 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 7.0182ms
+2026-02-25 21:11:06.011 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/auth/login-initial - null null
+2026-02-25 21:11:06.015 -03:00 [WRN] Failed to determine the https port for redirect.
+2026-02-25 21:11:06.015 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:06.016 -03:00 [INF] HTTP OPTIONS /api/auth/login-initial responded 204 in 2.2651 ms
+2026-02-25 21:11:06.016 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/auth/login-initial - 204 null null 5.6147ms
+2026-02-25 21:11:06.018 -03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5050/api/auth/login-initial - application/json 44
+2026-02-25 21:11:06.020 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:06.033 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.AuthController.LoginInitial (SimpleResto.API)'
+2026-02-25 21:11:06.044 -03:00 [INF] Route matched with {action = "LoginInitial", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] LoginInitial(SimpleResto.API.DTOs.LoginInitialRequest) on controller SimpleResto.API.Controllers.AuthController (SimpleResto.API).
+2026-02-25 21:11:06.145 -03:00 [INF] ✅ Login inicial - Usuario: admin, Empresas disponibles: 1
+2026-02-25 21:11:06.147 -03:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`4[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[SimpleResto.API.Entities.EmpresaSucursalInfo, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-02-25 21:11:06.158 -03:00 [INF] Executed action SimpleResto.API.Controllers.AuthController.LoginInitial (SimpleResto.API) in 112.2071ms
+2026-02-25 21:11:06.158 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.AuthController.LoginInitial (SimpleResto.API)'
+2026-02-25 21:11:06.159 -03:00 [INF] HTTP POST /api/auth/login-initial responded 200 in 139.3493 ms
+2026-02-25 21:11:06.159 -03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5050/api/auth/login-initial - 200 null application/json; charset=utf-8 141.7221ms
+2026-02-25 21:11:10.664 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/auth/login-complete - null null
+2026-02-25 21:11:10.664 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:10.664 -03:00 [INF] HTTP OPTIONS /api/auth/login-complete responded 204 in 0.3338 ms
+2026-02-25 21:11:10.665 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/auth/login-complete - 204 null null 0.6558ms
+2026-02-25 21:11:10.665 -03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5050/api/auth/login-complete - application/json 44
+2026-02-25 21:11:10.665 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:10.666 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.AuthController.LoginComplete (SimpleResto.API)'
+2026-02-25 21:11:10.668 -03:00 [INF] Route matched with {action = "LoginComplete", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] LoginComplete(SimpleResto.API.DTOs.LoginCompleteRequest) on controller SimpleResto.API.Controllers.AuthController (SimpleResto.API).
+2026-02-25 21:11:10.686 -03:00 [INF] ✅ Token generado: admin - Empresa: Bodegon Mendoza - Sucursal: Sucursal Principal
+2026-02-25 21:11:10.686 -03:00 [INF] ✅ Login completado - Usuario: 1, Empresa: 1, Sucursal: 1
+2026-02-25 21:11:10.687 -03:00 [INF] Executing OkObjectResult, writing value of type 'SimpleResto.API.DTOs.LoginResponse'.
+2026-02-25 21:11:10.690 -03:00 [INF] Executed action SimpleResto.API.Controllers.AuthController.LoginComplete (SimpleResto.API) in 21.9193ms
+2026-02-25 21:11:10.690 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.AuthController.LoginComplete (SimpleResto.API)'
+2026-02-25 21:11:10.690 -03:00 [INF] HTTP POST /api/auth/login-complete responded 200 in 25.2663 ms
+2026-02-25 21:11:10.691 -03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5050/api/auth/login-complete - 200 null application/json; charset=utf-8 25.5326ms
+2026-02-25 21:11:13.732 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesasconfig/salones - null null
+2026-02-25 21:11:13.732 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:13.732 -03:00 [INF] HTTP OPTIONS /api/mesasconfig/salones responded 204 in 0.1232 ms
+2026-02-25 21:11:13.733 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesasconfig/salones - 204 null null 0.5617ms
+2026-02-25 21:11:13.733 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/libres/salon/1 - null null
+2026-02-25 21:11:13.733 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesasconfig/salones - null null
+2026-02-25 21:11:13.733 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/salon/1 - null null
+2026-02-25 21:11:13.733 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:13.733 -03:00 [INF] HTTP OPTIONS /api/mesas/libres/salon/1 responded 204 in 0.1194 ms
+2026-02-25 21:11:13.733 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/libres/salon/1 - 204 null null 0.4251ms
+2026-02-25 21:11:13.734 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:13.734 -03:00 [INF] HTTP OPTIONS /api/mesasconfig/salones responded 204 in 0.0890 ms
+2026-02-25 21:11:13.734 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesasconfig/salones - 204 null null 0.8798ms
+2026-02-25 21:11:13.734 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:13.734 -03:00 [INF] HTTP OPTIONS /api/mesas/salon/1 responded 204 in 0.0726 ms
+2026-02-25 21:11:13.734 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/salon/1 - 204 null null 1.264ms
+2026-02-25 21:11:13.734 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/salon/1 - null null
+2026-02-25 21:11:13.735 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:13.735 -03:00 [INF] HTTP OPTIONS /api/mesas/salon/1 responded 204 in 0.0533 ms
+2026-02-25 21:11:13.735 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/salon/1 - 204 null null 0.2104ms
+2026-02-25 21:11:13.735 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesasconfig/salones - null null
+2026-02-25 21:11:13.735 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesas/libres/salon/1 - null null
+2026-02-25 21:11:13.735 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:13.735 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesas/salon/1 - null null
+2026-02-25 21:11:13.735 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:13.735 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:13.760 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API)'
+2026-02-25 21:11:13.760 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API)'
+2026-02-25 21:11:13.760 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API)'
+2026-02-25 21:11:13.762 -03:00 [INF] Route matched with {action = "GetSalones", controller = "MesasConfig"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetSalones() on controller SimpleResto.API.Controllers.MesasConfigController (SimpleResto.API).
+2026-02-25 21:11:13.762 -03:00 [INF] Route matched with {action = "GetMesasLibres", controller = "Mesas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMesasLibres(Int32) on controller SimpleResto.API.Controllers.MesasController (SimpleResto.API).
+2026-02-25 21:11:13.762 -03:00 [INF] Route matched with {action = "GetMesasBySalon", controller = "Mesas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMesasBySalon(Int32) on controller SimpleResto.API.Controllers.MesasController (SimpleResto.API).
+2026-02-25 21:11:13.764 -03:00 [INF] 🔍 Obteniendo salones - IdEmpresa: 1, IdSucursal: 1
+2026-02-25 21:11:13.764 -03:00 [INF] 🟢 Consultando mesas libres - Salón: 1
+2026-02-25 21:11:13.764 -03:00 [INF] 🔍 Consultando mesas - Salón: 1, Empresa: 1, Sucursal: 1
+2026-02-25 21:11:13.764 -03:00 [INF] 🟢 Obteniendo mesas libres - Salón: 1
+2026-02-25 21:11:13.764 -03:00 [INF] 📊 Obteniendo mesas para Salón=1, Empresa=1, Sucursal=1
+2026-02-25 21:11:13.766 -03:00 [INF] ✅ Salones encontrados: 9
+2026-02-25 21:11:13.767 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.SalonDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:11:13.767 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API) in 5.1535ms
+2026-02-25 21:11:13.767 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API)'
+2026-02-25 21:11:13.768 -03:00 [INF] HTTP GET /api/mesasconfig/salones responded 200 in 32.5071 ms
+2026-02-25 21:11:13.768 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesasconfig/salones - 200 null application/json; charset=utf-8 32.9225ms
+2026-02-25 21:11:13.768 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesasconfig/salones - null null
+2026-02-25 21:11:13.768 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:13.769 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API)'
+2026-02-25 21:11:13.769 -03:00 [INF] Route matched with {action = "GetSalones", controller = "MesasConfig"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetSalones() on controller SimpleResto.API.Controllers.MesasConfigController (SimpleResto.API).
+2026-02-25 21:11:13.770 -03:00 [INF] 🔍 Obteniendo salones - IdEmpresa: 1, IdSucursal: 1
+2026-02-25 21:11:13.771 -03:00 [INF] ✅ Salones encontrados: 9
+2026-02-25 21:11:13.771 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.SalonDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:11:13.771 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API) in 1.6985ms
+2026-02-25 21:11:13.771 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API)'
+2026-02-25 21:11:13.771 -03:00 [INF] HTTP GET /api/mesasconfig/salones responded 200 in 3.0511 ms
+2026-02-25 21:11:13.771 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesasconfig/salones - 200 null application/json; charset=utf-8 3.2564ms
+2026-02-25 21:11:13.776 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.MesaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:11:13.782 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API) in 19.879ms
+2026-02-25 21:11:13.783 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API)'
+2026-02-25 21:11:13.783 -03:00 [INF] HTTP GET /api/mesas/libres/salon/1 responded 200 in 47.0907 ms
+2026-02-25 21:11:13.783 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesas/libres/salon/1 - 200 null application/json; charset=utf-8 47.7687ms
+2026-02-25 21:11:13.784 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesas/libres/salon/1 - null null
+2026-02-25 21:11:13.784 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:13.785 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API)'
+2026-02-25 21:11:13.785 -03:00 [INF] Route matched with {action = "GetMesasLibres", controller = "Mesas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMesasLibres(Int32) on controller SimpleResto.API.Controllers.MesasController (SimpleResto.API).
+2026-02-25 21:11:13.785 -03:00 [INF] 📋 Obtenidas 29 mesas para salón 1
+2026-02-25 21:11:13.786 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.MesaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:11:13.786 -03:00 [INF] 🟢 Consultando mesas libres - Salón: 1
+2026-02-25 21:11:13.786 -03:00 [INF] 🟢 Obteniendo mesas libres - Salón: 1
+2026-02-25 21:11:13.790 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.MesaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:11:13.790 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API) in 5.005ms
+2026-02-25 21:11:13.790 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API)'
+2026-02-25 21:11:13.790 -03:00 [INF] HTTP GET /api/mesas/libres/salon/1 responded 200 in 5.6236 ms
+2026-02-25 21:11:13.790 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API) in 27.6074ms
+2026-02-25 21:11:13.790 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API)'
+2026-02-25 21:11:13.790 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesas/libres/salon/1 - 200 null application/json; charset=utf-8 6.2068ms
+2026-02-25 21:11:13.790 -03:00 [INF] HTTP GET /api/mesas/salon/1 responded 200 in 54.7361 ms
+2026-02-25 21:11:13.790 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesas/salon/1 - 200 null application/json; charset=utf-8 54.9385ms
+2026-02-25 21:11:13.791 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesas/salon/1 - null null
+2026-02-25 21:11:13.791 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:13.791 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API)'
+2026-02-25 21:11:13.792 -03:00 [INF] Route matched with {action = "GetMesasBySalon", controller = "Mesas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMesasBySalon(Int32) on controller SimpleResto.API.Controllers.MesasController (SimpleResto.API).
+2026-02-25 21:11:13.792 -03:00 [INF] 🔍 Consultando mesas - Salón: 1, Empresa: 1, Sucursal: 1
+2026-02-25 21:11:13.792 -03:00 [INF] 📊 Obteniendo mesas para Salón=1, Empresa=1, Sucursal=1
+2026-02-25 21:11:13.797 -03:00 [INF] 📋 Obtenidas 29 mesas para salón 1
+2026-02-25 21:11:13.797 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.MesaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:11:13.797 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API) in 5.7848ms
+2026-02-25 21:11:13.798 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API)'
+2026-02-25 21:11:13.798 -03:00 [INF] HTTP GET /api/mesas/salon/1 responded 200 in 6.4095 ms
+2026-02-25 21:11:13.798 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesas/salon/1 - 200 null application/json; charset=utf-8 6.631ms
+2026-02-25 21:11:16.390 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/salon/8 - null null
+2026-02-25 21:11:16.390 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/libres/salon/8 - null null
+2026-02-25 21:11:16.390 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:16.390 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:16.390 -03:00 [INF] HTTP OPTIONS /api/mesas/libres/salon/8 responded 204 in 0.0713 ms
+2026-02-25 21:11:16.390 -03:00 [INF] HTTP OPTIONS /api/mesas/salon/8 responded 204 in 0.0821 ms
+2026-02-25 21:11:16.391 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/libres/salon/8 - 204 null null 0.3832ms
+2026-02-25 21:11:16.391 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/salon/8 - 204 null null 0.4735ms
+2026-02-25 21:11:16.391 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesas/salon/8 - null null
+2026-02-25 21:11:16.391 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesas/libres/salon/8 - null null
+2026-02-25 21:11:16.392 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:16.392 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:16.392 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API)'
+2026-02-25 21:11:16.392 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API)'
+2026-02-25 21:11:16.392 -03:00 [INF] Route matched with {action = "GetMesasBySalon", controller = "Mesas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMesasBySalon(Int32) on controller SimpleResto.API.Controllers.MesasController (SimpleResto.API).
+2026-02-25 21:11:16.392 -03:00 [INF] Route matched with {action = "GetMesasLibres", controller = "Mesas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMesasLibres(Int32) on controller SimpleResto.API.Controllers.MesasController (SimpleResto.API).
+2026-02-25 21:11:16.392 -03:00 [INF] 🔍 Consultando mesas - Salón: 8, Empresa: 1, Sucursal: 1
+2026-02-25 21:11:16.392 -03:00 [INF] 🟢 Consultando mesas libres - Salón: 8
+2026-02-25 21:11:16.392 -03:00 [INF] 📊 Obteniendo mesas para Salón=8, Empresa=1, Sucursal=1
+2026-02-25 21:11:16.392 -03:00 [INF] 🟢 Obteniendo mesas libres - Salón: 8
+2026-02-25 21:11:16.398 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.MesaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:11:16.398 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API) in 6.3856ms
+2026-02-25 21:11:16.398 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API)'
+2026-02-25 21:11:16.399 -03:00 [INF] HTTP GET /api/mesas/libres/salon/8 responded 200 in 6.9866 ms
+2026-02-25 21:11:16.399 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesas/libres/salon/8 - 200 null application/json; charset=utf-8 7.0855ms
+2026-02-25 21:11:16.399 -03:00 [INF] 📋 Obtenidas 3 mesas para salón 8
+2026-02-25 21:11:16.400 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.MesaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:11:16.400 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API) in 7.6221ms
+2026-02-25 21:11:16.400 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API)'
+2026-02-25 21:11:16.400 -03:00 [INF] HTTP GET /api/mesas/salon/8 responded 200 in 8.1663 ms
+2026-02-25 21:11:16.400 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesas/salon/8 - 200 null application/json; charset=utf-8 8.2858ms
+2026-02-25 21:11:17.195 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/salon/3 - null null
+2026-02-25 21:11:17.195 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/libres/salon/3 - null null
+2026-02-25 21:11:17.195 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:17.195 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:17.196 -03:00 [INF] HTTP OPTIONS /api/mesas/salon/3 responded 204 in 0.2018 ms
+2026-02-25 21:11:17.196 -03:00 [INF] HTTP OPTIONS /api/mesas/libres/salon/3 responded 204 in 0.2199 ms
+2026-02-25 21:11:17.196 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/libres/salon/3 - 204 null null 0.3657ms
+2026-02-25 21:11:17.196 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/salon/3 - 204 null null 0.4631ms
+2026-02-25 21:11:17.197 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesas/libres/salon/3 - null null
+2026-02-25 21:11:17.197 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesas/salon/3 - null null
+2026-02-25 21:11:17.197 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:17.197 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:17.197 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API)'
+2026-02-25 21:11:17.197 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API)'
+2026-02-25 21:11:17.197 -03:00 [INF] Route matched with {action = "GetMesasLibres", controller = "Mesas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMesasLibres(Int32) on controller SimpleResto.API.Controllers.MesasController (SimpleResto.API).
+2026-02-25 21:11:17.197 -03:00 [INF] Route matched with {action = "GetMesasBySalon", controller = "Mesas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMesasBySalon(Int32) on controller SimpleResto.API.Controllers.MesasController (SimpleResto.API).
+2026-02-25 21:11:17.197 -03:00 [INF] 🟢 Consultando mesas libres - Salón: 3
+2026-02-25 21:11:17.197 -03:00 [INF] 🔍 Consultando mesas - Salón: 3, Empresa: 1, Sucursal: 1
+2026-02-25 21:11:17.198 -03:00 [INF] 🟢 Obteniendo mesas libres - Salón: 3
+2026-02-25 21:11:17.198 -03:00 [INF] 📊 Obteniendo mesas para Salón=3, Empresa=1, Sucursal=1
+2026-02-25 21:11:17.204 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.MesaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:11:17.204 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API) in 6.6578ms
+2026-02-25 21:11:17.204 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API)'
+2026-02-25 21:11:17.204 -03:00 [INF] HTTP GET /api/mesas/libres/salon/3 responded 200 in 7.2897 ms
+2026-02-25 21:11:17.204 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesas/libres/salon/3 - 200 null application/json; charset=utf-8 7.4596ms
+2026-02-25 21:11:17.205 -03:00 [INF] 📋 Obtenidas 8 mesas para salón 3
+2026-02-25 21:11:17.205 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.MesaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:11:17.205 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API) in 7.9884ms
+2026-02-25 21:11:17.205 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API)'
+2026-02-25 21:11:17.205 -03:00 [INF] HTTP GET /api/mesas/salon/3 responded 200 in 8.6174 ms
+2026-02-25 21:11:17.205 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesas/salon/3 - 200 null application/json; charset=utf-8 8.7663ms
+2026-02-25 21:11:26.402 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-25 21:11:26.402 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-25 21:11:26.402 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:26.402 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:26.402 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.1420 ms
+2026-02-25 21:11:26.402 -03:00 [INF] HTTP OPTIONS /api/ventas/pendientes-pago responded 204 in 0.1002 ms
+2026-02-25 21:11:26.402 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 0.4199ms
+2026-02-25 21:11:26.402 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/ventas/pendientes-pago - 204 null null 0.415ms
+2026-02-25 21:11:26.403 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-25 21:11:26.404 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:26.404 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-25 21:11:26.406 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-25 21:11:26.413 -03:00 [ERR] Error al obtener ventas pendientes de pago
+System.Data.SqlClient.SqlException (0x80131904): El nombre de columna 'IdMesa' no es válido.
+El nombre de columna 'IdEmpresa' no es válido.
+El nombre de columna 'IdEmpresa' no es válido.
+El nombre de columna 'IdSucursal' no es válido.
+El nombre de columna 'IdSucursal' no es válido.
+El nombre de columna 'IdEmpresa' no es válido.
+El nombre de columna 'IdEmpresa' no es válido.
+El nombre de columna 'ID_USUARIO' no es válido.
+El nombre de columna 'IdUsuario' no es válido.
+El nombre de columna 'IdEmpresa' no es válido.
+El nombre de columna 'IdEmpresa' no es válido.
+El nombre de columna 'IdEmpresa' no es válido.
+El nombre de columna 'IdSucursal' no es válido.
+El nombre de columna 'IdEmpresa' no es válido.
+El nombre de columna 'IdSucursal' no es válido.
+El nombre de columna 'ID_USUARIO' no es válido.
+El nombre de columna 'NumeroMesa' no es válido.
+El nombre de columna 'NombreCompleto' no es válido.
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at System.Data.SqlClient.SqlDataReader.get_MetaData()
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString)
+   at System.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader()
+   at System.Data.SqlClient.SqlCommand.InternalEndExecuteReader(IAsyncResult asyncResult, String endMethod)
+   at System.Data.SqlClient.SqlCommand.EndExecuteReaderInternal(IAsyncResult asyncResult)
+   at System.Data.SqlClient.SqlCommand.EndExecuteReader(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at SimpleResto.API.DAL.VentasDAL.GetPendientesPago(Int32 idEmpresa, Int32 idSucursal) in D:\Copilot\simpleRestoX\backend\SimpleResto.API\DAL\VentasDAL.cs:line 431
+   at SimpleResto.API.Controllers.VentasController.GetPendientesPago() in D:\Copilot\simpleRestoX\backend\SimpleResto.API\Controllers\VentasController.cs:line 70
+ClientConnectionId:88fdab5c-8ea8-49a4-99e5-4bbf55094a56
+Error Number:207,State:1,Class:16
+2026-02-25 21:11:26.427 -03:00 [INF] Executing ObjectResult, writing value of type '<>f__AnonymousType2`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-02-25 21:11:26.428 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 21.421ms
+2026-02-25 21:11:26.428 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-25 21:11:26.428 -03:00 [ERR] HTTP GET /api/ventas/pendientes-pago responded 500 in 23.8997 ms
+2026-02-25 21:11:26.428 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 500 null application/json; charset=utf-8 24.5587ms
+2026-02-25 21:11:26.428 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - null null
+2026-02-25 21:11:26.429 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:26.429 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-25 21:11:26.429 -03:00 [INF] Route matched with {action = "GetPendientesPago", controller = "Ventas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPendientesPago() on controller SimpleResto.API.Controllers.VentasController (SimpleResto.API).
+2026-02-25 21:11:26.433 -03:00 [ERR] Error al obtener ventas pendientes de pago
+System.Data.SqlClient.SqlException (0x80131904): El nombre de columna 'IdMesa' no es válido.
+El nombre de columna 'IdEmpresa' no es válido.
+El nombre de columna 'IdEmpresa' no es válido.
+El nombre de columna 'IdSucursal' no es válido.
+El nombre de columna 'IdSucursal' no es válido.
+El nombre de columna 'IdEmpresa' no es válido.
+El nombre de columna 'IdEmpresa' no es válido.
+El nombre de columna 'ID_USUARIO' no es válido.
+El nombre de columna 'IdUsuario' no es válido.
+El nombre de columna 'IdEmpresa' no es válido.
+El nombre de columna 'IdEmpresa' no es válido.
+El nombre de columna 'IdEmpresa' no es válido.
+El nombre de columna 'IdSucursal' no es válido.
+El nombre de columna 'IdEmpresa' no es válido.
+El nombre de columna 'IdSucursal' no es válido.
+El nombre de columna 'ID_USUARIO' no es válido.
+El nombre de columna 'NumeroMesa' no es válido.
+El nombre de columna 'NombreCompleto' no es válido.
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at System.Data.SqlClient.SqlDataReader.get_MetaData()
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString)
+   at System.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader()
+   at System.Data.SqlClient.SqlCommand.InternalEndExecuteReader(IAsyncResult asyncResult, String endMethod)
+   at System.Data.SqlClient.SqlCommand.EndExecuteReaderInternal(IAsyncResult asyncResult)
+   at System.Data.SqlClient.SqlCommand.EndExecuteReader(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at SimpleResto.API.DAL.VentasDAL.GetPendientesPago(Int32 idEmpresa, Int32 idSucursal) in D:\Copilot\simpleRestoX\backend\SimpleResto.API\DAL\VentasDAL.cs:line 431
+   at SimpleResto.API.Controllers.VentasController.GetPendientesPago() in D:\Copilot\simpleRestoX\backend\SimpleResto.API\Controllers\VentasController.cs:line 70
+ClientConnectionId:88fdab5c-8ea8-49a4-99e5-4bbf55094a56
+Error Number:207,State:1,Class:16
+2026-02-25 21:11:26.433 -03:00 [INF] Executing ObjectResult, writing value of type '<>f__AnonymousType2`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-02-25 21:11:26.433 -03:00 [INF] Executed action SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API) in 4.4634ms
+2026-02-25 21:11:26.433 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.VentasController.GetPendientesPago (SimpleResto.API)'
+2026-02-25 21:11:26.433 -03:00 [ERR] HTTP GET /api/ventas/pendientes-pago responded 500 in 4.8581 ms
+2026-02-25 21:11:26.433 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/ventas/pendientes-pago - 500 null application/json; charset=utf-8 5.0675ms
+2026-02-25 21:11:28.793 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesasconfig/salones - null null
+2026-02-25 21:11:28.793 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesasconfig/salones - null null
+2026-02-25 21:11:28.794 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:28.794 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:28.794 -03:00 [INF] HTTP OPTIONS /api/mesasconfig/salones responded 204 in 0.0683 ms
+2026-02-25 21:11:28.794 -03:00 [INF] HTTP OPTIONS /api/mesasconfig/salones responded 204 in 0.0694 ms
+2026-02-25 21:11:28.794 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesasconfig/salones - 204 null null 0.2267ms
+2026-02-25 21:11:28.794 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesasconfig/salones - 204 null null 0.2926ms
+2026-02-25 21:11:28.795 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesasconfig/salones - null null
+2026-02-25 21:11:28.795 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:28.795 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API)'
+2026-02-25 21:11:28.795 -03:00 [INF] Route matched with {action = "GetSalones", controller = "MesasConfig"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetSalones() on controller SimpleResto.API.Controllers.MesasConfigController (SimpleResto.API).
+2026-02-25 21:11:28.796 -03:00 [INF] 🔍 Obteniendo salones - IdEmpresa: 1, IdSucursal: 1
+2026-02-25 21:11:28.797 -03:00 [INF] ✅ Salones encontrados: 9
+2026-02-25 21:11:28.798 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.SalonDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:11:28.798 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API) in 2.5525ms
+2026-02-25 21:11:28.798 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API)'
+2026-02-25 21:11:28.798 -03:00 [INF] HTTP GET /api/mesasconfig/salones responded 200 in 3.0311 ms
+2026-02-25 21:11:28.798 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesasconfig/salones - 200 null application/json; charset=utf-8 3.1896ms
+2026-02-25 21:11:28.799 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesasconfig/salones - null null
+2026-02-25 21:11:28.799 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:28.799 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API)'
+2026-02-25 21:11:28.799 -03:00 [INF] Route matched with {action = "GetSalones", controller = "MesasConfig"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetSalones() on controller SimpleResto.API.Controllers.MesasConfigController (SimpleResto.API).
+2026-02-25 21:11:28.799 -03:00 [INF] 🔍 Obteniendo salones - IdEmpresa: 1, IdSucursal: 1
+2026-02-25 21:11:28.800 -03:00 [INF] ✅ Salones encontrados: 9
+2026-02-25 21:11:28.800 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.SalonDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:11:28.800 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API) in 1.3435ms
+2026-02-25 21:11:28.800 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API)'
+2026-02-25 21:11:28.800 -03:00 [INF] HTTP GET /api/mesasconfig/salones responded 200 in 1.6734 ms
+2026-02-25 21:11:28.800 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesasconfig/salones - 200 null application/json; charset=utf-8 1.7954ms
+2026-02-25 21:11:28.819 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesasconfig/mesas/salon/2 - null null
+2026-02-25 21:11:28.820 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:28.820 -03:00 [INF] HTTP OPTIONS /api/mesasconfig/mesas/salon/2 responded 204 in 0.1196 ms
+2026-02-25 21:11:28.820 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesasconfig/mesas/salon/2 - 204 null null 0.3469ms
+2026-02-25 21:11:28.821 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesasconfig/mesas/salon/2 - null null
+2026-02-25 21:11:28.822 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:28.822 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasConfigController.GetMesasBySalon (SimpleResto.API)'
+2026-02-25 21:11:28.824 -03:00 [INF] Route matched with {action = "GetMesasBySalon", controller = "MesasConfig"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMesasBySalon(Int32) on controller SimpleResto.API.Controllers.MesasConfigController (SimpleResto.API).
+2026-02-25 21:11:28.825 -03:00 [INF] 📋 Obteniendo mesas - Salón: 2, Empresa: 1, Sucursal: 1
+2026-02-25 21:11:28.836 -03:00 [INF] ✅ Mesas encontradas: 10
+2026-02-25 21:11:28.836 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.MesaConfigDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:11:28.838 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasConfigController.GetMesasBySalon (SimpleResto.API) in 13.6932ms
+2026-02-25 21:11:28.838 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasConfigController.GetMesasBySalon (SimpleResto.API)'
+2026-02-25 21:11:28.838 -03:00 [INF] HTTP GET /api/mesasconfig/mesas/salon/2 responded 200 in 16.0183 ms
+2026-02-25 21:11:28.838 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesasconfig/mesas/salon/2 - 200 null application/json; charset=utf-8 17.028ms
+2026-02-25 21:11:29.419 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/salon/1 - null null
+2026-02-25 21:11:29.419 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/libres/salon/1 - null null
+2026-02-25 21:11:29.419 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/salon/1 - null null
+2026-02-25 21:11:29.419 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesasconfig/salones - null null
+2026-02-25 21:11:29.419 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:29.419 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:29.419 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:29.419 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:29.419 -03:00 [INF] HTTP OPTIONS /api/mesas/salon/1 responded 204 in 0.1209 ms
+2026-02-25 21:11:29.419 -03:00 [INF] HTTP OPTIONS /api/mesas/salon/1 responded 204 in 0.0781 ms
+2026-02-25 21:11:29.419 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/salon/1 - 204 null null 0.2524ms
+2026-02-25 21:11:29.419 -03:00 [INF] HTTP OPTIONS /api/mesas/libres/salon/1 responded 204 in 0.1190 ms
+2026-02-25 21:11:29.419 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/salon/1 - 204 null null 0.3569ms
+2026-02-25 21:11:29.420 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/libres/salon/1 - 204 null null 0.4862ms
+2026-02-25 21:11:29.420 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API)'
+2026-02-25 21:11:29.420 -03:00 [INF] Route matched with {action = "GetSalones", controller = "MesasConfig"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetSalones() on controller SimpleResto.API.Controllers.MesasConfigController (SimpleResto.API).
+2026-02-25 21:11:29.420 -03:00 [INF] 🔍 Obteniendo salones - IdEmpresa: 1, IdSucursal: 1
+2026-02-25 21:11:29.421 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/libres/salon/1 - null null
+2026-02-25 21:11:29.421 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:29.421 -03:00 [INF] HTTP OPTIONS /api/mesas/libres/salon/1 responded 204 in 0.1338 ms
+2026-02-25 21:11:29.421 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/libres/salon/1 - 204 null null 0.3613ms
+2026-02-25 21:11:29.421 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesas/salon/1 - null null
+2026-02-25 21:11:29.421 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesas/libres/salon/1 - null null
+2026-02-25 21:11:29.421 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:29.421 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:29.422 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API)'
+2026-02-25 21:11:29.422 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API)'
+2026-02-25 21:11:29.422 -03:00 [INF] Route matched with {action = "GetMesasBySalon", controller = "Mesas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMesasBySalon(Int32) on controller SimpleResto.API.Controllers.MesasController (SimpleResto.API).
+2026-02-25 21:11:29.422 -03:00 [INF] ✅ Salones encontrados: 9
+2026-02-25 21:11:29.422 -03:00 [INF] Route matched with {action = "GetMesasLibres", controller = "Mesas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMesasLibres(Int32) on controller SimpleResto.API.Controllers.MesasController (SimpleResto.API).
+2026-02-25 21:11:29.422 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.SalonDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:11:29.422 -03:00 [INF] 🔍 Consultando mesas - Salón: 1, Empresa: 1, Sucursal: 1
+2026-02-25 21:11:29.422 -03:00 [INF] 🟢 Consultando mesas libres - Salón: 1
+2026-02-25 21:11:29.422 -03:00 [INF] 📊 Obteniendo mesas para Salón=1, Empresa=1, Sucursal=1
+2026-02-25 21:11:29.422 -03:00 [INF] 🟢 Obteniendo mesas libres - Salón: 1
+2026-02-25 21:11:29.422 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API) in 1.8359ms
+2026-02-25 21:11:29.422 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API)'
+2026-02-25 21:11:29.422 -03:00 [INF] HTTP GET /api/mesasconfig/salones responded 200 in 2.6888 ms
+2026-02-25 21:11:29.422 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesasconfig/salones - 200 null application/json; charset=utf-8 2.8634ms
+2026-02-25 21:11:29.423 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesasconfig/salones - null null
+2026-02-25 21:11:29.423 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:29.423 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API)'
+2026-02-25 21:11:29.423 -03:00 [INF] Route matched with {action = "GetSalones", controller = "MesasConfig"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetSalones() on controller SimpleResto.API.Controllers.MesasConfigController (SimpleResto.API).
+2026-02-25 21:11:29.423 -03:00 [INF] 🔍 Obteniendo salones - IdEmpresa: 1, IdSucursal: 1
+2026-02-25 21:11:29.427 -03:00 [INF] ✅ Salones encontrados: 9
+2026-02-25 21:11:29.427 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.MesaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:11:29.427 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.SalonDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:11:29.427 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API) in 5.5024ms
+2026-02-25 21:11:29.427 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API) in 4.3428ms
+2026-02-25 21:11:29.427 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API)'
+2026-02-25 21:11:29.427 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API)'
+2026-02-25 21:11:29.427 -03:00 [INF] HTTP GET /api/mesas/libres/salon/1 responded 200 in 6.0395 ms
+2026-02-25 21:11:29.427 -03:00 [INF] HTTP GET /api/mesasconfig/salones responded 200 in 4.6666 ms
+2026-02-25 21:11:29.427 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesas/libres/salon/1 - 200 null application/json; charset=utf-8 6.1505ms
+2026-02-25 21:11:29.427 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesasconfig/salones - 200 null application/json; charset=utf-8 4.7879ms
+2026-02-25 21:11:29.428 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesas/libres/salon/1 - null null
+2026-02-25 21:11:29.428 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:29.428 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API)'
+2026-02-25 21:11:29.429 -03:00 [INF] Route matched with {action = "GetMesasLibres", controller = "Mesas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMesasLibres(Int32) on controller SimpleResto.API.Controllers.MesasController (SimpleResto.API).
+2026-02-25 21:11:29.429 -03:00 [INF] 🟢 Consultando mesas libres - Salón: 1
+2026-02-25 21:11:29.429 -03:00 [INF] 🟢 Obteniendo mesas libres - Salón: 1
+2026-02-25 21:11:29.431 -03:00 [INF] 📋 Obtenidas 29 mesas para salón 1
+2026-02-25 21:11:29.431 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.MesaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:11:29.431 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API) in 9.4226ms
+2026-02-25 21:11:29.431 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API)'
+2026-02-25 21:11:29.431 -03:00 [INF] HTTP GET /api/mesas/salon/1 responded 200 in 9.9125 ms
+2026-02-25 21:11:29.431 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesas/salon/1 - 200 null application/json; charset=utf-8 10.0702ms
+2026-02-25 21:11:29.432 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesas/salon/1 - null null
+2026-02-25 21:11:29.432 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:29.432 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API)'
+2026-02-25 21:11:29.432 -03:00 [INF] Route matched with {action = "GetMesasBySalon", controller = "Mesas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMesasBySalon(Int32) on controller SimpleResto.API.Controllers.MesasController (SimpleResto.API).
+2026-02-25 21:11:29.432 -03:00 [INF] 🔍 Consultando mesas - Salón: 1, Empresa: 1, Sucursal: 1
+2026-02-25 21:11:29.432 -03:00 [INF] 📊 Obteniendo mesas para Salón=1, Empresa=1, Sucursal=1
+2026-02-25 21:11:29.434 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.MesaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:11:29.434 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API) in 5.2956ms
+2026-02-25 21:11:29.434 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API)'
+2026-02-25 21:11:29.434 -03:00 [INF] HTTP GET /api/mesas/libres/salon/1 responded 200 in 5.6811 ms
+2026-02-25 21:11:29.434 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesas/libres/salon/1 - 200 null application/json; charset=utf-8 5.8246ms
+2026-02-25 21:11:29.437 -03:00 [INF] 📋 Obtenidas 29 mesas para salón 1
+2026-02-25 21:11:29.438 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.MesaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:11:29.438 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API) in 5.4405ms
+2026-02-25 21:11:29.438 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API)'
+2026-02-25 21:11:29.438 -03:00 [INF] HTTP GET /api/mesas/salon/1 responded 200 in 5.8366 ms
+2026-02-25 21:11:29.438 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesas/salon/1 - 200 null application/json; charset=utf-8 5.9503ms
+2026-02-25 21:11:32.789 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/comandas/15186 - null null
+2026-02-25 21:11:32.789 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:32.789 -03:00 [INF] HTTP OPTIONS /api/comandas/15186 responded 204 in 0.1084 ms
+2026-02-25 21:11:32.789 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/comandas/15186 - 204 null null 0.2777ms
+2026-02-25 21:11:32.790 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/comandas/15186 - null null
+2026-02-25 21:11:32.790 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:32.790 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.ComandasController.GetComanda (SimpleResto.API)'
+2026-02-25 21:11:32.792 -03:00 [INF] Route matched with {action = "GetComanda", controller = "Comandas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetComanda(Int32) on controller SimpleResto.API.Controllers.ComandasController (SimpleResto.API).
+2026-02-25 21:11:32.833 -03:00 [INF] Executing OkObjectResult, writing value of type 'SimpleResto.API.DTOs.ComandaDTO'.
+2026-02-25 21:11:32.838 -03:00 [INF] Executed action SimpleResto.API.Controllers.ComandasController.GetComanda (SimpleResto.API) in 45.9554ms
+2026-02-25 21:11:32.838 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.ComandasController.GetComanda (SimpleResto.API)'
+2026-02-25 21:11:32.838 -03:00 [INF] HTTP GET /api/comandas/15186 responded 200 in 48.4564 ms
+2026-02-25 21:11:32.839 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/comandas/15186 - 200 null application/json; charset=utf-8 48.5745ms
+2026-02-25 21:11:32.847 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/comandas/15186 - null null
+2026-02-25 21:11:32.847 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:32.847 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.ComandasController.GetComanda (SimpleResto.API)'
+2026-02-25 21:11:32.848 -03:00 [INF] Route matched with {action = "GetComanda", controller = "Comandas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetComanda(Int32) on controller SimpleResto.API.Controllers.ComandasController (SimpleResto.API).
+2026-02-25 21:11:32.868 -03:00 [INF] Executing OkObjectResult, writing value of type 'SimpleResto.API.DTOs.ComandaDTO'.
+2026-02-25 21:11:32.868 -03:00 [INF] Executed action SimpleResto.API.Controllers.ComandasController.GetComanda (SimpleResto.API) in 20.1416ms
+2026-02-25 21:11:32.868 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.ComandasController.GetComanda (SimpleResto.API)'
+2026-02-25 21:11:32.868 -03:00 [INF] HTTP GET /api/comandas/15186 responded 200 in 20.6443 ms
+2026-02-25 21:11:32.868 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/comandas/15186 - 200 null application/json; charset=utf-8 20.8276ms
+2026-02-25 21:11:32.869 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/comandas/15186 - null null
+2026-02-25 21:11:32.869 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:32.869 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.ComandasController.GetComanda (SimpleResto.API)'
+2026-02-25 21:11:32.869 -03:00 [INF] Route matched with {action = "GetComanda", controller = "Comandas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetComanda(Int32) on controller SimpleResto.API.Controllers.ComandasController (SimpleResto.API).
+2026-02-25 21:11:32.883 -03:00 [INF] Executing OkObjectResult, writing value of type 'SimpleResto.API.DTOs.ComandaDTO'.
+2026-02-25 21:11:32.883 -03:00 [INF] Executed action SimpleResto.API.Controllers.ComandasController.GetComanda (SimpleResto.API) in 13.377ms
+2026-02-25 21:11:32.883 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.ComandasController.GetComanda (SimpleResto.API)'
+2026-02-25 21:11:32.883 -03:00 [INF] HTTP GET /api/comandas/15186 responded 200 in 13.9028 ms
+2026-02-25 21:11:32.883 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/comandas/15186 - 200 null application/json; charset=utf-8 14.0706ms
+2026-02-25 21:11:35.455 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/productos - null null
+2026-02-25 21:11:35.455 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:35.455 -03:00 [INF] HTTP OPTIONS /api/productos responded 204 in 0.0594 ms
+2026-02-25 21:11:35.455 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/productos - 204 null null 0.2555ms
+2026-02-25 21:11:35.455 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/categorias - null null
+2026-02-25 21:11:35.456 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/productos - null null
+2026-02-25 21:11:35.456 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:35.456 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:35.456 -03:00 [INF] HTTP OPTIONS /api/categorias responded 204 in 0.0332 ms
+2026-02-25 21:11:35.456 -03:00 [INF] HTTP OPTIONS /api/productos responded 204 in 0.0367 ms
+2026-02-25 21:11:35.456 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/categorias - 204 null null 0.1378ms
+2026-02-25 21:11:35.456 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/productos - 204 null null 0.1237ms
+2026-02-25 21:11:35.456 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/categorias - null null
+2026-02-25 21:11:35.456 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:35.456 -03:00 [INF] HTTP OPTIONS /api/categorias responded 204 in 0.0267 ms
+2026-02-25 21:11:35.456 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/categorias - 204 null null 0.0901ms
+2026-02-25 21:11:35.456 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/comandas/15186 - null null
+2026-02-25 21:11:35.456 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:35.457 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.ComandasController.GetComanda (SimpleResto.API)'
+2026-02-25 21:11:35.457 -03:00 [INF] Route matched with {action = "GetComanda", controller = "Comandas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetComanda(Int32) on controller SimpleResto.API.Controllers.ComandasController (SimpleResto.API).
+2026-02-25 21:11:35.457 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/categorias - null null
+2026-02-25 21:11:35.457 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/productos - null null
+2026-02-25 21:11:35.457 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:35.457 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:35.457 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.ProductosController.GetProductos (SimpleResto.API)'
+2026-02-25 21:11:35.457 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.CategoriasController.GetCategorias (SimpleResto.API)'
+2026-02-25 21:11:35.459 -03:00 [INF] Route matched with {action = "GetProductos", controller = "Productos"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetProductos() on controller SimpleResto.API.Controllers.ProductosController (SimpleResto.API).
+2026-02-25 21:11:35.459 -03:00 [INF] Route matched with {action = "GetCategorias", controller = "Categorias"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetCategorias() on controller SimpleResto.API.Controllers.CategoriasController (SimpleResto.API).
+2026-02-25 21:11:35.460 -03:00 [INF] 🔍 Consultando productos - Empresa: 1
+2026-02-25 21:11:35.460 -03:00 [INF] 📂 Consultando categorías - Empresa: 1
+2026-02-25 21:11:35.461 -03:00 [INF] 📦 Obteniendo productos para Empresa=1
+2026-02-25 21:11:35.464 -03:00 [INF] 📂 Obtenidas 34 categorías
+2026-02-25 21:11:35.464 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-02-25 21:11:35.466 -03:00 [INF] Executed action SimpleResto.API.Controllers.CategoriasController.GetCategorias (SimpleResto.API) in 7.0335ms
+2026-02-25 21:11:35.467 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.CategoriasController.GetCategorias (SimpleResto.API)'
+2026-02-25 21:11:35.467 -03:00 [INF] HTTP GET /api/categorias responded 200 in 9.7413 ms
+2026-02-25 21:11:35.467 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/categorias - 200 null application/json; charset=utf-8 9.8954ms
+2026-02-25 21:11:35.468 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/categorias - null null
+2026-02-25 21:11:35.468 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:35.468 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.CategoriasController.GetCategorias (SimpleResto.API)'
+2026-02-25 21:11:35.468 -03:00 [INF] Route matched with {action = "GetCategorias", controller = "Categorias"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetCategorias() on controller SimpleResto.API.Controllers.CategoriasController (SimpleResto.API).
+2026-02-25 21:11:35.468 -03:00 [INF] 📂 Consultando categorías - Empresa: 1
+2026-02-25 21:11:35.471 -03:00 [INF] 📂 Obtenidas 34 categorías
+2026-02-25 21:11:35.471 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-02-25 21:11:35.471 -03:00 [INF] Executed action SimpleResto.API.Controllers.CategoriasController.GetCategorias (SimpleResto.API) in 2.6808ms
+2026-02-25 21:11:35.471 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.CategoriasController.GetCategorias (SimpleResto.API)'
+2026-02-25 21:11:35.471 -03:00 [INF] HTTP GET /api/categorias responded 200 in 3.1314 ms
+2026-02-25 21:11:35.471 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/categorias - 200 null application/json; charset=utf-8 3.3899ms
+2026-02-25 21:11:35.472 -03:00 [INF] 📦 Obtenidos 183 productos para empresa 1
+2026-02-25 21:11:35.473 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.ProductoDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:11:35.475 -03:00 [INF] Executed action SimpleResto.API.Controllers.ProductosController.GetProductos (SimpleResto.API) in 15.5354ms
+2026-02-25 21:11:35.475 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.ProductosController.GetProductos (SimpleResto.API)'
+2026-02-25 21:11:35.475 -03:00 [INF] HTTP GET /api/productos responded 200 in 18.1296 ms
+2026-02-25 21:11:35.475 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/productos - 200 null application/json; charset=utf-8 18.2666ms
+2026-02-25 21:11:35.476 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/productos - null null
+2026-02-25 21:11:35.476 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:35.476 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.ProductosController.GetProductos (SimpleResto.API)'
+2026-02-25 21:11:35.477 -03:00 [INF] Route matched with {action = "GetProductos", controller = "Productos"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetProductos() on controller SimpleResto.API.Controllers.ProductosController (SimpleResto.API).
+2026-02-25 21:11:35.477 -03:00 [INF] 🔍 Consultando productos - Empresa: 1
+2026-02-25 21:11:35.477 -03:00 [INF] 📦 Obteniendo productos para Empresa=1
+2026-02-25 21:11:35.479 -03:00 [INF] Executing OkObjectResult, writing value of type 'SimpleResto.API.DTOs.ComandaDTO'.
+2026-02-25 21:11:35.479 -03:00 [INF] Executed action SimpleResto.API.Controllers.ComandasController.GetComanda (SimpleResto.API) in 22.1306ms
+2026-02-25 21:11:35.479 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.ComandasController.GetComanda (SimpleResto.API)'
+2026-02-25 21:11:35.479 -03:00 [INF] HTTP GET /api/comandas/15186 responded 200 in 22.5890 ms
+2026-02-25 21:11:35.479 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/comandas/15186 - 200 null application/json; charset=utf-8 22.6958ms
+2026-02-25 21:11:35.480 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/comandas/15186 - null null
+2026-02-25 21:11:35.480 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:35.480 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.ComandasController.GetComanda (SimpleResto.API)'
+2026-02-25 21:11:35.480 -03:00 [INF] Route matched with {action = "GetComanda", controller = "Comandas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetComanda(Int32) on controller SimpleResto.API.Controllers.ComandasController (SimpleResto.API).
+2026-02-25 21:11:35.480 -03:00 [INF] 📦 Obtenidos 183 productos para empresa 1
+2026-02-25 21:11:35.481 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.ProductoDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:11:35.481 -03:00 [INF] Executed action SimpleResto.API.Controllers.ProductosController.GetProductos (SimpleResto.API) in 4.4305ms
+2026-02-25 21:11:35.481 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.ProductosController.GetProductos (SimpleResto.API)'
+2026-02-25 21:11:35.481 -03:00 [INF] HTTP GET /api/productos responded 200 in 4.9612 ms
+2026-02-25 21:11:35.481 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/productos - 200 null application/json; charset=utf-8 5.2048ms
+2026-02-25 21:11:35.491 -03:00 [INF] Executing OkObjectResult, writing value of type 'SimpleResto.API.DTOs.ComandaDTO'.
+2026-02-25 21:11:35.491 -03:00 [INF] Executed action SimpleResto.API.Controllers.ComandasController.GetComanda (SimpleResto.API) in 10.9248ms
+2026-02-25 21:11:35.491 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.ComandasController.GetComanda (SimpleResto.API)'
+2026-02-25 21:11:35.491 -03:00 [INF] HTTP GET /api/comandas/15186 responded 200 in 11.5718 ms
+2026-02-25 21:11:35.491 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/comandas/15186 - 200 null application/json; charset=utf-8 11.7693ms
+2026-02-25 21:11:37.555 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/comandas/15186 - null null
+2026-02-25 21:11:37.555 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:37.555 -03:00 [INF] HTTP OPTIONS /api/comandas/15186 responded 204 in 0.0813 ms
+2026-02-25 21:11:37.555 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/comandas/15186 - 204 null null 0.3053ms
+2026-02-25 21:11:37.556 -03:00 [INF] Request starting HTTP/1.1 DELETE http://localhost:5050/api/comandas/15186 - null null
+2026-02-25 21:11:37.556 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:37.557 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.ComandasController.CancelarComanda (SimpleResto.API)'
+2026-02-25 21:11:37.558 -03:00 [INF] Route matched with {action = "CancelarComanda", controller = "Comandas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CancelarComanda(Int32) on controller SimpleResto.API.Controllers.ComandasController (SimpleResto.API).
+2026-02-25 21:11:37.559 -03:00 [INF] 🗑️ Cancelando comanda - IdComanda: 15186, Empresa: 1
+2026-02-25 21:11:37.560 -03:00 [INF] 🗑️ Intentando cancelar comanda - IdComanda: 15186
+2026-02-25 21:11:37.615 -03:00 [INF] ✅ Comanda eliminada: IdComanda=15186
+2026-02-25 21:11:37.618 -03:00 [INF] ✅ Comanda cancelada exitosamente - IdComanda: 15186, Mesa: 16
+2026-02-25 21:11:37.619 -03:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType6`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-02-25 21:11:37.620 -03:00 [INF] Executed action SimpleResto.API.Controllers.ComandasController.CancelarComanda (SimpleResto.API) in 61.4007ms
+2026-02-25 21:11:37.620 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.ComandasController.CancelarComanda (SimpleResto.API)'
+2026-02-25 21:11:37.620 -03:00 [INF] HTTP DELETE /api/comandas/15186 responded 200 in 63.7716 ms
+2026-02-25 21:11:37.620 -03:00 [INF] Request finished HTTP/1.1 DELETE http://localhost:5050/api/comandas/15186 - 200 null application/json; charset=utf-8 63.952ms
+2026-02-25 21:11:37.623 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/salon/1 - null null
+2026-02-25 21:11:37.623 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:37.624 -03:00 [INF] HTTP OPTIONS /api/mesas/salon/1 responded 204 in 0.0772 ms
+2026-02-25 21:11:37.624 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/salon/1 - 204 null null 0.2734ms
+2026-02-25 21:11:37.625 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesas/salon/1 - null null
+2026-02-25 21:11:37.625 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:37.625 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API)'
+2026-02-25 21:11:37.625 -03:00 [INF] Route matched with {action = "GetMesasBySalon", controller = "Mesas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMesasBySalon(Int32) on controller SimpleResto.API.Controllers.MesasController (SimpleResto.API).
+2026-02-25 21:11:37.625 -03:00 [INF] 🔍 Consultando mesas - Salón: 1, Empresa: 1, Sucursal: 1
+2026-02-25 21:11:37.625 -03:00 [INF] 📊 Obteniendo mesas para Salón=1, Empresa=1, Sucursal=1
+2026-02-25 21:11:37.630 -03:00 [INF] 📋 Obtenidas 29 mesas para salón 1
+2026-02-25 21:11:37.630 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.MesaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:11:37.630 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API) in 5.3761ms
+2026-02-25 21:11:37.630 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API)'
+2026-02-25 21:11:37.631 -03:00 [INF] HTTP GET /api/mesas/salon/1 responded 200 in 5.8323 ms
+2026-02-25 21:11:37.631 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesas/salon/1 - 200 null application/json; charset=utf-8 6.0258ms
+2026-02-25 21:11:40.620 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/comandas/16188 - null null
+2026-02-25 21:11:40.620 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:40.620 -03:00 [INF] HTTP OPTIONS /api/comandas/16188 responded 204 in 0.0450 ms
+2026-02-25 21:11:40.620 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/comandas/16188 - 204 null null 0.2038ms
+2026-02-25 21:11:40.621 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/comandas/16188 - null null
+2026-02-25 21:11:40.621 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:40.621 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.ComandasController.GetComanda (SimpleResto.API)'
+2026-02-25 21:11:40.622 -03:00 [INF] Route matched with {action = "GetComanda", controller = "Comandas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetComanda(Int32) on controller SimpleResto.API.Controllers.ComandasController (SimpleResto.API).
+2026-02-25 21:11:40.641 -03:00 [INF] Executing OkObjectResult, writing value of type 'SimpleResto.API.DTOs.ComandaDTO'.
+2026-02-25 21:11:40.641 -03:00 [INF] Executed action SimpleResto.API.Controllers.ComandasController.GetComanda (SimpleResto.API) in 19.7585ms
+2026-02-25 21:11:40.641 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.ComandasController.GetComanda (SimpleResto.API)'
+2026-02-25 21:11:40.641 -03:00 [INF] HTTP GET /api/comandas/16188 responded 200 in 20.1264 ms
+2026-02-25 21:11:40.641 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/comandas/16188 - 200 null application/json; charset=utf-8 20.2477ms
+2026-02-25 21:11:40.650 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/comandas/16188 - null null
+2026-02-25 21:11:40.650 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:40.650 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.ComandasController.GetComanda (SimpleResto.API)'
+2026-02-25 21:11:40.650 -03:00 [INF] Route matched with {action = "GetComanda", controller = "Comandas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetComanda(Int32) on controller SimpleResto.API.Controllers.ComandasController (SimpleResto.API).
+2026-02-25 21:11:40.668 -03:00 [INF] Executing OkObjectResult, writing value of type 'SimpleResto.API.DTOs.ComandaDTO'.
+2026-02-25 21:11:40.668 -03:00 [INF] Executed action SimpleResto.API.Controllers.ComandasController.GetComanda (SimpleResto.API) in 17.9985ms
+2026-02-25 21:11:40.668 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.ComandasController.GetComanda (SimpleResto.API)'
+2026-02-25 21:11:40.668 -03:00 [INF] HTTP GET /api/comandas/16188 responded 200 in 18.3439 ms
+2026-02-25 21:11:40.668 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/comandas/16188 - 200 null application/json; charset=utf-8 18.4999ms
+2026-02-25 21:11:40.669 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/comandas/16188 - null null
+2026-02-25 21:11:40.669 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:40.669 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.ComandasController.GetComanda (SimpleResto.API)'
+2026-02-25 21:11:40.669 -03:00 [INF] Route matched with {action = "GetComanda", controller = "Comandas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetComanda(Int32) on controller SimpleResto.API.Controllers.ComandasController (SimpleResto.API).
+2026-02-25 21:11:40.680 -03:00 [INF] Executing OkObjectResult, writing value of type 'SimpleResto.API.DTOs.ComandaDTO'.
+2026-02-25 21:11:40.680 -03:00 [INF] Executed action SimpleResto.API.Controllers.ComandasController.GetComanda (SimpleResto.API) in 10.3858ms
+2026-02-25 21:11:40.680 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.ComandasController.GetComanda (SimpleResto.API)'
+2026-02-25 21:11:40.680 -03:00 [INF] HTTP GET /api/comandas/16188 responded 200 in 10.7597 ms
+2026-02-25 21:11:40.680 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/comandas/16188 - 200 null application/json; charset=utf-8 10.8885ms
+2026-02-25 21:11:42.273 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/productos - null null
+2026-02-25 21:11:42.273 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:42.273 -03:00 [INF] HTTP OPTIONS /api/productos responded 204 in 0.0610 ms
+2026-02-25 21:11:42.273 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/productos - 204 null null 0.3245ms
+2026-02-25 21:11:42.273 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/categorias - null null
+2026-02-25 21:11:42.273 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/productos - null null
+2026-02-25 21:11:42.273 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:42.273 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:42.273 -03:00 [INF] HTTP OPTIONS /api/productos responded 204 in 0.0627 ms
+2026-02-25 21:11:42.274 -03:00 [INF] HTTP OPTIONS /api/categorias responded 204 in 0.0792 ms
+2026-02-25 21:11:42.274 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/productos - 204 null null 0.2353ms
+2026-02-25 21:11:42.274 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/categorias - 204 null null 0.2511ms
+2026-02-25 21:11:42.274 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/comandas/16188 - null null
+2026-02-25 21:11:42.275 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:42.275 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/productos - null null
+2026-02-25 21:11:42.275 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/categorias - null null
+2026-02-25 21:11:42.275 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:42.275 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.ComandasController.GetComanda (SimpleResto.API)'
+2026-02-25 21:11:42.275 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:42.275 -03:00 [INF] Route matched with {action = "GetComanda", controller = "Comandas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetComanda(Int32) on controller SimpleResto.API.Controllers.ComandasController (SimpleResto.API).
+2026-02-25 21:11:42.275 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.ProductosController.GetProductos (SimpleResto.API)'
+2026-02-25 21:11:42.275 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.CategoriasController.GetCategorias (SimpleResto.API)'
+2026-02-25 21:11:42.275 -03:00 [INF] Route matched with {action = "GetProductos", controller = "Productos"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetProductos() on controller SimpleResto.API.Controllers.ProductosController (SimpleResto.API).
+2026-02-25 21:11:42.275 -03:00 [INF] Route matched with {action = "GetCategorias", controller = "Categorias"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetCategorias() on controller SimpleResto.API.Controllers.CategoriasController (SimpleResto.API).
+2026-02-25 21:11:42.275 -03:00 [INF] 📂 Consultando categorías - Empresa: 1
+2026-02-25 21:11:42.276 -03:00 [INF] 🔍 Consultando productos - Empresa: 1
+2026-02-25 21:11:42.276 -03:00 [INF] 📦 Obteniendo productos para Empresa=1
+2026-02-25 21:11:42.282 -03:00 [INF] 📂 Obtenidas 34 categorías
+2026-02-25 21:11:42.282 -03:00 [INF] 📦 Obtenidos 183 productos para empresa 1
+2026-02-25 21:11:42.282 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-02-25 21:11:42.282 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.ProductoDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:11:42.282 -03:00 [INF] Executed action SimpleResto.API.Controllers.CategoriasController.GetCategorias (SimpleResto.API) in 6.7188ms
+2026-02-25 21:11:42.282 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.CategoriasController.GetCategorias (SimpleResto.API)'
+2026-02-25 21:11:42.282 -03:00 [INF] HTTP GET /api/categorias responded 200 in 7.1473 ms
+2026-02-25 21:11:42.282 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/categorias - 200 null application/json; charset=utf-8 7.286ms
+2026-02-25 21:11:42.282 -03:00 [INF] Executed action SimpleResto.API.Controllers.ProductosController.GetProductos (SimpleResto.API) in 6.9582ms
+2026-02-25 21:11:42.282 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.ProductosController.GetProductos (SimpleResto.API)'
+2026-02-25 21:11:42.282 -03:00 [INF] HTTP GET /api/productos responded 200 in 7.3488 ms
+2026-02-25 21:11:42.282 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/productos - 200 null application/json; charset=utf-8 7.4588ms
+2026-02-25 21:11:42.284 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/productos - null null
+2026-02-25 21:11:42.284 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/categorias - null null
+2026-02-25 21:11:42.284 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:42.284 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:42.284 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.CategoriasController.GetCategorias (SimpleResto.API)'
+2026-02-25 21:11:42.284 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.ProductosController.GetProductos (SimpleResto.API)'
+2026-02-25 21:11:42.285 -03:00 [INF] Route matched with {action = "GetProductos", controller = "Productos"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetProductos() on controller SimpleResto.API.Controllers.ProductosController (SimpleResto.API).
+2026-02-25 21:11:42.284 -03:00 [INF] Route matched with {action = "GetCategorias", controller = "Categorias"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetCategorias() on controller SimpleResto.API.Controllers.CategoriasController (SimpleResto.API).
+2026-02-25 21:11:42.285 -03:00 [INF] 📂 Consultando categorías - Empresa: 1
+2026-02-25 21:11:42.285 -03:00 [INF] 🔍 Consultando productos - Empresa: 1
+2026-02-25 21:11:42.285 -03:00 [INF] 📦 Obteniendo productos para Empresa=1
+2026-02-25 21:11:42.287 -03:00 [INF] 📂 Obtenidas 34 categorías
+2026-02-25 21:11:42.287 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-02-25 21:11:42.287 -03:00 [INF] Executed action SimpleResto.API.Controllers.CategoriasController.GetCategorias (SimpleResto.API) in 2.8081ms
+2026-02-25 21:11:42.287 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.CategoriasController.GetCategorias (SimpleResto.API)'
+2026-02-25 21:11:42.287 -03:00 [INF] HTTP GET /api/categorias responded 200 in 3.6422 ms
+2026-02-25 21:11:42.288 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/categorias - 200 null application/json; charset=utf-8 4.0221ms
+2026-02-25 21:11:42.289 -03:00 [INF] 📦 Obtenidos 183 productos para empresa 1
+2026-02-25 21:11:42.290 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.ProductoDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:11:42.290 -03:00 [INF] Executed action SimpleResto.API.Controllers.ProductosController.GetProductos (SimpleResto.API) in 5.2518ms
+2026-02-25 21:11:42.290 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.ProductosController.GetProductos (SimpleResto.API)'
+2026-02-25 21:11:42.290 -03:00 [INF] HTTP GET /api/productos responded 200 in 6.0558 ms
+2026-02-25 21:11:42.290 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/productos - 200 null application/json; charset=utf-8 6.4115ms
+2026-02-25 21:11:42.300 -03:00 [INF] Executing OkObjectResult, writing value of type 'SimpleResto.API.DTOs.ComandaDTO'.
+2026-02-25 21:11:42.300 -03:00 [INF] Executed action SimpleResto.API.Controllers.ComandasController.GetComanda (SimpleResto.API) in 24.904ms
+2026-02-25 21:11:42.300 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.ComandasController.GetComanda (SimpleResto.API)'
+2026-02-25 21:11:42.300 -03:00 [INF] HTTP GET /api/comandas/16188 responded 200 in 25.4597 ms
+2026-02-25 21:11:42.300 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/comandas/16188 - 200 null application/json; charset=utf-8 25.5805ms
+2026-02-25 21:11:42.301 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/comandas/16188 - null null
+2026-02-25 21:11:42.301 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:42.301 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.ComandasController.GetComanda (SimpleResto.API)'
+2026-02-25 21:11:42.301 -03:00 [INF] Route matched with {action = "GetComanda", controller = "Comandas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetComanda(Int32) on controller SimpleResto.API.Controllers.ComandasController (SimpleResto.API).
+2026-02-25 21:11:42.312 -03:00 [INF] Executing OkObjectResult, writing value of type 'SimpleResto.API.DTOs.ComandaDTO'.
+2026-02-25 21:11:42.312 -03:00 [INF] Executed action SimpleResto.API.Controllers.ComandasController.GetComanda (SimpleResto.API) in 11.0477ms
+2026-02-25 21:11:42.312 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.ComandasController.GetComanda (SimpleResto.API)'
+2026-02-25 21:11:42.312 -03:00 [INF] HTTP GET /api/comandas/16188 responded 200 in 11.3617 ms
+2026-02-25 21:11:42.312 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/comandas/16188 - 200 null application/json; charset=utf-8 11.4791ms
+2026-02-25 21:11:48.103 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/comandas/16188 - null null
+2026-02-25 21:11:48.104 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:48.104 -03:00 [INF] HTTP OPTIONS /api/comandas/16188 responded 204 in 0.0632 ms
+2026-02-25 21:11:48.104 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/comandas/16188 - 204 null null 0.2952ms
+2026-02-25 21:11:48.105 -03:00 [INF] Request starting HTTP/1.1 DELETE http://localhost:5050/api/comandas/16188 - null null
+2026-02-25 21:11:48.105 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:48.106 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.ComandasController.CancelarComanda (SimpleResto.API)'
+2026-02-25 21:11:48.106 -03:00 [INF] Route matched with {action = "CancelarComanda", controller = "Comandas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CancelarComanda(Int32) on controller SimpleResto.API.Controllers.ComandasController (SimpleResto.API).
+2026-02-25 21:11:48.106 -03:00 [INF] 🗑️ Cancelando comanda - IdComanda: 16188, Empresa: 1
+2026-02-25 21:11:48.106 -03:00 [INF] 🗑️ Intentando cancelar comanda - IdComanda: 16188
+2026-02-25 21:11:48.129 -03:00 [INF] ✅ Comanda eliminada: IdComanda=16188
+2026-02-25 21:11:48.130 -03:00 [INF] ✅ Comanda cancelada exitosamente - IdComanda: 16188, Mesa: 1
+2026-02-25 21:11:48.130 -03:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType6`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-02-25 21:11:48.130 -03:00 [INF] Executed action SimpleResto.API.Controllers.ComandasController.CancelarComanda (SimpleResto.API) in 24.3579ms
+2026-02-25 21:11:48.130 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.ComandasController.CancelarComanda (SimpleResto.API)'
+2026-02-25 21:11:48.130 -03:00 [INF] HTTP DELETE /api/comandas/16188 responded 200 in 25.1176 ms
+2026-02-25 21:11:48.130 -03:00 [INF] Request finished HTTP/1.1 DELETE http://localhost:5050/api/comandas/16188 - 200 null application/json; charset=utf-8 25.2818ms
+2026-02-25 21:11:48.134 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/salon/1 - null null
+2026-02-25 21:11:48.134 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:48.134 -03:00 [INF] HTTP OPTIONS /api/mesas/salon/1 responded 204 in 0.0385 ms
+2026-02-25 21:11:48.134 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/salon/1 - 204 null null 0.1607ms
+2026-02-25 21:11:48.135 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesas/salon/1 - null null
+2026-02-25 21:11:48.135 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:48.135 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API)'
+2026-02-25 21:11:48.135 -03:00 [INF] Route matched with {action = "GetMesasBySalon", controller = "Mesas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMesasBySalon(Int32) on controller SimpleResto.API.Controllers.MesasController (SimpleResto.API).
+2026-02-25 21:11:48.135 -03:00 [INF] 🔍 Consultando mesas - Salón: 1, Empresa: 1, Sucursal: 1
+2026-02-25 21:11:48.135 -03:00 [INF] 📊 Obteniendo mesas para Salón=1, Empresa=1, Sucursal=1
+2026-02-25 21:11:48.139 -03:00 [INF] 📋 Obtenidas 29 mesas para salón 1
+2026-02-25 21:11:48.139 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.MesaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:11:48.139 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API) in 4.2973ms
+2026-02-25 21:11:48.139 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API)'
+2026-02-25 21:11:48.139 -03:00 [INF] HTTP GET /api/mesas/salon/1 responded 200 in 4.6347 ms
+2026-02-25 21:11:48.139 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesas/salon/1 - 200 null application/json; charset=utf-8 4.7347ms
+2026-02-25 21:11:50.421 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/salon/3 - null null
+2026-02-25 21:11:50.421 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:50.422 -03:00 [INF] HTTP OPTIONS /api/mesas/salon/3 responded 204 in 0.0427 ms
+2026-02-25 21:11:50.422 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/libres/salon/3 - null null
+2026-02-25 21:11:50.422 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/salon/3 - 204 null null 0.212ms
+2026-02-25 21:11:50.422 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:50.422 -03:00 [INF] HTTP OPTIONS /api/mesas/libres/salon/3 responded 204 in 0.0729 ms
+2026-02-25 21:11:50.422 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/libres/salon/3 - 204 null null 0.1909ms
+2026-02-25 21:11:50.423 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesas/libres/salon/3 - null null
+2026-02-25 21:11:50.423 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesas/salon/3 - null null
+2026-02-25 21:11:50.423 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:50.423 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:50.423 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API)'
+2026-02-25 21:11:50.423 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API)'
+2026-02-25 21:11:50.423 -03:00 [INF] Route matched with {action = "GetMesasLibres", controller = "Mesas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMesasLibres(Int32) on controller SimpleResto.API.Controllers.MesasController (SimpleResto.API).
+2026-02-25 21:11:50.423 -03:00 [INF] Route matched with {action = "GetMesasBySalon", controller = "Mesas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMesasBySalon(Int32) on controller SimpleResto.API.Controllers.MesasController (SimpleResto.API).
+2026-02-25 21:11:50.423 -03:00 [INF] 🟢 Consultando mesas libres - Salón: 3
+2026-02-25 21:11:50.423 -03:00 [INF] 🔍 Consultando mesas - Salón: 3, Empresa: 1, Sucursal: 1
+2026-02-25 21:11:50.423 -03:00 [INF] 🟢 Obteniendo mesas libres - Salón: 3
+2026-02-25 21:11:50.423 -03:00 [INF] 📊 Obteniendo mesas para Salón=3, Empresa=1, Sucursal=1
+2026-02-25 21:11:50.429 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.MesaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:11:50.429 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API) in 6.2563ms
+2026-02-25 21:11:50.429 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API)'
+2026-02-25 21:11:50.429 -03:00 [INF] HTTP GET /api/mesas/libres/salon/3 responded 200 in 6.6741 ms
+2026-02-25 21:11:50.430 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesas/libres/salon/3 - 200 null application/json; charset=utf-8 6.7838ms
+2026-02-25 21:11:50.431 -03:00 [INF] 📋 Obtenidas 8 mesas para salón 3
+2026-02-25 21:11:50.431 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.MesaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:11:50.431 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API) in 7.8087ms
+2026-02-25 21:11:50.431 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API)'
+2026-02-25 21:11:50.431 -03:00 [INF] HTTP GET /api/mesas/salon/3 responded 200 in 8.1955 ms
+2026-02-25 21:11:50.431 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesas/salon/3 - 200 null application/json; charset=utf-8 8.379ms
+2026-02-25 21:11:52.839 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/espera-facturacion - null null
+2026-02-25 21:11:52.839 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:52.839 -03:00 [INF] HTTP OPTIONS /api/mesas/espera-facturacion responded 204 in 0.0401 ms
+2026-02-25 21:11:52.839 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/espera-facturacion - 204 null null 0.1933ms
+2026-02-25 21:11:52.840 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesas/libres/salon/3 - null null
+2026-02-25 21:11:52.840 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:52.840 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API)'
+2026-02-25 21:11:52.840 -03:00 [INF] Route matched with {action = "GetMesasLibres", controller = "Mesas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMesasLibres(Int32) on controller SimpleResto.API.Controllers.MesasController (SimpleResto.API).
+2026-02-25 21:11:52.840 -03:00 [INF] 🟢 Consultando mesas libres - Salón: 3
+2026-02-25 21:11:52.840 -03:00 [INF] 🟢 Obteniendo mesas libres - Salón: 3
+2026-02-25 21:11:52.840 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesas/espera-facturacion - null null
+2026-02-25 21:11:52.840 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:11:52.840 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasEsperaFacturacion (SimpleResto.API)'
+2026-02-25 21:11:52.842 -03:00 [INF] Route matched with {action = "GetMesasEsperaFacturacion", controller = "Mesas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMesasEsperaFacturacion() on controller SimpleResto.API.Controllers.MesasController (SimpleResto.API).
+2026-02-25 21:11:52.843 -03:00 [INF] 🟡 Consultando mesas en espera de facturación
+2026-02-25 21:11:52.843 -03:00 [INF] 🟡 Obteniendo mesas en espera de facturación
+2026-02-25 21:11:52.846 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.MesaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:11:52.846 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API) in 6.3346ms
+2026-02-25 21:11:52.846 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API)'
+2026-02-25 21:11:52.846 -03:00 [INF] HTTP GET /api/mesas/libres/salon/3 responded 200 in 6.6614 ms
+2026-02-25 21:11:52.846 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesas/libres/salon/3 - 200 null application/json; charset=utf-8 6.7515ms
+2026-02-25 21:11:52.849 -03:00 [ERR] Error al obtener mesas en espera de facturación
+System.InvalidCastException: Unable to cast object of type 'System.Int32' to type 'System.Decimal'.
+   at System.Data.SqlClient.SqlBuffer.get_Decimal()
+   at SimpleResto.API.DAL.MesasDAL.GetEsperaFacturacion(Int32 idEmpresa, Int32 idSucursal) in D:\Copilot\simpleRestoX\backend\SimpleResto.API\DAL\MesasDAL.cs:line 474
+   at SimpleResto.API.Services.MesasService.GetMesasEsperaFacturacion(Int32 idEmpresa, Int32 idSucursal) in D:\Copilot\simpleRestoX\backend\SimpleResto.API\Services\MesasProductosService.cs:line 106
+   at SimpleResto.API.Controllers.MesasController.GetMesasEsperaFacturacion() in D:\Copilot\simpleRestoX\backend\SimpleResto.API\Controllers\MesasController.cs:line 110
+2026-02-25 21:11:52.850 -03:00 [INF] Executing ObjectResult, writing value of type '<>f__AnonymousType2`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-02-25 21:11:52.850 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasController.GetMesasEsperaFacturacion (SimpleResto.API) in 7.5658ms
+2026-02-25 21:11:52.850 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasEsperaFacturacion (SimpleResto.API)'
+2026-02-25 21:11:52.850 -03:00 [ERR] HTTP GET /api/mesas/espera-facturacion responded 500 in 9.5345 ms
+2026-02-25 21:11:52.850 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesas/espera-facturacion - 500 null application/json; charset=utf-8 9.6488ms
+2026-02-25 21:12:00.436 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/salon/3 - null null
+2026-02-25 21:12:00.436 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:12:00.436 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/libres/salon/3 - null null
+2026-02-25 21:12:00.436 -03:00 [INF] HTTP OPTIONS /api/mesas/salon/3 responded 204 in 0.0804 ms
+2026-02-25 21:12:00.436 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:12:00.436 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/salon/3 - 204 null null 0.3723ms
+2026-02-25 21:12:00.436 -03:00 [INF] HTTP OPTIONS /api/mesas/libres/salon/3 responded 204 in 0.0590 ms
+2026-02-25 21:12:00.437 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/libres/salon/3 - 204 null null 0.2906ms
+2026-02-25 21:12:00.438 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesas/salon/3 - null null
+2026-02-25 21:12:00.438 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesas/libres/salon/3 - null null
+2026-02-25 21:12:00.438 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:12:00.438 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:12:00.438 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API)'
+2026-02-25 21:12:00.438 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API)'
+2026-02-25 21:12:00.438 -03:00 [INF] Route matched with {action = "GetMesasLibres", controller = "Mesas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMesasLibres(Int32) on controller SimpleResto.API.Controllers.MesasController (SimpleResto.API).
+2026-02-25 21:12:00.438 -03:00 [INF] Route matched with {action = "GetMesasBySalon", controller = "Mesas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMesasBySalon(Int32) on controller SimpleResto.API.Controllers.MesasController (SimpleResto.API).
+2026-02-25 21:12:00.438 -03:00 [INF] 🔍 Consultando mesas - Salón: 3, Empresa: 1, Sucursal: 1
+2026-02-25 21:12:00.438 -03:00 [INF] 🟢 Consultando mesas libres - Salón: 3
+2026-02-25 21:12:00.438 -03:00 [INF] 📊 Obteniendo mesas para Salón=3, Empresa=1, Sucursal=1
+2026-02-25 21:12:00.438 -03:00 [INF] 🟢 Obteniendo mesas libres - Salón: 3
+2026-02-25 21:12:00.444 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.MesaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:12:00.444 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API) in 6.2733ms
+2026-02-25 21:12:00.444 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API)'
+2026-02-25 21:12:00.444 -03:00 [INF] HTTP GET /api/mesas/libres/salon/3 responded 200 in 6.6439 ms
+2026-02-25 21:12:00.444 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesas/libres/salon/3 - 200 null application/json; charset=utf-8 6.7606ms
+2026-02-25 21:12:00.446 -03:00 [INF] 📋 Obtenidas 8 mesas para salón 3
+2026-02-25 21:12:00.446 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.MesaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:12:00.446 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API) in 8.0542ms
+2026-02-25 21:12:00.446 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API)'
+2026-02-25 21:12:00.446 -03:00 [INF] HTTP GET /api/mesas/salon/3 responded 200 in 8.4850 ms
+2026-02-25 21:12:00.446 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesas/salon/3 - 200 null application/json; charset=utf-8 8.5859ms
+2026-02-25 21:12:01.803 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/espera-facturacion - null null
+2026-02-25 21:12:01.803 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:12:01.803 -03:00 [INF] HTTP OPTIONS /api/mesas/espera-facturacion responded 204 in 0.0631 ms
+2026-02-25 21:12:01.803 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/espera-facturacion - 204 null null 0.2496ms
+2026-02-25 21:12:01.804 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesas/libres/salon/3 - null null
+2026-02-25 21:12:01.804 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:12:01.804 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API)'
+2026-02-25 21:12:01.804 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesas/espera-facturacion - null null
+2026-02-25 21:12:01.804 -03:00 [INF] Route matched with {action = "GetMesasLibres", controller = "Mesas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMesasLibres(Int32) on controller SimpleResto.API.Controllers.MesasController (SimpleResto.API).
+2026-02-25 21:12:01.804 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:12:01.804 -03:00 [INF] 🟢 Consultando mesas libres - Salón: 3
+2026-02-25 21:12:01.804 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasEsperaFacturacion (SimpleResto.API)'
+2026-02-25 21:12:01.804 -03:00 [INF] 🟢 Obteniendo mesas libres - Salón: 3
+2026-02-25 21:12:01.804 -03:00 [INF] Route matched with {action = "GetMesasEsperaFacturacion", controller = "Mesas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMesasEsperaFacturacion() on controller SimpleResto.API.Controllers.MesasController (SimpleResto.API).
+2026-02-25 21:12:01.804 -03:00 [INF] 🟡 Consultando mesas en espera de facturación
+2026-02-25 21:12:01.805 -03:00 [INF] 🟡 Obteniendo mesas en espera de facturación
+2026-02-25 21:12:01.809 -03:00 [ERR] Error al obtener mesas en espera de facturación
+System.InvalidCastException: Unable to cast object of type 'System.Int32' to type 'System.Decimal'.
+   at System.Data.SqlClient.SqlBuffer.get_Decimal()
+   at SimpleResto.API.DAL.MesasDAL.GetEsperaFacturacion(Int32 idEmpresa, Int32 idSucursal) in D:\Copilot\simpleRestoX\backend\SimpleResto.API\DAL\MesasDAL.cs:line 474
+   at SimpleResto.API.Services.MesasService.GetMesasEsperaFacturacion(Int32 idEmpresa, Int32 idSucursal) in D:\Copilot\simpleRestoX\backend\SimpleResto.API\Services\MesasProductosService.cs:line 106
+   at SimpleResto.API.Controllers.MesasController.GetMesasEsperaFacturacion() in D:\Copilot\simpleRestoX\backend\SimpleResto.API\Controllers\MesasController.cs:line 110
+2026-02-25 21:12:01.809 -03:00 [INF] Executing ObjectResult, writing value of type '<>f__AnonymousType2`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-02-25 21:12:01.810 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasController.GetMesasEsperaFacturacion (SimpleResto.API) in 5.0663ms
+2026-02-25 21:12:01.810 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasEsperaFacturacion (SimpleResto.API)'
+2026-02-25 21:12:01.810 -03:00 [ERR] HTTP GET /api/mesas/espera-facturacion responded 500 in 5.3017 ms
+2026-02-25 21:12:01.810 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesas/espera-facturacion - 500 null application/json; charset=utf-8 5.3967ms
+2026-02-25 21:12:01.810 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.MesaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:12:01.810 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API) in 6.1192ms
+2026-02-25 21:12:01.810 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API)'
+2026-02-25 21:12:01.810 -03:00 [INF] HTTP GET /api/mesas/libres/salon/3 responded 200 in 6.5253 ms
+2026-02-25 21:12:01.810 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesas/libres/salon/3 - 200 null application/json; charset=utf-8 6.6554ms
+2026-02-25 21:18:46.622 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/espera-facturacion - null null
+2026-02-25 21:18:46.622 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesasconfig/salones - null null
+2026-02-25 21:18:46.622 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/libres/salon/3 - null null
+2026-02-25 21:18:46.622 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:18:46.622 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:18:46.622 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:18:46.622 -03:00 [INF] HTTP OPTIONS /api/mesas/espera-facturacion responded 204 in 0.0593 ms
+2026-02-25 21:18:46.622 -03:00 [INF] HTTP OPTIONS /api/mesasconfig/salones responded 204 in 0.0538 ms
+2026-02-25 21:18:46.622 -03:00 [INF] HTTP OPTIONS /api/mesas/libres/salon/3 responded 204 in 0.0362 ms
+2026-02-25 21:18:46.622 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/espera-facturacion - 204 null null 0.3329ms
+2026-02-25 21:18:46.622 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesasconfig/salones - 204 null null 0.3434ms
+2026-02-25 21:18:46.622 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/libres/salon/3 - 204 null null 0.2907ms
+2026-02-25 21:18:46.623 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesas/libres/salon/3 - null null
+2026-02-25 21:18:46.623 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesas/espera-facturacion - null null
+2026-02-25 21:18:46.623 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesasconfig/salones - null null
+2026-02-25 21:18:46.623 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:18:46.623 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:18:46.623 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:18:46.623 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasEsperaFacturacion (SimpleResto.API)'
+2026-02-25 21:18:46.623 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API)'
+2026-02-25 21:18:46.623 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API)'
+2026-02-25 21:18:46.623 -03:00 [INF] Route matched with {action = "GetMesasEsperaFacturacion", controller = "Mesas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMesasEsperaFacturacion() on controller SimpleResto.API.Controllers.MesasController (SimpleResto.API).
+2026-02-25 21:18:46.623 -03:00 [INF] Route matched with {action = "GetMesasLibres", controller = "Mesas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMesasLibres(Int32) on controller SimpleResto.API.Controllers.MesasController (SimpleResto.API).
+2026-02-25 21:18:46.623 -03:00 [INF] Route matched with {action = "GetSalones", controller = "MesasConfig"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetSalones() on controller SimpleResto.API.Controllers.MesasConfigController (SimpleResto.API).
+2026-02-25 21:18:46.624 -03:00 [INF] 🟡 Consultando mesas en espera de facturación
+2026-02-25 21:18:46.624 -03:00 [INF] 🟡 Obteniendo mesas en espera de facturación
+2026-02-25 21:18:46.624 -03:00 [INF] 🔍 Obteniendo salones - IdEmpresa: 1, IdSucursal: 1
+2026-02-25 21:18:46.624 -03:00 [INF] 🟢 Consultando mesas libres - Salón: 3
+2026-02-25 21:18:46.624 -03:00 [INF] 🟢 Obteniendo mesas libres - Salón: 3
+2026-02-25 21:18:46.631 -03:00 [INF] ✅ Salones encontrados: 9
+2026-02-25 21:18:46.632 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.SalonDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:18:46.632 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API) in 8.3383ms
+2026-02-25 21:18:46.632 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API)'
+2026-02-25 21:18:46.632 -03:00 [INF] HTTP GET /api/mesasconfig/salones responded 200 in 8.9939 ms
+2026-02-25 21:18:46.632 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesasconfig/salones - 200 null application/json; charset=utf-8 9.1253ms
+2026-02-25 21:18:46.640 -03:00 [ERR] Error al obtener mesas en espera de facturación
+System.InvalidCastException: Unable to cast object of type 'System.Int32' to type 'System.Decimal'.
+   at System.Data.SqlClient.SqlBuffer.get_Decimal()
+   at SimpleResto.API.DAL.MesasDAL.GetEsperaFacturacion(Int32 idEmpresa, Int32 idSucursal) in D:\Copilot\simpleRestoX\backend\SimpleResto.API\DAL\MesasDAL.cs:line 474
+   at SimpleResto.API.Services.MesasService.GetMesasEsperaFacturacion(Int32 idEmpresa, Int32 idSucursal) in D:\Copilot\simpleRestoX\backend\SimpleResto.API\Services\MesasProductosService.cs:line 106
+   at SimpleResto.API.Controllers.MesasController.GetMesasEsperaFacturacion() in D:\Copilot\simpleRestoX\backend\SimpleResto.API\Controllers\MesasController.cs:line 110
+2026-02-25 21:18:46.640 -03:00 [INF] Executing ObjectResult, writing value of type '<>f__AnonymousType2`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-02-25 21:18:46.640 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasController.GetMesasEsperaFacturacion (SimpleResto.API) in 16.7597ms
+2026-02-25 21:18:46.640 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasEsperaFacturacion (SimpleResto.API)'
+2026-02-25 21:18:46.640 -03:00 [ERR] HTTP GET /api/mesas/espera-facturacion responded 500 in 17.2946 ms
+2026-02-25 21:18:46.640 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesas/espera-facturacion - 500 null application/json; charset=utf-8 17.3994ms
+2026-02-25 21:18:46.641 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.MesaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:18:46.641 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API) in 17.3398ms
+2026-02-25 21:18:46.641 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API)'
+2026-02-25 21:18:46.641 -03:00 [INF] HTTP GET /api/mesas/libres/salon/3 responded 200 in 17.9224 ms
+2026-02-25 21:18:46.641 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesas/libres/salon/3 - 200 null application/json; charset=utf-8 18.0581ms
+2026-02-25 21:20:28.614 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesasconfig/salones - null null
+2026-02-25 21:20:28.614 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:20:28.614 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/espera-facturacion - null null
+2026-02-25 21:20:28.614 -03:00 [INF] HTTP OPTIONS /api/mesasconfig/salones responded 204 in 0.0601 ms
+2026-02-25 21:20:28.614 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:20:28.614 -03:00 [INF] HTTP OPTIONS /api/mesas/espera-facturacion responded 204 in 0.0305 ms
+2026-02-25 21:20:28.614 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesasconfig/salones - 204 null null 0.2486ms
+2026-02-25 21:20:28.614 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/espera-facturacion - 204 null null 0.1587ms
+2026-02-25 21:20:28.615 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/libres/salon/3 - null null
+2026-02-25 21:20:28.615 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:20:28.615 -03:00 [INF] HTTP OPTIONS /api/mesas/libres/salon/3 responded 204 in 0.0397 ms
+2026-02-25 21:20:28.615 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/libres/salon/3 - 204 null null 0.1868ms
+2026-02-25 21:20:28.616 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesasconfig/salones - null null
+2026-02-25 21:20:28.616 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesas/espera-facturacion - null null
+2026-02-25 21:20:28.616 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesas/libres/salon/3 - null null
+2026-02-25 21:20:28.616 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:20:28.616 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:20:28.616 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:20:28.616 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API)'
+2026-02-25 21:20:28.616 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasEsperaFacturacion (SimpleResto.API)'
+2026-02-25 21:20:28.616 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API)'
+2026-02-25 21:20:28.616 -03:00 [INF] Route matched with {action = "GetMesasLibres", controller = "Mesas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMesasLibres(Int32) on controller SimpleResto.API.Controllers.MesasController (SimpleResto.API).
+2026-02-25 21:20:28.616 -03:00 [INF] Route matched with {action = "GetSalones", controller = "MesasConfig"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetSalones() on controller SimpleResto.API.Controllers.MesasConfigController (SimpleResto.API).
+2026-02-25 21:20:28.616 -03:00 [INF] Route matched with {action = "GetMesasEsperaFacturacion", controller = "Mesas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMesasEsperaFacturacion() on controller SimpleResto.API.Controllers.MesasController (SimpleResto.API).
+2026-02-25 21:20:28.616 -03:00 [INF] 🔍 Obteniendo salones - IdEmpresa: 1, IdSucursal: 1
+2026-02-25 21:20:28.616 -03:00 [INF] 🟢 Consultando mesas libres - Salón: 3
+2026-02-25 21:20:28.616 -03:00 [INF] 🟡 Consultando mesas en espera de facturación
+2026-02-25 21:20:28.616 -03:00 [INF] 🟢 Obteniendo mesas libres - Salón: 3
+2026-02-25 21:20:28.616 -03:00 [INF] 🟡 Obteniendo mesas en espera de facturación
+2026-02-25 21:20:28.618 -03:00 [INF] ✅ Salones encontrados: 9
+2026-02-25 21:20:28.618 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.SalonDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:20:28.618 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API) in 1.7784ms
+2026-02-25 21:20:28.618 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API)'
+2026-02-25 21:20:28.618 -03:00 [INF] HTTP GET /api/mesasconfig/salones responded 200 in 2.2944 ms
+2026-02-25 21:20:28.618 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesasconfig/salones - 200 null application/json; charset=utf-8 2.4081ms
+2026-02-25 21:20:28.622 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.MesaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:20:28.622 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API) in 6.0264ms
+2026-02-25 21:20:28.622 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API)'
+2026-02-25 21:20:28.622 -03:00 [INF] HTTP GET /api/mesas/libres/salon/3 responded 200 in 6.4804 ms
+2026-02-25 21:20:28.622 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesas/libres/salon/3 - 200 null application/json; charset=utf-8 6.6067ms
+2026-02-25 21:20:28.626 -03:00 [ERR] Error al obtener mesas en espera de facturación
+System.InvalidCastException: Unable to cast object of type 'System.Int32' to type 'System.Decimal'.
+   at System.Data.SqlClient.SqlBuffer.get_Decimal()
+   at SimpleResto.API.DAL.MesasDAL.GetEsperaFacturacion(Int32 idEmpresa, Int32 idSucursal) in D:\Copilot\simpleRestoX\backend\SimpleResto.API\DAL\MesasDAL.cs:line 474
+   at SimpleResto.API.Services.MesasService.GetMesasEsperaFacturacion(Int32 idEmpresa, Int32 idSucursal) in D:\Copilot\simpleRestoX\backend\SimpleResto.API\Services\MesasProductosService.cs:line 106
+   at SimpleResto.API.Controllers.MesasController.GetMesasEsperaFacturacion() in D:\Copilot\simpleRestoX\backend\SimpleResto.API\Controllers\MesasController.cs:line 110
+2026-02-25 21:20:28.626 -03:00 [INF] Executing ObjectResult, writing value of type '<>f__AnonymousType2`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-02-25 21:20:28.626 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasController.GetMesasEsperaFacturacion (SimpleResto.API) in 10.0463ms
+2026-02-25 21:20:28.626 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasEsperaFacturacion (SimpleResto.API)'
+2026-02-25 21:20:28.626 -03:00 [ERR] HTTP GET /api/mesas/espera-facturacion responded 500 in 10.5967 ms
+2026-02-25 21:20:28.626 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesas/espera-facturacion - 500 null application/json; charset=utf-8 10.7055ms
+2026-02-25 21:20:36.610 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesasconfig/salones - null null
+2026-02-25 21:20:36.610 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:20:36.610 -03:00 [INF] HTTP OPTIONS /api/mesasconfig/salones responded 204 in 0.0734 ms
+2026-02-25 21:20:36.610 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/salon/1 - null null
+2026-02-25 21:20:36.610 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/libres/salon/1 - null null
+2026-02-25 21:20:36.611 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:20:36.611 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesasconfig/salones - 204 null null 0.2719ms
+2026-02-25 21:20:36.611 -03:00 [INF] HTTP OPTIONS /api/mesas/salon/1 responded 204 in 0.0384 ms
+2026-02-25 21:20:36.611 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:20:36.611 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/salon/1 - 204 null null 0.1656ms
+2026-02-25 21:20:36.611 -03:00 [INF] HTTP OPTIONS /api/mesas/libres/salon/1 responded 204 in 0.0582 ms
+2026-02-25 21:20:36.611 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/libres/salon/1 - 204 null null 0.2281ms
+2026-02-25 21:20:36.612 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesasconfig/salones - null null
+2026-02-25 21:20:36.612 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/libres/salon/1 - null null
+2026-02-25 21:20:36.612 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/salon/1 - null null
+2026-02-25 21:20:36.612 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:20:36.612 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:20:36.612 -03:00 [INF] HTTP OPTIONS /api/mesasconfig/salones responded 204 in 0.0695 ms
+2026-02-25 21:20:36.612 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:20:36.612 -03:00 [INF] HTTP OPTIONS /api/mesas/libres/salon/1 responded 204 in 0.0895 ms
+2026-02-25 21:20:36.612 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesasconfig/salones - 204 null null 0.2915ms
+2026-02-25 21:20:36.612 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesasconfig/salones - null null
+2026-02-25 21:20:36.612 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/libres/salon/1 - 204 null null 0.3018ms
+2026-02-25 21:20:36.612 -03:00 [INF] HTTP OPTIONS /api/mesas/salon/1 responded 204 in 0.1224 ms
+2026-02-25 21:20:36.612 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:20:36.612 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/salon/1 - 204 null null 0.3969ms
+2026-02-25 21:20:36.613 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesas/salon/1 - null null
+2026-02-25 21:20:36.613 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:20:36.613 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API)'
+2026-02-25 21:20:36.613 -03:00 [INF] Route matched with {action = "GetSalones", controller = "MesasConfig"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetSalones() on controller SimpleResto.API.Controllers.MesasConfigController (SimpleResto.API).
+2026-02-25 21:20:36.613 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API)'
+2026-02-25 21:20:36.613 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesas/libres/salon/1 - null null
+2026-02-25 21:20:36.613 -03:00 [INF] 🔍 Obteniendo salones - IdEmpresa: 1, IdSucursal: 1
+2026-02-25 21:20:36.613 -03:00 [INF] Route matched with {action = "GetMesasBySalon", controller = "Mesas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMesasBySalon(Int32) on controller SimpleResto.API.Controllers.MesasController (SimpleResto.API).
+2026-02-25 21:20:36.613 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:20:36.613 -03:00 [INF] 🔍 Consultando mesas - Salón: 1, Empresa: 1, Sucursal: 1
+2026-02-25 21:20:36.613 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API)'
+2026-02-25 21:20:36.613 -03:00 [INF] 📊 Obteniendo mesas para Salón=1, Empresa=1, Sucursal=1
+2026-02-25 21:20:36.613 -03:00 [INF] Route matched with {action = "GetMesasLibres", controller = "Mesas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMesasLibres(Int32) on controller SimpleResto.API.Controllers.MesasController (SimpleResto.API).
+2026-02-25 21:20:36.613 -03:00 [INF] 🟢 Consultando mesas libres - Salón: 1
+2026-02-25 21:20:36.613 -03:00 [INF] 🟢 Obteniendo mesas libres - Salón: 1
+2026-02-25 21:20:36.614 -03:00 [INF] ✅ Salones encontrados: 9
+2026-02-25 21:20:36.614 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.SalonDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:20:36.614 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API) in 1.735ms
+2026-02-25 21:20:36.615 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API)'
+2026-02-25 21:20:36.615 -03:00 [INF] HTTP GET /api/mesasconfig/salones responded 200 in 2.0916 ms
+2026-02-25 21:20:36.615 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesasconfig/salones - 200 null application/json; charset=utf-8 2.193ms
+2026-02-25 21:20:36.615 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesasconfig/salones - null null
+2026-02-25 21:20:36.615 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:20:36.615 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API)'
+2026-02-25 21:20:36.615 -03:00 [INF] Route matched with {action = "GetSalones", controller = "MesasConfig"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetSalones() on controller SimpleResto.API.Controllers.MesasConfigController (SimpleResto.API).
+2026-02-25 21:20:36.616 -03:00 [INF] 🔍 Obteniendo salones - IdEmpresa: 1, IdSucursal: 1
+2026-02-25 21:20:36.619 -03:00 [INF] ✅ Salones encontrados: 9
+2026-02-25 21:20:36.619 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.SalonDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:20:36.619 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API) in 3.4603ms
+2026-02-25 21:20:36.619 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API)'
+2026-02-25 21:20:36.619 -03:00 [INF] HTTP GET /api/mesasconfig/salones responded 200 in 3.8665 ms
+2026-02-25 21:20:36.619 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesasconfig/salones - 200 null application/json; charset=utf-8 3.979ms
+2026-02-25 21:20:36.620 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.MesaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:20:36.620 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API) in 6.8616ms
+2026-02-25 21:20:36.620 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API)'
+2026-02-25 21:20:36.620 -03:00 [INF] HTTP GET /api/mesas/libres/salon/1 responded 200 in 7.2035 ms
+2026-02-25 21:20:36.620 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesas/libres/salon/1 - 200 null application/json; charset=utf-8 7.3457ms
+2026-02-25 21:20:36.621 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesas/libres/salon/1 - null null
+2026-02-25 21:20:36.621 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:20:36.621 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API)'
+2026-02-25 21:20:36.621 -03:00 [INF] Route matched with {action = "GetMesasLibres", controller = "Mesas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMesasLibres(Int32) on controller SimpleResto.API.Controllers.MesasController (SimpleResto.API).
+2026-02-25 21:20:36.621 -03:00 [INF] 🟢 Consultando mesas libres - Salón: 1
+2026-02-25 21:20:36.621 -03:00 [INF] 🟢 Obteniendo mesas libres - Salón: 1
+2026-02-25 21:20:36.621 -03:00 [INF] 📋 Obtenidas 29 mesas para salón 1
+2026-02-25 21:20:36.622 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.MesaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:20:36.622 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API) in 8.8504ms
+2026-02-25 21:20:36.622 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API)'
+2026-02-25 21:20:36.622 -03:00 [INF] HTTP GET /api/mesas/salon/1 responded 200 in 9.1466 ms
+2026-02-25 21:20:36.622 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesas/salon/1 - 200 null application/json; charset=utf-8 9.2319ms
+2026-02-25 21:20:36.622 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesas/salon/1 - null null
+2026-02-25 21:20:36.623 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:20:36.623 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API)'
+2026-02-25 21:20:36.623 -03:00 [INF] Route matched with {action = "GetMesasBySalon", controller = "Mesas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMesasBySalon(Int32) on controller SimpleResto.API.Controllers.MesasController (SimpleResto.API).
+2026-02-25 21:20:36.623 -03:00 [INF] 🔍 Consultando mesas - Salón: 1, Empresa: 1, Sucursal: 1
+2026-02-25 21:20:36.623 -03:00 [INF] 📊 Obteniendo mesas para Salón=1, Empresa=1, Sucursal=1
+2026-02-25 21:20:36.626 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.MesaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:20:36.626 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API) in 4.9958ms
+2026-02-25 21:20:36.626 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API)'
+2026-02-25 21:20:36.626 -03:00 [INF] HTTP GET /api/mesas/libres/salon/1 responded 200 in 5.3311 ms
+2026-02-25 21:20:36.626 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesas/libres/salon/1 - 200 null application/json; charset=utf-8 5.4616ms
+2026-02-25 21:20:36.630 -03:00 [INF] 📋 Obtenidas 29 mesas para salón 1
+2026-02-25 21:20:36.630 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.MesaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:20:36.631 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API) in 7.5095ms
+2026-02-25 21:20:36.631 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API)'
+2026-02-25 21:20:36.631 -03:00 [INF] HTTP GET /api/mesas/salon/1 responded 200 in 8.0690 ms
+2026-02-25 21:20:36.631 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesas/salon/1 - 200 null application/json; charset=utf-8 8.2721ms
+2026-02-25 21:20:46.614 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesasconfig/salones - null null
+2026-02-25 21:20:46.614 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:20:46.614 -03:00 [INF] HTTP OPTIONS /api/mesasconfig/salones responded 204 in 0.0890 ms
+2026-02-25 21:20:46.614 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/libres/salon/1 - null null
+2026-02-25 21:20:46.614 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/salon/1 - null null
+2026-02-25 21:20:46.614 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:20:46.614 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesasconfig/salones - 204 null null 0.3027ms
+2026-02-25 21:20:46.614 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:20:46.614 -03:00 [INF] HTTP OPTIONS /api/mesas/salon/1 responded 204 in 0.0556 ms
+2026-02-25 21:20:46.614 -03:00 [INF] HTTP OPTIONS /api/mesas/libres/salon/1 responded 204 in 0.0724 ms
+2026-02-25 21:20:46.614 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/salon/1 - 204 null null 0.1577ms
+2026-02-25 21:20:46.614 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/libres/salon/1 - 204 null null 0.2239ms
+2026-02-25 21:20:46.615 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesas/libres/salon/1 - null null
+2026-02-25 21:20:46.615 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesasconfig/salones - null null
+2026-02-25 21:20:46.615 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:20:46.615 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:20:46.615 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesas/salon/1 - null null
+2026-02-25 21:20:46.616 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:20:46.616 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API)'
+2026-02-25 21:20:46.616 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API)'
+2026-02-25 21:20:46.616 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API)'
+2026-02-25 21:20:46.616 -03:00 [INF] Route matched with {action = "GetMesasLibres", controller = "Mesas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMesasLibres(Int32) on controller SimpleResto.API.Controllers.MesasController (SimpleResto.API).
+2026-02-25 21:20:46.616 -03:00 [INF] Route matched with {action = "GetSalones", controller = "MesasConfig"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetSalones() on controller SimpleResto.API.Controllers.MesasConfigController (SimpleResto.API).
+2026-02-25 21:20:46.616 -03:00 [INF] Route matched with {action = "GetMesasBySalon", controller = "Mesas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMesasBySalon(Int32) on controller SimpleResto.API.Controllers.MesasController (SimpleResto.API).
+2026-02-25 21:20:46.616 -03:00 [INF] 🔍 Obteniendo salones - IdEmpresa: 1, IdSucursal: 1
+2026-02-25 21:20:46.616 -03:00 [INF] 🟢 Consultando mesas libres - Salón: 1
+2026-02-25 21:20:46.616 -03:00 [INF] 🔍 Consultando mesas - Salón: 1, Empresa: 1, Sucursal: 1
+2026-02-25 21:20:46.616 -03:00 [INF] 🟢 Obteniendo mesas libres - Salón: 1
+2026-02-25 21:20:46.616 -03:00 [INF] 📊 Obteniendo mesas para Salón=1, Empresa=1, Sucursal=1
+2026-02-25 21:20:46.617 -03:00 [INF] ✅ Salones encontrados: 9
+2026-02-25 21:20:46.617 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.SalonDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:20:46.617 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API) in 1.6486ms
+2026-02-25 21:20:46.617 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API)'
+2026-02-25 21:20:46.617 -03:00 [INF] HTTP GET /api/mesasconfig/salones responded 200 in 1.9956 ms
+2026-02-25 21:20:46.617 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesasconfig/salones - 200 null application/json; charset=utf-8 2.1045ms
+2026-02-25 21:20:46.625 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.MesaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:20:46.626 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API) in 9.8486ms
+2026-02-25 21:20:46.626 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API)'
+2026-02-25 21:20:46.626 -03:00 [INF] HTTP GET /api/mesas/libres/salon/1 responded 200 in 10.2024 ms
+2026-02-25 21:20:46.626 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesas/libres/salon/1 - 200 null application/json; charset=utf-8 10.3123ms
+2026-02-25 21:20:46.628 -03:00 [INF] 📋 Obtenidas 29 mesas para salón 1
+2026-02-25 21:20:46.628 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.MesaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:20:46.628 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API) in 12.2205ms
+2026-02-25 21:20:46.628 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API)'
+2026-02-25 21:20:46.628 -03:00 [INF] HTTP GET /api/mesas/salon/1 responded 200 in 12.5250 ms
+2026-02-25 21:20:46.628 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesas/salon/1 - 200 null application/json; charset=utf-8 12.6544ms
+2026-02-25 21:20:54.618 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesasconfig/salones - null null
+2026-02-25 21:20:54.618 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:20:54.618 -03:00 [INF] HTTP OPTIONS /api/mesasconfig/salones responded 204 in 0.0661 ms
+2026-02-25 21:20:54.618 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/salon/1 - null null
+2026-02-25 21:20:54.618 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/libres/salon/1 - null null
+2026-02-25 21:20:54.618 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesasconfig/salones - 204 null null 0.2846ms
+2026-02-25 21:20:54.618 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:20:54.618 -03:00 [INF] HTTP OPTIONS /api/mesas/salon/1 responded 204 in 0.0667 ms
+2026-02-25 21:20:54.618 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/salon/1 - 204 null null 0.2029ms
+2026-02-25 21:20:54.618 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:20:54.618 -03:00 [INF] HTTP OPTIONS /api/mesas/libres/salon/1 responded 204 in 0.0429 ms
+2026-02-25 21:20:54.618 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/libres/salon/1 - 204 null null 0.2697ms
+2026-02-25 21:20:54.619 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesas/libres/salon/1 - null null
+2026-02-25 21:20:54.619 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesas/salon/1 - null null
+2026-02-25 21:20:54.619 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:20:54.619 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:20:54.619 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesasconfig/salones - null null
+2026-02-25 21:20:54.619 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:20:54.620 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API)'
+2026-02-25 21:20:54.620 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API)'
+2026-02-25 21:20:54.620 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API)'
+2026-02-25 21:20:54.620 -03:00 [INF] Route matched with {action = "GetMesasBySalon", controller = "Mesas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMesasBySalon(Int32) on controller SimpleResto.API.Controllers.MesasController (SimpleResto.API).
+2026-02-25 21:20:54.620 -03:00 [INF] Route matched with {action = "GetMesasLibres", controller = "Mesas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMesasLibres(Int32) on controller SimpleResto.API.Controllers.MesasController (SimpleResto.API).
+2026-02-25 21:20:54.620 -03:00 [INF] Route matched with {action = "GetSalones", controller = "MesasConfig"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetSalones() on controller SimpleResto.API.Controllers.MesasConfigController (SimpleResto.API).
+2026-02-25 21:20:54.620 -03:00 [INF] 🟢 Consultando mesas libres - Salón: 1
+2026-02-25 21:20:54.620 -03:00 [INF] 🔍 Consultando mesas - Salón: 1, Empresa: 1, Sucursal: 1
+2026-02-25 21:20:54.620 -03:00 [INF] 🟢 Obteniendo mesas libres - Salón: 1
+2026-02-25 21:20:54.620 -03:00 [INF] 📊 Obteniendo mesas para Salón=1, Empresa=1, Sucursal=1
+2026-02-25 21:20:54.620 -03:00 [INF] 🔍 Obteniendo salones - IdEmpresa: 1, IdSucursal: 1
+2026-02-25 21:20:54.621 -03:00 [INF] ✅ Salones encontrados: 9
+2026-02-25 21:20:54.621 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.SalonDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:20:54.621 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API) in 1.4983ms
+2026-02-25 21:20:54.621 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API)'
+2026-02-25 21:20:54.621 -03:00 [INF] HTTP GET /api/mesasconfig/salones responded 200 in 1.8337 ms
+2026-02-25 21:20:54.621 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesasconfig/salones - 200 null application/json; charset=utf-8 1.922ms
+2026-02-25 21:20:54.630 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.MesaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:20:54.630 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API) in 9.9368ms
+2026-02-25 21:20:54.630 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API)'
+2026-02-25 21:20:54.630 -03:00 [INF] HTTP GET /api/mesas/libres/salon/1 responded 200 in 10.3016 ms
+2026-02-25 21:20:54.630 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesas/libres/salon/1 - 200 null application/json; charset=utf-8 10.4114ms
+2026-02-25 21:20:54.632 -03:00 [INF] 📋 Obtenidas 29 mesas para salón 1
+2026-02-25 21:20:54.632 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.MesaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:20:54.632 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API) in 12.4264ms
+2026-02-25 21:20:54.632 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API)'
+2026-02-25 21:20:54.632 -03:00 [INF] HTTP GET /api/mesas/salon/1 responded 200 in 12.7697 ms
+2026-02-25 21:20:54.632 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesas/salon/1 - 200 null application/json; charset=utf-8 12.8755ms
+2026-02-25 21:21:25.615 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesasconfig/salones - null null
+2026-02-25 21:21:25.615 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:21:25.615 -03:00 [INF] HTTP OPTIONS /api/mesasconfig/salones responded 204 in 0.0546 ms
+2026-02-25 21:21:25.615 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/salon/1 - null null
+2026-02-25 21:21:25.615 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesasconfig/salones - 204 null null 0.2532ms
+2026-02-25 21:21:25.615 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:21:25.615 -03:00 [INF] HTTP OPTIONS /api/mesas/salon/1 responded 204 in 0.0573 ms
+2026-02-25 21:21:25.615 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/salon/1 - 204 null null 0.1751ms
+2026-02-25 21:21:25.615 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/libres/salon/1 - null null
+2026-02-25 21:21:25.615 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:21:25.615 -03:00 [INF] HTTP OPTIONS /api/mesas/libres/salon/1 responded 204 in 0.0298 ms
+2026-02-25 21:21:25.616 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/libres/salon/1 - 204 null null 0.1322ms
+2026-02-25 21:21:25.616 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesasconfig/salones - null null
+2026-02-25 21:21:25.616 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesas/salon/1 - null null
+2026-02-25 21:21:25.617 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesas/libres/salon/1 - null null
+2026-02-25 21:21:25.617 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:21:25.617 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:21:25.617 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:21:25.617 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API)'
+2026-02-25 21:21:25.617 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API)'
+2026-02-25 21:21:25.617 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API)'
+2026-02-25 21:21:25.617 -03:00 [INF] Route matched with {action = "GetMesasBySalon", controller = "Mesas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMesasBySalon(Int32) on controller SimpleResto.API.Controllers.MesasController (SimpleResto.API).
+2026-02-25 21:21:25.617 -03:00 [INF] Route matched with {action = "GetSalones", controller = "MesasConfig"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetSalones() on controller SimpleResto.API.Controllers.MesasConfigController (SimpleResto.API).
+2026-02-25 21:21:25.617 -03:00 [INF] Route matched with {action = "GetMesasLibres", controller = "Mesas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMesasLibres(Int32) on controller SimpleResto.API.Controllers.MesasController (SimpleResto.API).
+2026-02-25 21:21:25.617 -03:00 [INF] 🔍 Obteniendo salones - IdEmpresa: 1, IdSucursal: 1
+2026-02-25 21:21:25.617 -03:00 [INF] 🔍 Consultando mesas - Salón: 1, Empresa: 1, Sucursal: 1
+2026-02-25 21:21:25.617 -03:00 [INF] 🟢 Consultando mesas libres - Salón: 1
+2026-02-25 21:21:25.617 -03:00 [INF] 🟢 Obteniendo mesas libres - Salón: 1
+2026-02-25 21:21:25.617 -03:00 [INF] 📊 Obteniendo mesas para Salón=1, Empresa=1, Sucursal=1
+2026-02-25 21:21:25.622 -03:00 [INF] ✅ Salones encontrados: 9
+2026-02-25 21:21:25.622 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.SalonDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:21:25.622 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API) in 5.5581ms
+2026-02-25 21:21:25.622 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API)'
+2026-02-25 21:21:25.622 -03:00 [INF] HTTP GET /api/mesasconfig/salones responded 200 in 5.9049 ms
+2026-02-25 21:21:25.623 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesasconfig/salones - 200 null application/json; charset=utf-8 6.0339ms
+2026-02-25 21:21:25.623 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.MesaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:21:25.624 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API) in 6.6731ms
+2026-02-25 21:21:25.624 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API)'
+2026-02-25 21:21:25.624 -03:00 [INF] HTTP GET /api/mesas/libres/salon/1 responded 200 in 7.0400 ms
+2026-02-25 21:21:25.624 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesas/libres/salon/1 - 200 null application/json; charset=utf-8 7.1526ms
+2026-02-25 21:21:25.626 -03:00 [INF] 📋 Obtenidas 29 mesas para salón 1
+2026-02-25 21:21:25.626 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.MesaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:21:25.626 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API) in 9.0407ms
+2026-02-25 21:21:25.626 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API)'
+2026-02-25 21:21:25.626 -03:00 [INF] HTTP GET /api/mesas/salon/1 responded 200 in 9.3669 ms
+2026-02-25 21:21:25.626 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesas/salon/1 - 200 null application/json; charset=utf-8 9.476ms
+2026-02-25 21:21:53.615 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesasconfig/salones - null null
+2026-02-25 21:21:53.615 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:21:53.615 -03:00 [INF] HTTP OPTIONS /api/mesasconfig/salones responded 204 in 0.0795 ms
+2026-02-25 21:21:53.616 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/salon/1 - null null
+2026-02-25 21:21:53.616 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesasconfig/salones - 204 null null 0.4801ms
+2026-02-25 21:21:53.616 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/libres/salon/1 - null null
+2026-02-25 21:21:53.616 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:21:53.616 -03:00 [INF] HTTP OPTIONS /api/mesas/salon/1 responded 204 in 0.0986 ms
+2026-02-25 21:21:53.616 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:21:53.616 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/salon/1 - 204 null null 0.3241ms
+2026-02-25 21:21:53.616 -03:00 [INF] HTTP OPTIONS /api/mesas/libres/salon/1 responded 204 in 0.1494 ms
+2026-02-25 21:21:53.616 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/libres/salon/1 - 204 null null 0.3556ms
+2026-02-25 21:21:53.617 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesasconfig/salones - null null
+2026-02-25 21:21:53.617 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesas/salon/1 - null null
+2026-02-25 21:21:53.617 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:21:53.617 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesas/libres/salon/1 - null null
+2026-02-25 21:21:53.617 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:21:53.617 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:21:53.617 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API)'
+2026-02-25 21:21:53.617 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API)'
+2026-02-25 21:21:53.617 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API)'
+2026-02-25 21:21:53.617 -03:00 [INF] Route matched with {action = "GetSalones", controller = "MesasConfig"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetSalones() on controller SimpleResto.API.Controllers.MesasConfigController (SimpleResto.API).
+2026-02-25 21:21:53.617 -03:00 [INF] Route matched with {action = "GetMesasLibres", controller = "Mesas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMesasLibres(Int32) on controller SimpleResto.API.Controllers.MesasController (SimpleResto.API).
+2026-02-25 21:21:53.617 -03:00 [INF] Route matched with {action = "GetMesasBySalon", controller = "Mesas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMesasBySalon(Int32) on controller SimpleResto.API.Controllers.MesasController (SimpleResto.API).
+2026-02-25 21:21:53.617 -03:00 [INF] 🔍 Obteniendo salones - IdEmpresa: 1, IdSucursal: 1
+2026-02-25 21:21:53.617 -03:00 [INF] 🟢 Consultando mesas libres - Salón: 1
+2026-02-25 21:21:53.617 -03:00 [INF] 🔍 Consultando mesas - Salón: 1, Empresa: 1, Sucursal: 1
+2026-02-25 21:21:53.617 -03:00 [INF] 🟢 Obteniendo mesas libres - Salón: 1
+2026-02-25 21:21:53.617 -03:00 [INF] 📊 Obteniendo mesas para Salón=1, Empresa=1, Sucursal=1
+2026-02-25 21:21:53.619 -03:00 [INF] ✅ Salones encontrados: 9
+2026-02-25 21:21:53.619 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.SalonDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:21:53.619 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API) in 1.5096ms
+2026-02-25 21:21:53.619 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API)'
+2026-02-25 21:21:53.619 -03:00 [INF] HTTP GET /api/mesasconfig/salones responded 200 in 1.9032 ms
+2026-02-25 21:21:53.619 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesasconfig/salones - 200 null application/json; charset=utf-8 2.0049ms
+2026-02-25 21:21:53.630 -03:00 [INF] 📋 Obtenidas 29 mesas para salón 1
+2026-02-25 21:21:53.630 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.MesaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:21:53.630 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API) in 12.9982ms
+2026-02-25 21:21:53.630 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API)'
+2026-02-25 21:21:53.630 -03:00 [INF] HTTP GET /api/mesas/salon/1 responded 200 in 13.3839 ms
+2026-02-25 21:21:53.630 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesas/salon/1 - 200 null application/json; charset=utf-8 13.4815ms
+2026-02-25 21:21:53.631 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.MesaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:21:53.631 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API) in 13.5415ms
+2026-02-25 21:21:53.631 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API)'
+2026-02-25 21:21:53.631 -03:00 [INF] HTTP GET /api/mesas/libres/salon/1 responded 200 in 13.8761 ms
+2026-02-25 21:21:53.631 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesas/libres/salon/1 - 200 null application/json; charset=utf-8 13.9936ms
+2026-02-25 21:22:02.612 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesasconfig/salones - null null
+2026-02-25 21:22:02.612 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:22:02.612 -03:00 [INF] HTTP OPTIONS /api/mesasconfig/salones responded 204 in 0.0437 ms
+2026-02-25 21:22:02.612 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/salon/1 - null null
+2026-02-25 21:22:02.612 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesasconfig/salones - 204 null null 0.2213ms
+2026-02-25 21:22:02.612 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:22:02.612 -03:00 [INF] HTTP OPTIONS /api/mesas/salon/1 responded 204 in 0.0281 ms
+2026-02-25 21:22:02.612 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/salon/1 - 204 null null 0.1561ms
+2026-02-25 21:22:02.612 -03:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/libres/salon/1 - null null
+2026-02-25 21:22:02.612 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:22:02.612 -03:00 [INF] HTTP OPTIONS /api/mesas/libres/salon/1 responded 204 in 0.0438 ms
+2026-02-25 21:22:02.612 -03:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5050/api/mesas/libres/salon/1 - 204 null null 0.1505ms
+2026-02-25 21:22:02.613 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesasconfig/salones - null null
+2026-02-25 21:22:02.613 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesas/libres/salon/1 - null null
+2026-02-25 21:22:02.613 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/api/mesas/salon/1 - null null
+2026-02-25 21:22:02.613 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:22:02.613 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:22:02.613 -03:00 [INF] CORS policy execution successful.
+2026-02-25 21:22:02.613 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API)'
+2026-02-25 21:22:02.613 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API)'
+2026-02-25 21:22:02.613 -03:00 [INF] Executing endpoint 'SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API)'
+2026-02-25 21:22:02.613 -03:00 [INF] Route matched with {action = "GetMesasLibres", controller = "Mesas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMesasLibres(Int32) on controller SimpleResto.API.Controllers.MesasController (SimpleResto.API).
+2026-02-25 21:22:02.613 -03:00 [INF] Route matched with {action = "GetSalones", controller = "MesasConfig"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetSalones() on controller SimpleResto.API.Controllers.MesasConfigController (SimpleResto.API).
+2026-02-25 21:22:02.613 -03:00 [INF] 🔍 Obteniendo salones - IdEmpresa: 1, IdSucursal: 1
+2026-02-25 21:22:02.613 -03:00 [INF] Route matched with {action = "GetMesasBySalon", controller = "Mesas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMesasBySalon(Int32) on controller SimpleResto.API.Controllers.MesasController (SimpleResto.API).
+2026-02-25 21:22:02.613 -03:00 [INF] 🟢 Consultando mesas libres - Salón: 1
+2026-02-25 21:22:02.613 -03:00 [INF] 🟢 Obteniendo mesas libres - Salón: 1
+2026-02-25 21:22:02.613 -03:00 [INF] 🔍 Consultando mesas - Salón: 1, Empresa: 1, Sucursal: 1
+2026-02-25 21:22:02.613 -03:00 [INF] 📊 Obteniendo mesas para Salón=1, Empresa=1, Sucursal=1
+2026-02-25 21:22:02.619 -03:00 [INF] ✅ Salones encontrados: 9
+2026-02-25 21:22:02.619 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.SalonDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:22:02.619 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API) in 5.5379ms
+2026-02-25 21:22:02.619 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasConfigController.GetSalones (SimpleResto.API)'
+2026-02-25 21:22:02.619 -03:00 [INF] HTTP GET /api/mesasconfig/salones responded 200 in 5.8823 ms
+2026-02-25 21:22:02.619 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesasconfig/salones - 200 null application/json; charset=utf-8 6.0146ms
+2026-02-25 21:22:02.619 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.MesaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:22:02.620 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API) in 6.2714ms
+2026-02-25 21:22:02.620 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasLibres (SimpleResto.API)'
+2026-02-25 21:22:02.620 -03:00 [INF] HTTP GET /api/mesas/libres/salon/1 responded 200 in 6.5951 ms
+2026-02-25 21:22:02.620 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesas/libres/salon/1 - 200 null application/json; charset=utf-8 6.6925ms
+2026-02-25 21:22:02.622 -03:00 [INF] 📋 Obtenidas 29 mesas para salón 1
+2026-02-25 21:22:02.622 -03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SimpleResto.API.DTOs.MesaDTO, SimpleResto.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-25 21:22:02.622 -03:00 [INF] Executed action SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API) in 8.4396ms
+2026-02-25 21:22:02.622 -03:00 [INF] Executed endpoint 'SimpleResto.API.Controllers.MesasController.GetMesasBySalon (SimpleResto.API)'
+2026-02-25 21:22:02.622 -03:00 [INF] HTTP GET /api/mesas/salon/1 responded 200 in 8.9075 ms
+2026-02-25 21:22:02.622 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/api/mesas/salon/1 - 200 null application/json; charset=utf-8 9.0637ms

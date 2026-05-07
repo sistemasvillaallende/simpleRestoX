@@ -1,0 +1,224 @@
+﻿using SimpleResto.API.Entities;
+using System.Data.SqlClient;
+
+namespace SimpleResto.API.DAL;
+
+public interface IMesasDAL
+{
+    Task<List<Mesa>> GetByIdSalon(int idSalon, int idEmpresa, int idSucursal);
+    Task<Mesa?> GetByPk(int idMesa, int idEmpresa, int idSucursal);
+    Task<int> Update(Mesa mesa, SqlConnection connection, SqlTransaction transaction);
+}
+
+public class MesasDAL : IMesasDAL
+{
+    private readonly IConfiguration _configuration;
+    private readonly ILogger<MesasDAL> _logger;
+
+    public MesasDAL(IConfiguration configuration, ILogger<MesasDAL> logger)
+    {
+        _configuration = configuration;
+        _logger = logger;
+    }
+
+    private string GetConnectionString() =>
+        _configuration.GetConnectionString("DefaultConnection")!;
+
+    public async Task<List<Mesa>> GetByIdSalon(int idSalon, int idEmpresa, int idSucursal)
+    {
+        var mesas = new List<Mesa>();
+
+        using var connection = new SqlConnection(GetConnectionString());
+        await connection.OpenAsync();
+
+        // MULTI-TENANT: Filtro obligatorio por IdEmpresa e IdSucursal
+        var query = @"
+            SELECT m.IdMesa, m.IdEmpresa, m.IdSucursal, m.IdSalon, m.NumeroMesa, 
+                   m.CantidadPersonas, m.IdEstado, m.IdComanda, m.IdUsuario, 
+                   m.FechaApertura, m.Activo,
+                   s.Nombre as NombreSalon,
+                   CASE m.IdEstado 
+                       WHEN 0 THEN 'Libre'
+                       WHEN 1 THEN 'Ocupada'
+                       WHEN 2 THEN 'Por Facturar'
+                       ELSE 'Desconocido'
+                   END as NombreEstado,
+                   u.NombreCompleto as NombreUsuario,
+                   ISNULL(c.ImporteTotal, 0) as ImporteTotal
+            FROM MESAS m
+            INNER JOIN SALONES s ON m.IdSalon = s.IdSalon 
+                AND m.IdEmpresa = s.IdEmpresa 
+                AND m.IdSucursal = s.IdSucursal
+            LEFT JOIN USUARIOS u ON m.IdUsuario = u.IdUsuario 
+                AND m.IdEmpresa = u.IdEmpresa 
+                AND m.IdSucursal = u.IdSucursal
+            LEFT JOIN COMANDA c ON m.IdComanda = c.IdComanda 
+                AND m.IdEmpresa = c.IdEmpresa 
+                AND m.IdSucursal = c.IdSucursal
+            WHERE m.IdSalon = @IdSalon 
+              AND m.IdEmpresa = @IdEmpresa 
+              AND m.IdSucursal = @IdSucursal
+              AND m.Activo = 1
+            ORDER BY m.NumeroMesa";
+
+        using var command = new SqlCommand(query, connection);
+        command.Parameters.AddWithValue("@IdSalon", idSalon);
+        command.Parameters.AddWithValue("@IdEmpresa", idEmpresa);
+        command.Parameters.AddWithValue("@IdSucursal", idSucursal);
+
+        using var reader = await command.ExecuteReaderAsync();
+
+        while (await reader.ReadAsync())
+        {
+            mesas.Add(new Mesa
+            {
+                IdMesa = reader.GetInt32(0),
+                IdEmpresa = reader.GetInt32(1),
+                IdSucursal = reader.GetInt32(2),
+                IdSalon = reader.GetInt32(3),
+                NumeroMesa = reader.GetInt32(4),
+                CantidadPersonas = reader.GetInt32(5),
+                IdEstado = reader.GetInt32(6),
+                IdComanda = reader.IsDBNull(7) ? null : reader.GetInt32(7),
+                IdUsuario = reader.IsDBNull(8) ? null : reader.GetInt32(8),
+                FechaApertura = reader.IsDBNull(9) ? null : reader.GetDateTime(9),
+                Activo = reader.GetBoolean(10),
+                NombreSalon = reader.GetString(11),
+                NombreEstado = reader.GetString(12),
+                NombreUsuario = reader.IsDBNull(13) ? null : reader.GetString(13),
+                ImporteTotal = reader.GetDecimal(14)
+            });
+        }
+
+        _logger.LogInformation("📋 Obtenidas {Count} mesas para salón {IdSalon}", mesas.Count, idSalon);
+        return mesas;
+    }
+
+    public async Task<Mesa?> GetByPk(int idMesa, int idEmpresa, int idSucursal)
+    {
+        using var connection = new SqlConnection(GetConnectionString());
+        await connection.OpenAsync();
+
+        // MULTI-TENANT: Filtro obligatorio
+        var query = @"
+            SELECT m.IdMesa, m.IdEmpresa, m.IdSucursal, m.IdSalon, m.NumeroMesa, 
+                   m.CantidadPersonas, m.IdEstado, m.IdComanda, m.IdUsuario, 
+                   m.FechaApertura, m.Activo,
+                   s.Nombre as NombreSalon
+            FROM MESAS m
+            INNER JOIN SALONES s ON m.IdSalon = s.IdSalon 
+                AND m.IdEmpresa = s.IdEmpresa 
+                AND m.IdSucursal = s.IdSucursal
+            WHERE m.IdMesa = @IdMesa 
+              AND m.IdEmpresa = @IdEmpresa 
+              AND m.IdSucursal = @IdSucursal";
+
+        using var command = new SqlCommand(query, connection);
+        command.Parameters.AddWithValue("@IdMesa", idMesa);
+        command.Parameters.AddWithValue("@IdEmpresa", idEmpresa);
+        command.Parameters.AddWithValue("@IdSucursal", idSucursal);
+
+        using var reader = await command.ExecuteReaderAsync();
+
+        if (await reader.ReadAsync())
+        {
+            return new Mesa
+            {
+                IdMesa = reader.GetInt32(0),
+                IdEmpresa = reader.GetInt32(1),
+                IdSucursal = reader.GetInt32(2),
+                IdSalon = reader.GetInt32(3),
+                NumeroMesa = reader.GetInt32(4),
+                CantidadPersonas = reader.GetInt32(5),
+                IdEstado = reader.GetInt32(6),
+                IdComanda = reader.IsDBNull(7) ? null : reader.GetInt32(7),
+                IdUsuario = reader.IsDBNull(8) ? null : reader.GetInt32(8),
+                FechaApertura = reader.IsDBNull(9) ? null : reader.GetDateTime(9),
+                Activo = reader.GetBoolean(10),
+                NombreSalon = reader.GetString(11)
+            };
+        }
+
+        return null;
+    }
+
+    public async Task<int> Update(Mesa mesa, SqlConnection connection, SqlTransaction transaction)
+    {
+        // MULTI-TENANT: UPDATE también filtra por IdEmpresa e IdSucursal
+        var query = @"
+            UPDATE MESAS 
+            SET IdEstado = @IdEstado,
+                IdComanda = @IdComanda,
+                IdUsuario = @IdUsuario,
+                FechaApertura = @FechaApertura
+            WHERE IdMesa = @IdMesa 
+              AND IdEmpresa = @IdEmpresa 
+              AND IdSucursal = @IdSucursal";
+
+        using var command = new SqlCommand(query, connection, transaction);
+        command.Parameters.AddWithValue("@IdEstado", mesa.IdEstado);
+        command.Parameters.AddWithValue("@IdComanda", (object?)mesa.IdComanda ?? DBNull.Value);
+        command.Parameters.AddWithValue("@IdUsuario", (object?)mesa.IdUsuario ?? DBNull.Value);
+        command.Parameters.AddWithValue("@FechaApertura", (object?)mesa.FechaApertura ?? DBNull.Value);
+        command.Parameters.AddWithValue("@IdMesa", mesa.IdMesa);
+        command.Parameters.AddWithValue("@IdEmpresa", mesa.IdEmpresa);
+        command.Parameters.AddWithValue("@IdSucursal", mesa.IdSucursal);
+
+        return await command.ExecuteNonQueryAsync();
+    }
+}
+
+public interface ISalonesDAL
+{
+    Task<List<Salon>> GetByEmpresaYSucursal(int idEmpresa, int idSucursal);
+}
+
+public class SalonesDAL : ISalonesDAL
+{
+    private readonly IConfiguration _configuration;
+
+    public SalonesDAL(IConfiguration configuration)
+    {
+        _configuration = configuration;
+    }
+
+    private string GetConnectionString() =>
+        _configuration.GetConnectionString("DefaultConnection")!;
+
+    public async Task<List<Salon>> GetByEmpresaYSucursal(int idEmpresa, int idSucursal)
+    {
+        var salones = new List<Salon>();
+
+        using var connection = new SqlConnection(GetConnectionString());
+        await connection.OpenAsync();
+
+        // MULTI-TENANT: Filtro obligatorio
+        var query = @"
+            SELECT IdSalon, IdEmpresa, IdSucursal, Nombre, Activo
+            FROM SALONES
+            WHERE IdEmpresa = @IdEmpresa 
+              AND IdSucursal = @IdSucursal
+              AND Activo = 1
+            ORDER BY Nombre";
+
+        using var command = new SqlCommand(query, connection);
+        command.Parameters.AddWithValue("@IdEmpresa", idEmpresa);
+        command.Parameters.AddWithValue("@IdSucursal", idSucursal);
+
+        using var reader = await command.ExecuteReaderAsync();
+
+        while (await reader.ReadAsync())
+        {
+            salones.Add(new Salon
+            {
+                IdSalon = reader.GetInt32(0),
+                IdEmpresa = reader.GetInt32(1),
+                IdSucursal = reader.GetInt32(2),
+                Nombre = reader.GetString(3),
+                Activo = reader.GetBoolean(4)
+            });
+        }
+
+        return salones;
+    }
+}

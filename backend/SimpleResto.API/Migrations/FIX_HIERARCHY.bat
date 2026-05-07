@@ -1,0 +1,6 @@
+@echo off
+echo Actualizando jerarquia de categorias...
+sqlcmd -S 10.0.0.23 -U general -P "" -d simpleresto -i FIX_CATEGORIA_PADRE_HIERARCHY.sql
+echo.
+echo Presiona cualquier tecla para cerrar...
+pause > nul

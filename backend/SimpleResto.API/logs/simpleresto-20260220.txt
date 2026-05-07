@@ -1,0 +1,22 @@
+2026-02-20 12:49:10.330 -03:00 [INF] 🚀 SimpleResto API iniciada - Multi-Tenant System
+2026-02-20 12:49:10.365 -03:00 [INF] 📚 Swagger UI disponible en: http://localhost:5050
+2026-02-20 12:49:10.400 -03:00 [INF] User profile is available. Using 'C:\Users\mandres\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-02-20 12:49:10.642 -03:00 [INF] Now listening on: http://localhost:5050
+2026-02-20 12:49:10.679 -03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-20 12:49:10.680 -03:00 [INF] Hosting environment: Development
+2026-02-20 12:49:10.680 -03:00 [INF] Content root path: D:\Copilot\simpleRestoX\backend\SimpleResto.API
+2026-02-20 12:49:11.684 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/index.html - null null
+2026-02-20 12:49:11.820 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/index.html - 200 null text/html;charset=utf-8 139.35ms
+2026-02-20 12:49:11.868 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/_framework/aspnetcore-browser-refresh.js - null null
+2026-02-20 12:49:11.869 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/_vs/browserLink - null null
+2026-02-20 12:49:11.872 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/_framework/aspnetcore-browser-refresh.js - 200 16515 application/javascript; charset=utf-8 4.3704ms
+2026-02-20 12:49:11.896 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/_vs/browserLink - 200 null text/javascript; charset=UTF-8 27.4352ms
+2026-02-20 12:49:12.004 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5050/swagger/v1/swagger.json - null null
+2026-02-20 12:49:12.014 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5050/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 10.0549ms
+2026-02-20 13:09:11.093 -03:00 [INF] 🚀 SimpleResto API iniciada - Multi-Tenant System
+2026-02-20 13:09:11.124 -03:00 [INF] 📚 Swagger UI disponible en: http://localhost:5050
+2026-02-20 13:09:11.140 -03:00 [INF] User profile is available. Using 'C:\Users\mandres\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-02-20 13:09:11.186 -03:00 [INF] Now listening on: http://localhost:5000
+2026-02-20 13:09:11.188 -03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-20 13:09:11.188 -03:00 [INF] Hosting environment: Production
+2026-02-20 13:09:11.188 -03:00 [INF] Content root path: D:\Copilot\simpleRestoX\backend\SimpleResto.API

@@ -1,0 +1,116 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Para obtener más información sobre cómo configurar la aplicación ASP.NET, visite
+  https://go.microsoft.com/fwlink/?LinkId=169433
+  -->
+<configuration>
+  <!--
+    For a description of web.config changes see http://go.microsoft.com/fwlink/?LinkId=235367.
+
+    The following attributes can be set on the <httpRuntime> tag.
+      <system.Web>
+        <httpRuntime targetFramework="4.6.1" />
+      </system.Web>
+  -->
+  <configSections>
+    <sectionGroup name="applicationSettings" type="System.Configuration.ApplicationSettingsGroup, System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+      <section name="UIWeb.Properties.Settings" type="System.Configuration.ClientSettingsSection, System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" requirePermission="false" />
+    </sectionGroup>
+  </configSections>
+  <connectionStrings>
+    <add name="DBMain" connectionString="Data Source=10.0.0.19;Initial Catalog=SimpleResto2;Persist Security Info=True;User ID=general" providerName="System.Data.SqlClient" />
+    <add name="DBMainDemo" connectionString="workstation id=simpleresto2.mssql.somee.com;packet size=4096;user id=simpleresto_SQLLogin_1;pwd=dj386rvrsl;data source=simpleresto2.mssql.somee.com;persist security info=False;initial catalog=simpleresto2" providerName="System.Data.SqlClient" />
+    <add name="DBMainLocal" connectionString="workstation id=demoresto.mssql.somee.com;packet size=4096;user id=demosimple-resto_SQLLogin_1;pwd=apw8b7fmea;data source=demoresto.mssql.somee.com;persist security info=False;initial catalog=demoresto" providerName="System.Data.SqlClient" />
+
+
+  </connectionStrings>
+  <system.web>
+    <globalization uiCulture="es" culture="es-AR"  />
+    <!--uiCulture="en" culture="en-US"-->
+    <!--culture="fr-FR" uiCulture="fr-FR"/-->
+    <compilation debug="true" targetFramework="4.6.1">
+      <assemblies>
+        <add assembly="System.Design, Version=4.0.0.0, Culture=neutral, PublicKeyToken=B03F5F7F11D50A3A" />
+        <add assembly="System.Web.Extensions.Design, Version=4.0.0.0, Culture=neutral, PublicKeyToken=31BF3856AD364E35" />
+      </assemblies>
+    </compilation>
+    <httpRuntime targetFramework="4.5.2" maxRequestLength="10240" executionTimeout="36000" />
+    <pages>
+      <controls>
+        <add tagPrefix="ajaxToolkit" assembly="AjaxControlToolkit" namespace="AjaxControlToolkit" />
+      </controls>
+    </pages>
+  </system.web>
+  <appSettings>
+    <add key="id_tipo_cuenta_caja" value="1" />
+    <add key="id_grupo_cuenta_caja" value="1" />
+    <add key="id_cuenta_caja" value="1" />
+    <add key="id_tipo_mov_caja" value="8" />
+    <add key="id_tipo_cuenta_bco" value="1" />
+    <add key="id_grupo_cuenta_bco" value="1" />
+    <add key="id_cuenta_bco" value="2" />
+    <add key="id_tipo_mov_bco" value="9" />
+    <add key="PtoVta" value="1" />
+    <add key="ValidationSettings:UnobtrusiveValidationMode" value="None" />
+    <add key="CERTIFICADO" value="" />
+    <add key="PASS" value="ribera" />
+    <add key="CUIT" value="27303757312" />
+    <add key="IMPRESION" value="LOCAL" /> <!--LOCAL o WS-->
+    <add key="WSIMPRESION" value="http://bodegonmendoza.ddns.net:8080/testPrint.aspx" />
+
+  </appSettings>
+  <runtime>
+    <assemblyBinding xmlns="urn:schemas-microsoft-com:asm.v1">
+      <dependentAssembly>
+        <assemblyIdentity name="Newtonsoft.Json" publicKeyToken="30ad4fe6b2a6aeed" culture="neutral" />
+        <bindingRedirect oldVersion="0.0.0.0-12.0.0.0" newVersion="12.0.0.0" />
+      </dependentAssembly>
+      <dependentAssembly>
+        <assemblyIdentity name="System.Diagnostics.DiagnosticSource" publicKeyToken="cc7b13ffcd2ddd51" culture="neutral" />
+        <bindingRedirect oldVersion="0.0.0.0-4.0.1.0" newVersion="4.0.1.0" />
+      </dependentAssembly>
+      <dependentAssembly>
+        <assemblyIdentity name="System.Net.Http" publicKeyToken="b03f5f7f11d50a3a" culture="neutral" />
+        <bindingRedirect oldVersion="0.0.0.0-4.1.1.0" newVersion="4.1.1.0" />
+      </dependentAssembly>
+      <dependentAssembly>
+        <assemblyIdentity name="System.Net.Sockets" publicKeyToken="b03f5f7f11d50a3a" culture="neutral" />
+        <bindingRedirect oldVersion="0.0.0.0-4.1.1.0" newVersion="4.1.1.0" />
+      </dependentAssembly>
+      <dependentAssembly>
+        <assemblyIdentity name="System.Net.Security" publicKeyToken="b03f5f7f11d50a3a" culture="neutral" />
+        <bindingRedirect oldVersion="0.0.0.0-4.0.1.0" newVersion="4.0.1.0" />
+      </dependentAssembly>
+      <dependentAssembly>
+        <assemblyIdentity name="System.Xml.XmlDocument" publicKeyToken="b03f5f7f11d50a3a" culture="neutral" />
+        <bindingRedirect oldVersion="0.0.0.0-4.0.2.0" newVersion="4.0.2.0" />
+      </dependentAssembly>
+      <dependentAssembly>
+        <assemblyIdentity name="System.Security.Cryptography.X509Certificates" publicKeyToken="b03f5f7f11d50a3a" culture="neutral" />
+        <bindingRedirect oldVersion="0.0.0.0-4.1.1.0" newVersion="4.1.1.0" />
+      </dependentAssembly>
+    </assemblyBinding>
+  </runtime>
+  <system.serviceModel>
+    <bindings>
+      <basicHttpBinding>
+        <binding name="WSPrintResponseSoap" />
+      </basicHttpBinding>
+    </bindings>
+    <client>
+      <endpoint address="http://bodegonmendoza.ddns.net/WSPrintResponse.asmx"
+        binding="basicHttpBinding" bindingConfiguration="WSPrintResponseSoap"
+        contract="WSPrintResponse.WSPrintResponseSoap" name="WSPrintResponseSoap" />
+    </client>
+  </system.serviceModel>
+  <applicationSettings>
+    <UIWeb.Properties.Settings>
+      <setting name="UIWeb_WSAA_LoginCMSService" serializeAs="String">
+        <value>https://wsaa.afip.gov.ar/ws/services/LoginCms</value>
+      </setting>
+      <setting name="UIWeb_FE_Service" serializeAs="String">
+        <value>https://servicios1.afip.gov.ar/wsfev1/service.asmx</value>
+      </setting>
+    </UIWeb.Properties.Settings>
+  </applicationSettings>
+</configuration>
